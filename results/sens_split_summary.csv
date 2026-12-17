@@ -1,0 +1,17 @@
+config,traffic,d_startset,ci,sig,max_abs_d_urllc
+"baseline (N=10, sigma=0.5, 10 s)",steady,5.75,0.89,yes,0.0
+"baseline (N=10, sigma=0.5, 10 s)",bursty,-2.0,0.92,yes,0.0
+cohort N=5,steady,4.33,0.95,yes,0.0
+cohort N=5,bursty,-2.25,0.94,yes,0.0
+cohort N=20,steady,4.33,0.89,yes,0.0
+cohort N=20,bursty,-4.08,1.19,yes,0.0
+channel sigma=0.3,steady,3.0,0.82,yes,0.0
+channel sigma=0.3,bursty,-1.0,0.63,yes,0.0
+channel sigma=0.7,steady,7.0,0.82,yes,0.0
+channel sigma=0.7,bursty,-3.83,1.21,yes,0.0
+deadline=5s (payload fixed),steady,4.21,0.33,yes,0.0
+deadline=5s (payload fixed),bursty,-7.17,1.1,yes,0.0
+deadline=7s (payload fixed),steady,5.39,0.5,yes,0.0
+deadline=7s (payload fixed),bursty,-5.0,1.1,yes,0.0
+deadline=20s (payload fixed),steady,0.33,0.46,no,0.0
+deadline=20s (payload fixed),bursty,0.0,0.0,no,0.0

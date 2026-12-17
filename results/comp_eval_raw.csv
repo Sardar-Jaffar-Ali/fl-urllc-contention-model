@@ -1,0 +1,2401 @@
+policy,traffic,load_mbps,seed,margin,start_set_complete_pct,participation_pct,completed_ues,admitted_at_start,mean_comp_scale,urllc_violation_pct,inv
+P3 round-start selection,steady,20,0,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,0,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,0,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,0,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,1,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,1,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,1,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,1,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,2,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,3,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,4,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,4,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,4,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,4,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,5,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,5,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,5,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,5,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,6,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,6,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,6,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,6,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,7,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,8,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,9,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,9,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,9,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,9,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,10,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,10,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,10,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,10,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,11,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,12,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,13,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,13,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,13,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,13,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,14,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,14,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,14,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,14,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,15,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,15,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,15,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,15,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,16,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,16,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,16,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,16,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,17,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,17,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,17,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,17,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,18,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,19,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,19,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,19,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,19,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,20,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,21,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,21,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,21,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,21,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,22,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,22,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,22,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,22,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,23,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,24,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,24,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,24,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,24,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,25,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,25,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,25,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,25,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,26,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,27,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,27,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,27,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,27,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,28,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,28,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,28,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,28,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,20,29,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,20,29,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,20,29,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,20,29,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,0,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,0,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,0,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,0,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,1,,90.0,96.0,9.6,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,1,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,40,1,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,40,1,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,40,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,2,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,3,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,4,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,4,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,4,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,4,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,5,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,5,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,5,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,5,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,6,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,6,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,6,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,6,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,7,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,8,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,9,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,9,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,9,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,9,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,10,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,10,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,10,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,10,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,11,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,12,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,13,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,13,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,13,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,13,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,14,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,14,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,14,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,14,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,15,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,15,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,15,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,15,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,16,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,16,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,16,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,16,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,17,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,17,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,17,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,17,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,18,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,19,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,19,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,19,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,19,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,20,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,21,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,21,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,21,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,21,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,22,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,22,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,22,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,22,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,23,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,24,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,24,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,24,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,24,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,25,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,25,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,25,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,25,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,26,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,27,,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,27,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,40,27,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,40,27,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,40,28,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,28,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,28,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,28,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,40,29,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,40,29,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,40,29,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,40,29,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,0,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,60,0,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,60,0,0.0,100.0,100.0,10.0,10.0,0.96,0.0,0
+X1C controller + compression,steady,60,0,,100.0,100.0,10.0,10.0,0.96,0.0,0
+P3 round-start selection,steady,60,1,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,60,1,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,60,1,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,60,1,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,60,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,60,2,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,60,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,60,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,60,3,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,60,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,4,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,60,4,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,60,4,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,60,4,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,60,5,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,60,5,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,60,5,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,60,5,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,60,6,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,60,6,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,60,6,0.0,100.0,100.0,10.0,10.0,0.97,0.0,0
+X1C controller + compression,steady,60,6,,100.0,100.0,10.0,10.0,0.97,0.0,0
+P3 round-start selection,steady,60,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,60,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,60,7,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,60,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,8,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,60,8,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,60,8,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,60,8,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,60,9,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,60,9,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,60,9,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,60,9,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,60,10,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,60,10,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,60,10,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,60,10,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,60,11,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,60,11,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,60,11,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,60,11,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,60,12,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,60,12,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,60,12,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,60,12,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,60,13,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,60,13,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,60,13,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,60,13,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,14,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,60,14,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,60,14,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,60,14,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,15,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,60,15,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,60,15,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,60,15,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,16,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,60,16,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,60,16,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,60,16,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,17,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,60,17,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,60,17,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,60,17,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,60,18,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,60,18,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,60,18,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,60,18,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,60,19,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,60,19,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,60,19,0.0,100.0,100.0,10.0,10.0,0.97,0.0,0
+X1C controller + compression,steady,60,19,,100.0,100.0,10.0,10.0,0.97,0.0,0
+P3 round-start selection,steady,60,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,60,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,60,20,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,60,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,21,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,60,21,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,60,21,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,60,21,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,60,22,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,60,22,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,60,22,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,60,22,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,60,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,60,23,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,60,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,24,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,60,24,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,60,24,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,60,24,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,60,25,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,60,25,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,60,25,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,60,25,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,60,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,60,26,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,60,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,27,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,60,27,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,60,27,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,60,27,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,28,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,60,28,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,60,28,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,60,28,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,60,29,,90.0,98.0,9.8,9.9,1.0,0.0,0
+X1 evaluated controller,steady,60,29,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,60,29,0.0,90.0,99.0,9.9,10.0,0.99,0.0,0
+X1C controller + compression,steady,60,29,,100.0,99.0,9.9,9.9,0.99,0.0,0
+P3 round-start selection,steady,70,0,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,70,0,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,70,0,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,70,0,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,70,1,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,70,1,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,70,1,0.0,100.0,100.0,10.0,10.0,0.9700000000000001,0.0,0
+X1C controller + compression,steady,70,1,,100.0,100.0,10.0,10.0,0.9700000000000001,0.0,0
+P3 round-start selection,steady,70,2,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,70,2,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,70,2,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,70,2,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,70,3,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,70,3,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,70,3,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,70,3,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,70,4,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,70,4,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,70,4,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,70,4,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,70,5,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,70,5,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,70,5,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,70,5,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,70,6,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,70,6,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,70,6,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,70,6,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,70,7,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,70,7,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,70,7,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,70,7,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,70,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,70,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,70,8,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,70,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,70,9,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,70,9,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,70,9,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,70,9,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,70,10,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,70,10,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,70,10,0.0,100.0,100.0,10.0,10.0,0.96,0.0,0
+X1C controller + compression,steady,70,10,,100.0,100.0,10.0,10.0,0.96,0.0,0
+P3 round-start selection,steady,70,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,70,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,70,11,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,70,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,70,12,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,70,12,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,70,12,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,70,12,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,70,13,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,70,13,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,70,13,0.0,100.0,100.0,10.0,10.0,0.9700000000000001,0.0,0
+X1C controller + compression,steady,70,13,,100.0,100.0,10.0,10.0,0.9700000000000001,0.0,0
+P3 round-start selection,steady,70,14,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,70,14,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,70,14,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,70,14,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,70,15,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,70,15,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,70,15,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,70,15,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,70,16,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,70,16,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,70,16,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,70,16,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,70,17,,90.0,98.0,9.8,9.9,1.0,0.0,0
+X1 evaluated controller,steady,70,17,,90.0,98.0,9.8,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,70,17,0.0,90.0,99.0,9.9,10.0,0.99,0.0,0
+X1C controller + compression,steady,70,17,,90.0,99.0,9.9,10.0,0.99,0.0,0
+P3 round-start selection,steady,70,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,70,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,70,18,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,70,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,70,19,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,70,19,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,70,19,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,70,19,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,70,20,,90.0,95.0,9.5,9.9,1.0,0.0,0
+X1 evaluated controller,steady,70,20,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,70,20,0.0,90.0,96.0,9.6,10.0,0.99,0.0,0
+X1C controller + compression,steady,70,20,,100.0,99.0,9.9,9.9,0.99,0.0,0
+P3 round-start selection,steady,70,21,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,70,21,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,70,21,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,70,21,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,70,22,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,70,22,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,70,22,0.0,100.0,100.0,10.0,10.0,0.97,0.0,0
+X1C controller + compression,steady,70,22,,100.0,100.0,10.0,10.0,0.97,0.0,0
+P3 round-start selection,steady,70,23,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,70,23,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,70,23,0.0,100.0,100.0,10.0,10.0,0.97,0.0,0
+X1C controller + compression,steady,70,23,,100.0,100.0,10.0,10.0,0.97,0.0,0
+P3 round-start selection,steady,70,24,,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1 evaluated controller,steady,70,24,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,70,24,0.0,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1C controller + compression,steady,70,24,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P3 round-start selection,steady,70,25,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,70,25,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,70,25,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,70,25,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,70,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,70,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,70,26,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,70,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,70,27,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,70,27,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,70,27,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,70,27,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,70,28,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,70,28,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,70,28,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,70,28,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,70,29,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,70,29,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,70,29,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,70,29,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,80,0,,100.0,95.0,9.5,9.5,1.0,0.0,0
+X1 evaluated controller,steady,80,0,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,80,0,0.0,100.0,100.0,10.0,10.0,0.9299999999999999,0.0,0
+X1C controller + compression,steady,80,0,,100.0,100.0,10.0,10.0,0.9299999999999999,0.0,0
+P3 round-start selection,steady,80,1,,90.0,97.0,9.7,9.9,1.0,0.0,0
+X1 evaluated controller,steady,80,1,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,80,1,0.0,90.0,98.0,9.8,10.0,0.99,0.0,0
+X1C controller + compression,steady,80,1,,100.0,99.0,9.9,9.9,0.99,0.0,0
+P3 round-start selection,steady,80,2,,90.0,94.0,9.4,9.7,1.0,0.0,0
+X1 evaluated controller,steady,80,2,,100.0,96.0,9.6,9.6,1.0,0.0,0
+P7 JCDO-class compression,steady,80,2,0.0,90.0,97.0,9.7,10.0,0.96,0.0,0
+X1C controller + compression,steady,80,2,,100.0,99.0,9.9,9.9,0.96,0.0,0
+P3 round-start selection,steady,80,3,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,80,3,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,80,3,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,80,3,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,80,4,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,80,4,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,80,4,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,80,4,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,80,5,,100.0,95.0,9.5,9.5,1.0,0.0,0
+X1 evaluated controller,steady,80,5,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,80,5,0.0,100.0,100.0,10.0,10.0,0.9099999999999999,0.0,0
+X1C controller + compression,steady,80,5,,100.0,100.0,10.0,10.0,0.9099999999999999,0.0,0
+P3 round-start selection,steady,80,6,,100.0,97.0,9.7,9.7,1.0,0.0,0
+X1 evaluated controller,steady,80,6,,100.0,97.0,9.7,9.7,1.0,0.0,0
+P7 JCDO-class compression,steady,80,6,0.0,100.0,100.0,10.0,10.0,0.95,0.0,0
+X1C controller + compression,steady,80,6,,100.0,100.0,10.0,10.0,0.95,0.0,0
+P3 round-start selection,steady,80,7,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,80,7,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,80,7,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,80,7,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,80,8,,100.0,97.0,9.7,9.7,1.0,0.0,0
+X1 evaluated controller,steady,80,8,,100.0,97.0,9.7,9.7,1.0,0.0,0
+P7 JCDO-class compression,steady,80,8,0.0,100.0,100.0,10.0,10.0,0.9400000000000001,0.0,0
+X1C controller + compression,steady,80,8,,100.0,100.0,10.0,10.0,0.9400000000000001,0.0,0
+P3 round-start selection,steady,80,9,,90.0,97.0,9.7,9.9,1.0,0.0,0
+X1 evaluated controller,steady,80,9,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,80,9,0.0,90.0,98.0,9.8,10.0,0.99,0.0,0
+X1C controller + compression,steady,80,9,,100.0,99.0,9.9,9.9,0.99,0.0,0
+P3 round-start selection,steady,80,10,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,80,10,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,80,10,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,80,10,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,80,11,,100.0,95.0,9.5,9.5,1.0,0.0,0
+X1 evaluated controller,steady,80,11,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,80,11,0.0,100.0,100.0,10.0,10.0,0.95,0.0,0
+X1C controller + compression,steady,80,11,,100.0,100.0,10.0,10.0,0.95,0.0,0
+P3 round-start selection,steady,80,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,80,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,80,12,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,80,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,80,13,,90.0,96.0,9.6,9.7,1.0,0.0,0
+X1 evaluated controller,steady,80,13,,100.0,96.0,9.6,9.6,1.0,0.0,0
+P7 JCDO-class compression,steady,80,13,0.0,90.0,99.0,9.9,10.0,0.9600000000000002,0.0,0
+X1C controller + compression,steady,80,13,,100.0,99.0,9.9,9.9,0.9600000000000002,0.0,0
+P3 round-start selection,steady,80,14,,100.0,97.0,9.7,9.7,1.0,0.0,0
+X1 evaluated controller,steady,80,14,,100.0,97.0,9.7,9.7,1.0,0.0,0
+P7 JCDO-class compression,steady,80,14,0.0,100.0,100.0,10.0,10.0,0.96,0.0,0
+X1C controller + compression,steady,80,14,,100.0,100.0,10.0,10.0,0.96,0.0,0
+P3 round-start selection,steady,80,15,,100.0,97.0,9.7,9.7,1.0,0.0,0
+X1 evaluated controller,steady,80,15,,100.0,97.0,9.7,9.7,1.0,0.0,0
+P7 JCDO-class compression,steady,80,15,0.0,100.0,100.0,10.0,10.0,0.95,0.0,0
+X1C controller + compression,steady,80,15,,100.0,100.0,10.0,10.0,0.95,0.0,0
+P3 round-start selection,steady,80,16,,100.0,96.0,9.6,9.6,1.0,0.0,0
+X1 evaluated controller,steady,80,16,,100.0,96.0,9.6,9.6,1.0,0.0,0
+P7 JCDO-class compression,steady,80,16,0.0,100.0,100.0,10.0,10.0,0.9400000000000001,0.0,0
+X1C controller + compression,steady,80,16,,100.0,100.0,10.0,10.0,0.9400000000000001,0.0,0
+P3 round-start selection,steady,80,17,,90.0,92.0,9.2,9.7,1.0,0.0,0
+X1 evaluated controller,steady,80,17,,100.0,96.0,9.6,9.6,1.0,0.0,0
+P7 JCDO-class compression,steady,80,17,0.0,90.0,95.0,9.5,10.0,0.95,0.0,0
+X1C controller + compression,steady,80,17,,100.0,99.0,9.9,9.9,0.95,0.0,0
+P3 round-start selection,steady,80,18,,100.0,97.0,9.7,9.7,1.0,0.0,0
+X1 evaluated controller,steady,80,18,,100.0,97.0,9.7,9.7,1.0,0.0,0
+P7 JCDO-class compression,steady,80,18,0.0,100.0,100.0,10.0,10.0,0.9700000000000001,0.0,0
+X1C controller + compression,steady,80,18,,100.0,100.0,10.0,10.0,0.9700000000000001,0.0,0
+P3 round-start selection,steady,80,19,,100.0,96.0,9.6,9.6,1.0,0.0,0
+X1 evaluated controller,steady,80,19,,100.0,96.0,9.6,9.6,1.0,0.0,0
+P7 JCDO-class compression,steady,80,19,0.0,100.0,100.0,10.0,10.0,0.9500000000000002,0.0,0
+X1C controller + compression,steady,80,19,,100.0,100.0,10.0,10.0,0.9500000000000002,0.0,0
+P3 round-start selection,steady,80,20,,100.0,97.0,9.7,9.7,1.0,0.0,0
+X1 evaluated controller,steady,80,20,,100.0,97.0,9.7,9.7,1.0,0.0,0
+P7 JCDO-class compression,steady,80,20,0.0,100.0,100.0,10.0,10.0,0.96,0.0,0
+X1C controller + compression,steady,80,20,,100.0,100.0,10.0,10.0,0.96,0.0,0
+P3 round-start selection,steady,80,21,,90.0,95.0,9.5,9.8,1.0,0.0,0
+X1 evaluated controller,steady,80,21,,100.0,97.0,9.7,9.7,1.0,0.0,0
+P7 JCDO-class compression,steady,80,21,0.0,90.0,97.0,9.7,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,80,21,,100.0,99.0,9.9,9.9,0.9800000000000001,0.0,0
+P3 round-start selection,steady,80,22,,100.0,95.0,9.5,9.5,1.0,0.0,0
+X1 evaluated controller,steady,80,22,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,80,22,0.0,100.0,100.0,10.0,10.0,0.95,0.0,0
+X1C controller + compression,steady,80,22,,100.0,100.0,10.0,10.0,0.95,0.0,0
+P3 round-start selection,steady,80,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,steady,80,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,steady,80,23,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,steady,80,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,steady,80,24,,90.0,94.0,9.4,9.6,1.0,0.0,0
+X1 evaluated controller,steady,80,24,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,80,24,0.0,90.0,98.0,9.8,10.0,0.9400000000000001,0.0,0
+X1C controller + compression,steady,80,24,,100.0,99.0,9.9,9.9,0.9400000000000001,0.0,0
+P3 round-start selection,steady,80,25,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,80,25,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,80,25,0.0,100.0,100.0,10.0,10.0,0.97,0.0,0
+X1C controller + compression,steady,80,25,,100.0,100.0,10.0,10.0,0.97,0.0,0
+P3 round-start selection,steady,80,26,,100.0,95.0,9.5,9.5,1.0,0.0,0
+X1 evaluated controller,steady,80,26,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,80,26,0.0,100.0,100.0,10.0,10.0,0.93,0.0,0
+X1C controller + compression,steady,80,26,,100.0,100.0,10.0,10.0,0.93,0.0,0
+P3 round-start selection,steady,80,27,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,steady,80,27,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,80,27,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,steady,80,27,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,steady,80,28,,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1 evaluated controller,steady,80,28,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,80,28,0.0,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1C controller + compression,steady,80,28,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P3 round-start selection,steady,80,29,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,steady,80,29,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,80,29,0.0,100.0,100.0,10.0,10.0,0.9700000000000001,0.0,0
+X1C controller + compression,steady,80,29,,100.0,100.0,10.0,10.0,0.9700000000000001,0.0,0
+P3 round-start selection,steady,90,0,,100.0,97.0,9.7,9.7,1.0,0.0,0
+X1 evaluated controller,steady,90,0,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,90,0,0.0,100.0,100.0,10.0,10.0,0.9700000000000001,0.0,0
+X1C controller + compression,steady,90,0,,100.0,100.0,10.0,10.0,0.9700000000000001,0.0,0
+P3 round-start selection,steady,90,1,,90.0,92.0,9.2,9.5,1.0,0.0,0
+X1 evaluated controller,steady,90,1,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,90,1,0.0,90.0,97.0,9.7,10.0,0.93,0.0,0
+X1C controller + compression,steady,90,1,,100.0,99.0,9.9,9.9,0.93,0.0,0
+P3 round-start selection,steady,90,2,,90.0,93.0,9.3,9.6,1.0,0.0,0
+X1 evaluated controller,steady,90,2,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,90,2,0.0,90.0,97.0,9.7,10.0,0.9400000000000001,0.0,0
+X1C controller + compression,steady,90,2,,100.0,99.0,9.9,9.9,0.9400000000000001,0.0,0
+P3 round-start selection,steady,90,3,,90.0,92.0,9.2,9.5,1.0,0.0,0
+X1 evaluated controller,steady,90,3,,100.0,94.0,9.4,9.3,1.0,0.0,0
+P7 JCDO-class compression,steady,90,3,0.0,90.0,97.0,9.7,10.0,0.9199999999999999,0.0,0
+X1C controller + compression,steady,90,3,,100.0,99.0,9.9,9.8,0.9199999999999999,0.0,0
+P3 round-start selection,steady,90,4,,90.0,90.0,9.0,9.4,1.0,0.0,0
+X1 evaluated controller,steady,90,4,,100.0,94.0,9.4,9.3,1.0,0.0,0
+P7 JCDO-class compression,steady,90,4,0.0,90.0,96.0,9.6,10.0,0.9400000000000001,0.0,0
+X1C controller + compression,steady,90,4,,100.0,99.0,9.9,9.8,0.9400000000000001,0.0,0
+P3 round-start selection,steady,90,5,,90.0,89.0,8.9,9.3,1.0,0.0,0
+X1 evaluated controller,steady,90,5,,100.0,92.0,9.2,9.2,1.0,0.0,0
+P7 JCDO-class compression,steady,90,5,0.0,90.0,96.0,9.6,10.0,0.9099999999999999,0.0,0
+X1C controller + compression,steady,90,5,,100.0,99.0,9.9,9.9,0.9099999999999999,0.0,0
+P3 round-start selection,steady,90,6,,90.0,94.0,9.4,9.6,1.0,0.0,0
+X1 evaluated controller,steady,90,6,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,90,6,0.0,90.0,98.0,9.8,10.0,0.9400000000000001,0.0,0
+X1C controller + compression,steady,90,6,,100.0,99.0,9.9,9.9,0.9400000000000001,0.0,0
+P3 round-start selection,steady,90,7,,100.0,94.0,9.4,9.4,1.0,0.0,0
+X1 evaluated controller,steady,90,7,,100.0,94.0,9.4,9.4,1.0,0.0,0
+P7 JCDO-class compression,steady,90,7,0.0,100.0,100.0,10.0,10.0,0.9,0.0,0
+X1C controller + compression,steady,90,7,,100.0,100.0,10.0,10.0,0.9,0.0,0
+P3 round-start selection,steady,90,8,,90.0,88.0,8.8,9.4,1.0,0.0,0
+X1 evaluated controller,steady,90,8,,100.0,92.0,9.2,9.2,1.0,0.0,0
+P7 JCDO-class compression,steady,90,8,0.0,90.0,94.0,9.4,10.0,0.9100000000000001,0.0,0
+X1C controller + compression,steady,90,8,,100.0,98.0,9.8,9.8,0.9100000000000001,0.0,0
+P3 round-start selection,steady,90,9,,90.0,96.0,9.6,9.7,1.0,0.0,0
+X1 evaluated controller,steady,90,9,,90.0,98.0,9.8,9.9,1.0,0.0,0
+P7 JCDO-class compression,steady,90,9,0.0,90.0,99.0,9.9,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,steady,90,9,,90.0,99.0,9.9,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,steady,90,10,,90.0,92.0,9.2,9.5,1.0,0.0,0
+X1 evaluated controller,steady,90,10,,100.0,94.0,9.4,9.4,1.0,0.0,0
+P7 JCDO-class compression,steady,90,10,0.0,90.0,97.0,9.7,10.0,0.93,0.0,0
+X1C controller + compression,steady,90,10,,100.0,99.0,9.9,9.9,0.93,0.0,0
+P3 round-start selection,steady,90,11,,100.0,95.0,9.5,9.5,1.0,0.0,0
+X1 evaluated controller,steady,90,11,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,90,11,0.0,100.0,100.0,10.0,10.0,0.9200000000000002,0.0,0
+X1C controller + compression,steady,90,11,,100.0,100.0,10.0,10.0,0.9200000000000002,0.0,0
+P3 round-start selection,steady,90,12,,100.0,95.0,9.5,9.5,1.0,0.0,0
+X1 evaluated controller,steady,90,12,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,90,12,0.0,100.0,100.0,10.0,10.0,0.9200000000000002,0.0,0
+X1C controller + compression,steady,90,12,,100.0,100.0,10.0,10.0,0.9200000000000002,0.0,0
+P3 round-start selection,steady,90,13,,100.0,97.0,9.7,9.7,1.0,0.0,0
+X1 evaluated controller,steady,90,13,,100.0,97.0,9.7,9.7,1.0,0.0,0
+P7 JCDO-class compression,steady,90,13,0.0,100.0,100.0,10.0,10.0,0.9600000000000002,0.0,0
+X1C controller + compression,steady,90,13,,100.0,100.0,10.0,10.0,0.9600000000000002,0.0,0
+P3 round-start selection,steady,90,14,,100.0,95.0,9.5,9.5,1.0,0.0,0
+X1 evaluated controller,steady,90,14,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,90,14,0.0,100.0,100.0,10.0,10.0,0.9500000000000002,0.0,0
+X1C controller + compression,steady,90,14,,100.0,100.0,10.0,10.0,0.9500000000000002,0.0,0
+P3 round-start selection,steady,90,15,,100.0,97.0,9.7,9.7,1.0,0.0,0
+X1 evaluated controller,steady,90,15,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,90,15,0.0,100.0,100.0,10.0,10.0,0.9700000000000001,0.0,0
+X1C controller + compression,steady,90,15,,100.0,100.0,10.0,10.0,0.9700000000000001,0.0,0
+P3 round-start selection,steady,90,16,,90.0,93.0,9.3,9.8,1.0,0.0,0
+X1 evaluated controller,steady,90,16,,100.0,97.0,9.7,9.7,1.0,0.0,0
+P7 JCDO-class compression,steady,90,16,0.0,90.0,95.0,9.5,10.0,0.97,0.0,0
+X1C controller + compression,steady,90,16,,100.0,99.0,9.9,9.9,0.97,0.0,0
+P3 round-start selection,steady,90,17,,100.0,94.0,9.4,9.4,1.0,0.0,0
+X1 evaluated controller,steady,90,17,,100.0,96.0,9.6,9.6,1.0,0.0,0
+P7 JCDO-class compression,steady,90,17,0.0,100.0,100.0,10.0,10.0,0.9600000000000002,0.0,0
+X1C controller + compression,steady,90,17,,100.0,100.0,10.0,10.0,0.9600000000000002,0.0,0
+P3 round-start selection,steady,90,18,,100.0,94.0,9.4,9.4,1.0,0.0,0
+X1 evaluated controller,steady,90,18,,100.0,94.0,9.4,9.4,1.0,0.0,0
+P7 JCDO-class compression,steady,90,18,0.0,100.0,100.0,10.0,10.0,0.9099999999999999,0.0,0
+X1C controller + compression,steady,90,18,,100.0,100.0,10.0,10.0,0.9099999999999999,0.0,0
+P3 round-start selection,steady,90,19,,90.0,92.0,9.2,9.6,1.0,0.0,0
+X1 evaluated controller,steady,90,19,,100.0,96.0,9.6,9.6,1.0,0.0,0
+P7 JCDO-class compression,steady,90,19,0.0,90.0,96.0,9.6,10.0,0.9600000000000002,0.0,0
+X1C controller + compression,steady,90,19,,100.0,99.0,9.9,9.9,0.9600000000000002,0.0,0
+P3 round-start selection,steady,90,20,,100.0,92.0,9.2,9.2,1.0,0.0,0
+X1 evaluated controller,steady,90,20,,100.0,94.0,9.4,9.4,1.0,0.0,0
+P7 JCDO-class compression,steady,90,20,0.0,100.0,100.0,10.0,10.0,0.9299999999999999,0.0,0
+X1C controller + compression,steady,90,20,,100.0,100.0,10.0,10.0,0.9299999999999999,0.0,0
+P3 round-start selection,steady,90,21,,90.0,88.0,8.8,9.3,1.0,0.0,0
+X1 evaluated controller,steady,90,21,,100.0,92.0,9.2,9.2,1.0,0.0,0
+P7 JCDO-class compression,steady,90,21,0.0,90.0,95.0,9.5,10.0,0.9099999999999999,0.0,0
+X1C controller + compression,steady,90,21,,100.0,98.0,9.8,9.8,0.9099999999999999,0.0,0
+P3 round-start selection,steady,90,22,,90.0,92.0,9.2,9.5,1.0,0.0,0
+X1 evaluated controller,steady,90,22,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,90,22,0.0,90.0,97.0,9.7,10.0,0.9400000000000001,0.0,0
+X1C controller + compression,steady,90,22,,100.0,99.0,9.9,9.9,0.9400000000000001,0.0,0
+P3 round-start selection,steady,90,23,,100.0,91.0,9.1,9.1,1.0,0.0,0
+X1 evaluated controller,steady,90,23,,100.0,92.0,9.2,9.1,1.0,0.0,0
+P7 JCDO-class compression,steady,90,23,0.0,100.0,100.0,10.0,10.0,0.8800000000000001,0.0,0
+X1C controller + compression,steady,90,23,,100.0,100.0,10.0,10.0,0.8800000000000001,0.0,0
+P3 round-start selection,steady,90,24,,100.0,97.0,9.7,9.7,1.0,0.0,0
+X1 evaluated controller,steady,90,24,,100.0,97.0,9.7,9.7,1.0,0.0,0
+P7 JCDO-class compression,steady,90,24,0.0,100.0,100.0,10.0,10.0,0.9600000000000002,0.0,0
+X1C controller + compression,steady,90,24,,100.0,100.0,10.0,10.0,0.9600000000000002,0.0,0
+P3 round-start selection,steady,90,25,,100.0,97.0,9.7,9.7,1.0,0.0,0
+X1 evaluated controller,steady,90,25,,100.0,97.0,9.7,9.7,1.0,0.0,0
+P7 JCDO-class compression,steady,90,25,0.0,100.0,100.0,10.0,10.0,0.9600000000000002,0.0,0
+X1C controller + compression,steady,90,25,,100.0,100.0,10.0,10.0,0.9600000000000002,0.0,0
+P3 round-start selection,steady,90,26,,100.0,96.0,9.6,9.6,1.0,0.0,0
+X1 evaluated controller,steady,90,26,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,steady,90,26,0.0,100.0,100.0,10.0,10.0,0.97,0.0,0
+X1C controller + compression,steady,90,26,,100.0,100.0,10.0,10.0,0.97,0.0,0
+P3 round-start selection,steady,90,27,,90.0,93.0,9.3,9.6,1.0,0.0,0
+X1 evaluated controller,steady,90,27,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,90,27,0.0,90.0,97.0,9.7,10.0,0.95,0.0,0
+X1C controller + compression,steady,90,27,,100.0,99.0,9.9,9.9,0.95,0.0,0
+P3 round-start selection,steady,90,28,,90.0,92.0,9.2,9.3,1.0,0.0,0
+X1 evaluated controller,steady,90,28,,100.0,92.0,9.2,9.2,1.0,0.0,0
+P7 JCDO-class compression,steady,90,28,0.0,90.0,99.0,9.9,10.0,0.9000000000000001,0.0,0
+X1C controller + compression,steady,90,28,,100.0,99.0,9.9,9.9,0.9000000000000001,0.0,0
+P3 round-start selection,steady,90,29,,90.0,89.0,8.9,9.1,1.0,0.0,0
+X1 evaluated controller,steady,90,29,,100.0,91.0,9.1,9.0,1.0,0.0,0
+P7 JCDO-class compression,steady,90,29,0.0,90.0,98.0,9.8,10.0,0.8699999999999999,0.0,0
+X1C controller + compression,steady,90,29,,100.0,99.0,9.9,9.9,0.8699999999999999,0.0,0
+P3 round-start selection,steady,100,0,,90.0,85.0,8.5,8.9,1.0,0.0,0
+X1 evaluated controller,steady,100,0,,100.0,89.0,8.9,8.9,1.0,0.0,0
+P7 JCDO-class compression,steady,100,0,0.2,90.0,96.0,9.6,10.0,0.72,0.0,0
+X1C controller + compression,steady,100,0,,100.0,99.0,9.9,9.9,0.8800000000000001,0.0,0
+P3 round-start selection,steady,100,1,,90.0,85.0,8.5,8.9,1.0,0.0,0
+X1 evaluated controller,steady,100,1,,100.0,89.0,8.9,8.9,1.0,0.0,0
+P7 JCDO-class compression,steady,100,1,0.2,90.0,96.0,9.6,10.0,0.72,0.0,0
+X1C controller + compression,steady,100,1,,100.0,99.0,9.9,9.9,0.8700000000000001,0.0,0
+P3 round-start selection,steady,100,2,,90.0,85.0,8.5,8.9,1.0,0.0,0
+X1 evaluated controller,steady,100,2,,100.0,89.0,8.9,8.9,1.0,0.0,0
+P7 JCDO-class compression,steady,100,2,0.2,90.0,96.0,9.6,10.0,0.68,0.0,0
+X1C controller + compression,steady,100,2,,100.0,99.0,9.9,9.9,0.8099999999999999,0.0,0
+P3 round-start selection,steady,100,3,,90.0,85.0,8.5,9.0,1.0,0.0,0
+X1 evaluated controller,steady,100,3,,90.0,91.0,9.1,9.2,1.0,0.0,0
+P7 JCDO-class compression,steady,100,3,0.2,90.0,95.0,9.5,10.0,0.75,0.0,0
+X1C controller + compression,steady,100,3,,90.0,97.0,9.7,9.8,0.9200000000000002,0.0,0
+P3 round-start selection,steady,100,4,,90.0,83.0,8.3,8.7,1.0,0.0,0
+X1 evaluated controller,steady,100,4,,100.0,87.0,8.7,8.7,1.0,0.0,0
+P7 JCDO-class compression,steady,100,4,0.2,90.0,95.0,9.5,9.9,0.6900000000000001,0.0,0
+X1C controller + compression,steady,100,4,,100.0,99.0,9.9,9.9,0.82,0.0,0
+P3 round-start selection,steady,100,5,,90.0,89.0,8.9,9.2,1.0,0.0,0
+X1 evaluated controller,steady,100,5,,100.0,93.0,9.3,9.3,1.0,0.0,0
+P7 JCDO-class compression,steady,100,5,0.2,90.0,97.0,9.7,10.0,0.7299999999999999,0.0,0
+X1C controller + compression,steady,100,5,,100.0,99.0,9.9,9.9,0.9,0.0,0
+P3 round-start selection,steady,100,6,,90.0,90.0,9.0,9.2,1.0,0.0,0
+X1 evaluated controller,steady,100,6,,100.0,92.0,9.2,9.2,1.0,0.0,0
+P7 JCDO-class compression,steady,100,6,0.2,90.0,98.0,9.8,10.0,0.73,0.0,0
+X1C controller + compression,steady,100,6,,100.0,99.0,9.9,9.9,0.8699999999999999,0.0,0
+P3 round-start selection,steady,100,7,,90.0,86.0,8.6,9.1,1.0,0.0,0
+X1 evaluated controller,steady,100,7,,90.0,89.0,8.9,9.0,1.0,0.0,0
+P7 JCDO-class compression,steady,100,7,0.2,90.0,95.0,9.5,10.0,0.7,0.0,0
+X1C controller + compression,steady,100,7,,90.0,98.0,9.8,9.9,0.8699999999999999,0.0,0
+P3 round-start selection,steady,100,8,,90.0,90.0,9.0,9.2,1.0,0.0,0
+X1 evaluated controller,steady,100,8,,100.0,91.0,9.1,9.1,1.0,0.0,0
+P7 JCDO-class compression,steady,100,8,0.2,90.0,98.0,9.8,10.0,0.73,0.0,0
+X1C controller + compression,steady,100,8,,100.0,99.0,9.9,9.9,0.89,0.0,0
+P3 round-start selection,steady,100,9,,90.0,86.0,8.6,8.7,1.0,0.0,0
+X1 evaluated controller,steady,100,9,,100.0,87.0,8.7,8.7,1.0,0.0,0
+P7 JCDO-class compression,steady,100,9,0.2,90.0,99.0,9.9,10.0,0.67,0.0,0
+X1C controller + compression,steady,100,9,,90.0,98.0,9.8,9.9,0.8300000000000001,0.0,0
+P3 round-start selection,steady,100,10,,90.0,87.0,8.7,9.2,1.0,0.0,0
+X1 evaluated controller,steady,100,10,,90.0,92.0,9.2,9.3,1.0,0.0,0
+P7 JCDO-class compression,steady,100,10,0.2,90.0,95.0,9.5,10.0,0.72,0.0,0
+X1C controller + compression,steady,100,10,,90.0,98.0,9.8,9.9,0.8700000000000001,0.0,0
+P3 round-start selection,steady,100,11,,90.0,90.0,9.0,9.2,1.0,0.0,0
+X1 evaluated controller,steady,100,11,,100.0,91.0,9.1,9.1,1.0,0.0,0
+P7 JCDO-class compression,steady,100,11,0.2,90.0,98.0,9.8,10.0,0.74,0.0,0
+X1C controller + compression,steady,100,11,,100.0,99.0,9.9,9.9,0.9,0.0,0
+P3 round-start selection,steady,100,12,,90.0,88.0,8.8,9.0,1.0,0.0,0
+X1 evaluated controller,steady,100,12,,100.0,92.0,9.2,9.2,1.0,0.0,0
+P7 JCDO-class compression,steady,100,12,0.2,90.0,98.0,9.8,10.0,0.74,0.0,0
+X1C controller + compression,steady,100,12,,90.0,98.0,9.8,9.9,0.9000000000000001,0.0,0
+P3 round-start selection,steady,100,13,,90.0,88.0,8.8,9.1,1.0,0.0,0
+X1 evaluated controller,steady,100,13,,100.0,91.0,9.1,9.0,1.0,0.0,0
+P7 JCDO-class compression,steady,100,13,0.2,90.0,97.0,9.7,10.0,0.7199999999999999,0.0,0
+X1C controller + compression,steady,100,13,,100.0,99.0,9.9,9.8,0.8699999999999999,0.0,0
+P3 round-start selection,steady,100,14,,100.0,95.0,9.5,9.5,1.0,0.0,0
+X1 evaluated controller,steady,100,14,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,100,14,0.2,100.0,100.0,10.0,10.0,0.78,0.0,0
+X1C controller + compression,steady,100,14,,100.0,100.0,10.0,10.0,0.93,0.0,0
+P3 round-start selection,steady,100,15,,90.0,86.0,8.6,9.0,1.0,0.0,0
+X1 evaluated controller,steady,100,15,,100.0,90.0,9.0,9.0,1.0,0.0,0
+P7 JCDO-class compression,steady,100,15,0.2,90.0,95.0,9.5,9.9,0.7299999999999999,0.0,0
+X1C controller + compression,steady,100,15,,100.0,99.0,9.9,9.9,0.8600000000000001,0.0,0
+P3 round-start selection,steady,100,16,,90.0,86.0,8.6,9.1,1.0,0.0,0
+X1 evaluated controller,steady,100,16,,100.0,90.0,9.0,9.0,1.0,0.0,0
+P7 JCDO-class compression,steady,100,16,0.2,90.0,95.0,9.5,10.0,0.76,0.0,0
+X1C controller + compression,steady,100,16,,100.0,99.0,9.9,9.9,0.8600000000000001,0.0,0
+P3 round-start selection,steady,100,17,,90.0,92.0,9.2,9.3,1.0,0.0,0
+X1 evaluated controller,steady,100,17,,100.0,93.0,9.3,9.3,1.0,0.0,0
+P7 JCDO-class compression,steady,100,17,0.2,90.0,99.0,9.9,10.0,0.75,0.0,0
+X1C controller + compression,steady,100,17,,100.0,99.0,9.9,9.9,0.9099999999999999,0.0,0
+P3 round-start selection,steady,100,18,,90.0,90.0,9.0,9.3,1.0,0.0,0
+X1 evaluated controller,steady,100,18,,100.0,92.0,9.2,9.2,1.0,0.0,0
+P7 JCDO-class compression,steady,100,18,0.2,90.0,97.0,9.7,10.0,0.74,0.0,0
+X1C controller + compression,steady,100,18,,100.0,99.0,9.9,9.9,0.9000000000000001,0.0,0
+P3 round-start selection,steady,100,19,,90.0,85.0,8.5,9.3,1.0,0.0,0
+X1 evaluated controller,steady,100,19,,90.0,91.0,9.1,9.2,1.0,0.0,0
+P7 JCDO-class compression,steady,100,19,0.2,90.0,92.0,9.2,10.0,0.75,0.0,0
+X1C controller + compression,steady,100,19,,90.0,97.0,9.7,9.8,0.9,0.0,0
+P3 round-start selection,steady,100,20,,90.0,94.0,9.4,9.6,1.0,0.0,0
+X1 evaluated controller,steady,100,20,,100.0,95.0,9.5,9.5,1.0,0.0,0
+P7 JCDO-class compression,steady,100,20,0.2,90.0,98.0,9.8,10.0,0.8100000000000002,0.0,0
+X1C controller + compression,steady,100,20,,100.0,99.0,9.9,9.9,0.95,0.0,0
+P3 round-start selection,steady,100,21,,90.0,88.0,8.8,9.2,1.0,0.0,0
+X1 evaluated controller,steady,100,21,,100.0,92.0,9.2,9.1,1.0,0.0,0
+P7 JCDO-class compression,steady,100,21,0.2,90.0,96.0,9.6,10.0,0.7299999999999999,0.0,0
+X1C controller + compression,steady,100,21,,100.0,99.0,9.9,9.8,0.8800000000000001,0.0,0
+P3 round-start selection,steady,100,22,,90.0,90.0,9.0,9.1,1.0,0.0,0
+X1 evaluated controller,steady,100,22,,100.0,91.0,9.1,9.1,1.0,0.0,0
+P7 JCDO-class compression,steady,100,22,0.2,90.0,99.0,9.9,10.0,0.73,0.0,0
+X1C controller + compression,steady,100,22,,90.0,98.0,9.8,9.9,0.9,0.0,0
+P3 round-start selection,steady,100,23,,90.0,86.0,8.6,9.1,1.0,0.0,0
+X1 evaluated controller,steady,100,23,,90.0,89.0,8.9,9.0,1.0,0.0,0
+P7 JCDO-class compression,steady,100,23,0.2,90.0,95.0,9.5,10.0,0.74,0.0,0
+X1C controller + compression,steady,100,23,,90.0,98.0,9.8,9.9,0.9,0.0,0
+P3 round-start selection,steady,100,24,,90.0,87.0,8.7,9.0,1.0,0.0,0
+X1 evaluated controller,steady,100,24,,100.0,90.0,9.0,9.0,1.0,0.0,0
+P7 JCDO-class compression,steady,100,24,0.2,90.0,97.0,9.7,10.0,0.7300000000000001,0.0,0
+X1C controller + compression,steady,100,24,,100.0,99.0,9.9,9.9,0.8800000000000001,0.0,0
+P3 round-start selection,steady,100,25,,90.0,92.0,9.2,9.5,1.0,0.0,0
+X1 evaluated controller,steady,100,25,,100.0,94.0,9.4,9.4,1.0,0.0,0
+P7 JCDO-class compression,steady,100,25,0.2,90.0,97.0,9.7,10.0,0.8000000000000002,0.0,0
+X1C controller + compression,steady,100,25,,100.0,99.0,9.9,9.9,0.9299999999999999,0.0,0
+P3 round-start selection,steady,100,26,,100.0,89.0,8.9,8.9,1.0,0.0,0
+X1 evaluated controller,steady,100,26,,100.0,91.0,9.1,9.1,1.0,0.0,0
+P7 JCDO-class compression,steady,100,26,0.2,100.0,100.0,10.0,10.0,0.7,0.0,0
+X1C controller + compression,steady,100,26,,100.0,100.0,10.0,10.0,0.86,0.0,0
+P3 round-start selection,steady,100,27,,100.0,93.0,9.3,9.3,1.0,0.0,0
+X1 evaluated controller,steady,100,27,,100.0,93.0,9.3,9.3,1.0,0.0,0
+P7 JCDO-class compression,steady,100,27,0.2,100.0,100.0,10.0,10.0,0.73,0.0,0
+X1C controller + compression,steady,100,27,,100.0,100.0,10.0,10.0,0.8900000000000002,0.0,0
+P3 round-start selection,steady,100,28,,100.0,89.0,8.9,8.9,1.0,0.0,0
+X1 evaluated controller,steady,100,28,,100.0,91.0,9.1,9.1,1.0,0.0,0
+P7 JCDO-class compression,steady,100,28,0.2,100.0,100.0,10.0,10.0,0.69,0.0,0
+X1C controller + compression,steady,100,28,,100.0,100.0,10.0,10.0,0.85,0.0,0
+P3 round-start selection,steady,100,29,,90.0,89.0,8.9,9.3,1.0,0.0,0
+X1 evaluated controller,steady,100,29,,100.0,93.0,9.3,9.3,1.0,0.0,0
+P7 JCDO-class compression,steady,100,29,0.2,90.0,96.0,9.6,10.0,0.74,0.0,0
+X1C controller + compression,steady,100,29,,100.0,99.0,9.9,9.9,0.9,0.0,0
+P3 round-start selection,steady,110,0,,90.0,80.0,8.0,8.8,1.0,0.0,0
+X1 evaluated controller,steady,110,0,,100.0,86.0,8.6,8.6,1.0,0.0,0
+P7 JCDO-class compression,steady,110,0,0.2,90.0,92.0,9.2,10.0,0.6599999999999999,0.0,0
+X1C controller + compression,steady,110,0,,100.0,98.0,9.8,9.8,0.8200000000000001,0.0,0
+P3 round-start selection,steady,110,1,,90.0,85.0,8.5,9.0,1.0,0.0,0
+X1 evaluated controller,steady,110,1,,100.0,90.0,9.0,8.9,1.0,0.0,0
+P7 JCDO-class compression,steady,110,1,0.2,90.0,95.0,9.5,10.0,0.71,0.0,0
+X1C controller + compression,steady,110,1,,100.0,99.0,9.9,9.8,0.8600000000000001,0.0,0
+P3 round-start selection,steady,110,2,,90.0,83.0,8.3,8.6,1.0,0.0,0
+X1 evaluated controller,steady,110,2,,90.0,85.0,8.5,8.6,1.0,0.0,0
+P7 JCDO-class compression,steady,110,2,0.2,90.0,97.0,9.7,10.0,0.6799999999999999,0.0,0
+X1C controller + compression,steady,110,2,,90.0,98.0,9.8,9.9,0.8200000000000001,0.0,0
+P3 round-start selection,steady,110,3,,90.0,81.0,8.1,8.5,1.0,0.0,0
+X1 evaluated controller,steady,110,3,,100.0,86.0,8.6,8.6,1.0,0.0,0
+P7 JCDO-class compression,steady,110,3,0.2,90.0,96.0,9.6,10.0,0.65,0.0,0
+X1C controller + compression,steady,110,3,,100.0,99.0,9.9,9.9,0.8200000000000001,0.0,0
+P3 round-start selection,steady,110,4,,90.0,83.0,8.3,8.8,1.0,0.0,0
+X1 evaluated controller,steady,110,4,,100.0,87.0,8.7,8.6,1.0,0.0,0
+P7 JCDO-class compression,steady,110,4,0.2,90.0,95.0,9.5,10.0,0.67,0.0,0
+X1C controller + compression,steady,110,4,,100.0,98.0,9.8,9.7,0.82,0.0,0
+P3 round-start selection,steady,110,5,,90.0,85.0,8.5,8.9,1.0,0.0,0
+X1 evaluated controller,steady,110,5,,100.0,90.0,9.0,9.0,1.0,0.0,0
+P7 JCDO-class compression,steady,110,5,0.2,90.0,96.0,9.6,10.0,0.6799999999999999,0.0,0
+X1C controller + compression,steady,110,5,,100.0,99.0,9.9,9.9,0.8500000000000002,0.0,0
+P3 round-start selection,steady,110,6,,90.0,87.0,8.7,8.8,1.0,0.0,0
+X1 evaluated controller,steady,110,6,,100.0,88.0,8.8,8.8,1.0,0.0,0
+P7 JCDO-class compression,steady,110,6,0.2,90.0,99.0,9.9,10.0,0.67,0.0,0
+X1C controller + compression,steady,110,6,,100.0,99.0,9.9,9.9,0.8400000000000001,0.0,0
+P3 round-start selection,steady,110,7,,90.0,82.0,8.2,8.9,1.0,0.0,0
+X1 evaluated controller,steady,110,7,,100.0,86.0,8.6,8.6,1.0,0.0,0
+P7 JCDO-class compression,steady,110,7,0.2,90.0,93.0,9.3,10.0,0.6699999999999999,0.0,0
+X1C controller + compression,steady,110,7,,100.0,97.0,9.7,9.7,0.8300000000000001,0.0,0
+P3 round-start selection,steady,110,8,,90.0,78.0,7.8,8.5,1.0,0.0,0
+X1 evaluated controller,steady,110,8,,100.0,85.0,8.5,8.5,1.0,0.0,0
+P7 JCDO-class compression,steady,110,8,0.2,90.0,93.0,9.3,10.0,0.6399999999999999,0.0,0
+X1C controller + compression,steady,110,8,,100.0,98.0,9.8,9.8,0.78,0.0,0
+P3 round-start selection,steady,110,9,,90.0,81.0,8.1,8.7,1.0,0.0,0
+X1 evaluated controller,steady,110,9,,100.0,88.0,8.8,8.7,1.0,0.0,0
+P7 JCDO-class compression,steady,110,9,0.2,90.0,92.0,9.2,9.8,0.6699999999999998,0.0,0
+X1C controller + compression,steady,110,9,,100.0,99.0,9.9,9.8,0.82,0.0,0
+P3 round-start selection,steady,110,10,,90.0,79.0,7.9,8.5,1.0,0.0,0
+X1 evaluated controller,steady,110,10,,100.0,84.0,8.4,8.4,1.0,0.0,0
+P7 JCDO-class compression,steady,110,10,0.2,90.0,93.0,9.3,9.9,0.65,0.0,0
+X1C controller + compression,steady,110,10,,100.0,98.0,9.8,9.8,0.7899999999999999,0.0,0
+P3 round-start selection,steady,110,11,,90.0,88.0,8.8,8.9,1.0,0.0,0
+X1 evaluated controller,steady,110,11,,100.0,89.0,8.9,8.9,1.0,0.0,0
+P7 JCDO-class compression,steady,110,11,0.2,90.0,99.0,9.9,10.0,0.6599999999999999,0.0,0
+X1C controller + compression,steady,110,11,,100.0,99.0,9.9,9.9,0.82,0.0,0
+P3 round-start selection,steady,110,12,,90.0,85.0,8.5,9.1,1.0,0.0,0
+X1 evaluated controller,steady,110,12,,100.0,89.0,8.9,8.9,1.0,0.0,0
+P7 JCDO-class compression,steady,110,12,0.2,90.0,94.0,9.4,10.0,0.7,0.0,0
+X1C controller + compression,steady,110,12,,100.0,98.0,9.8,9.8,0.8400000000000001,0.0,0
+P3 round-start selection,steady,110,13,,90.0,79.0,7.9,8.3,1.0,0.0,0
+X1 evaluated controller,steady,110,13,,100.0,84.0,8.4,8.4,1.0,0.0,0
+P7 JCDO-class compression,steady,110,13,0.2,90.0,96.0,9.6,10.0,0.62,0.0,0
+X1C controller + compression,steady,110,13,,100.0,99.0,9.9,9.9,0.77,0.0,0
+P3 round-start selection,steady,110,14,,90.0,88.0,8.8,8.9,1.0,0.0,0
+X1 evaluated controller,steady,110,14,,90.0,88.0,8.8,8.9,1.0,0.0,0
+P7 JCDO-class compression,steady,110,14,0.2,90.0,98.0,9.8,9.9,0.69,0.0,0
+X1C controller + compression,steady,110,14,,90.0,99.0,9.9,10.0,0.85,0.0,0
+P3 round-start selection,steady,110,15,,90.0,81.0,8.1,8.6,1.0,0.0,0
+X1 evaluated controller,steady,110,15,,90.0,85.0,8.5,8.6,1.0,0.0,0
+P7 JCDO-class compression,steady,110,15,0.2,90.0,93.0,9.3,9.8,0.67,0.0,0
+X1C controller + compression,steady,110,15,,90.0,98.0,9.8,9.9,0.8200000000000001,0.0,0
+P3 round-start selection,steady,110,16,,90.0,80.0,8.0,8.7,1.0,0.0,0
+X1 evaluated controller,steady,110,16,,100.0,86.0,8.6,8.6,1.0,0.0,0
+P7 JCDO-class compression,steady,110,16,0.2,90.0,92.0,9.2,9.9,0.6799999999999999,0.0,0
+X1C controller + compression,steady,110,16,,100.0,98.0,9.8,9.8,0.8300000000000001,0.0,0
+P3 round-start selection,steady,110,17,,90.0,78.0,7.8,8.6,1.0,0.0,0
+X1 evaluated controller,steady,110,17,,100.0,85.0,8.5,8.5,1.0,0.0,0
+P7 JCDO-class compression,steady,110,17,0.2,90.0,91.0,9.1,9.9,0.6799999999999999,0.0,0
+X1C controller + compression,steady,110,17,,100.0,97.0,9.7,9.7,0.8099999999999999,0.0,0
+P3 round-start selection,steady,110,18,,100.0,90.0,9.0,9.0,1.0,0.0,0
+X1 evaluated controller,steady,110,18,,100.0,90.0,9.0,9.0,1.0,0.0,0
+P7 JCDO-class compression,steady,110,18,0.2,100.0,100.0,10.0,10.0,0.7,0.0,0
+X1C controller + compression,steady,110,18,,100.0,100.0,10.0,10.0,0.85,0.0,0
+P3 round-start selection,steady,110,19,,90.0,85.0,8.5,9.3,1.0,0.0,0
+X1 evaluated controller,steady,110,19,,100.0,92.0,9.2,9.2,1.0,0.0,0
+P7 JCDO-class compression,steady,110,19,0.2,90.0,92.0,9.2,10.0,0.76,0.0,0
+X1C controller + compression,steady,110,19,,100.0,98.0,9.8,9.8,0.9099999999999999,0.0,0
+P3 round-start selection,steady,110,20,,90.0,86.0,8.6,8.8,1.0,0.0,0
+X1 evaluated controller,steady,110,20,,100.0,89.0,8.9,8.9,1.0,0.0,0
+P7 JCDO-class compression,steady,110,20,0.2,90.0,98.0,9.8,10.0,0.69,0.0,0
+X1C controller + compression,steady,110,20,,100.0,99.0,9.9,9.9,0.8400000000000001,0.0,0
+P3 round-start selection,steady,110,21,,90.0,84.0,8.4,8.8,1.0,0.0,0
+X1 evaluated controller,steady,110,21,,100.0,90.0,9.0,8.9,1.0,0.0,0
+P7 JCDO-class compression,steady,110,21,0.2,90.0,95.0,9.5,9.9,0.71,0.0,0
+X1C controller + compression,steady,110,21,,100.0,98.0,9.8,9.8,0.85,0.0,0
+P3 round-start selection,steady,110,22,,100.0,86.0,8.6,8.6,1.0,0.0,0
+X1 evaluated controller,steady,110,22,,100.0,88.0,8.8,8.7,1.0,0.0,0
+P7 JCDO-class compression,steady,110,22,0.2,100.0,100.0,10.0,10.0,0.65,0.0,0
+X1C controller + compression,steady,110,22,,100.0,100.0,10.0,9.9,0.7899999999999999,0.0,0
+P3 round-start selection,steady,110,23,,90.0,88.0,8.8,8.9,1.0,0.0,0
+X1 evaluated controller,steady,110,23,,90.0,88.0,8.8,8.9,1.0,0.0,0
+P7 JCDO-class compression,steady,110,23,0.2,90.0,99.0,9.9,10.0,0.6699999999999998,0.0,0
+X1C controller + compression,steady,110,23,,90.0,99.0,9.9,10.0,0.8300000000000001,0.0,0
+P3 round-start selection,steady,110,24,,100.0,87.0,8.7,8.7,1.0,0.0,0
+X1 evaluated controller,steady,110,24,,100.0,88.0,8.8,8.8,1.0,0.0,0
+P7 JCDO-class compression,steady,110,24,0.2,100.0,99.0,9.9,9.9,0.6499999999999999,0.0,0
+X1C controller + compression,steady,110,24,,100.0,100.0,10.0,10.0,0.7799999999999999,0.0,0
+P3 round-start selection,steady,110,25,,100.0,82.0,8.2,8.2,1.0,0.0,0
+X1 evaluated controller,steady,110,25,,100.0,84.0,8.4,8.4,1.0,0.0,0
+P7 JCDO-class compression,steady,110,25,0.2,100.0,100.0,10.0,10.0,0.61,0.0,0
+X1C controller + compression,steady,110,25,,100.0,100.0,10.0,10.0,0.74,0.0,0
+P3 round-start selection,steady,110,26,,100.0,84.0,8.4,8.4,1.0,0.0,0
+X1 evaluated controller,steady,110,26,,100.0,85.0,8.5,8.5,1.0,0.0,0
+P7 JCDO-class compression,steady,110,26,0.2,100.0,99.0,9.9,9.9,0.64,0.0,0
+X1C controller + compression,steady,110,26,,100.0,100.0,10.0,10.0,0.78,0.0,0
+P3 round-start selection,steady,110,27,,90.0,80.0,8.0,8.5,1.0,0.0,0
+X1 evaluated controller,steady,110,27,,100.0,85.0,8.5,8.5,1.0,0.0,0
+P7 JCDO-class compression,steady,110,27,0.2,90.0,95.0,9.5,10.0,0.63,0.0,0
+X1C controller + compression,steady,110,27,,90.0,98.0,9.8,9.9,0.7899999999999999,0.0,0
+P3 round-start selection,steady,110,28,,90.0,91.0,9.1,9.3,1.0,0.0,0
+X1 evaluated controller,steady,110,28,,100.0,92.0,9.2,9.2,1.0,0.0,0
+P7 JCDO-class compression,steady,110,28,0.2,90.0,98.0,9.8,10.0,0.71,0.0,0
+X1C controller + compression,steady,110,28,,100.0,99.0,9.9,9.9,0.8600000000000001,0.0,0
+P3 round-start selection,steady,110,29,,90.0,83.0,8.3,8.8,1.0,0.0,0
+X1 evaluated controller,steady,110,29,,100.0,87.0,8.7,8.7,1.0,0.0,0
+P7 JCDO-class compression,steady,110,29,0.2,90.0,95.0,9.5,10.0,0.65,0.0,0
+X1C controller + compression,steady,110,29,,100.0,99.0,9.9,9.9,0.82,0.0,0
+P3 round-start selection,steady,120,0,,90.0,74.0,7.4,8.1,1.0,0.0,0
+X1 evaluated controller,steady,120,0,,90.0,78.0,7.8,7.9,1.0,0.0,0
+P7 JCDO-class compression,steady,120,0,0.2,90.0,91.0,9.1,9.8,0.6,0.0,0
+X1C controller + compression,steady,120,0,,100.0,97.0,9.7,9.7,0.72,0.0,0
+P3 round-start selection,steady,120,1,,90.0,82.0,8.2,8.3,1.0,0.0,0
+X1 evaluated controller,steady,120,1,,100.0,84.0,8.4,8.4,1.0,0.0,0
+P7 JCDO-class compression,steady,120,1,0.2,90.0,96.0,9.6,9.7,0.63,0.0,0
+X1C controller + compression,steady,120,1,,100.0,99.0,9.9,9.9,0.74,0.0,0
+P3 round-start selection,steady,120,2,,90.0,74.0,7.4,7.9,1.0,0.0,0
+X1 evaluated controller,steady,120,2,,100.0,80.0,8.0,8.0,1.0,0.0,0
+P7 JCDO-class compression,steady,120,2,0.2,90.0,94.0,9.4,9.9,0.58,0.0,0
+X1C controller + compression,steady,120,2,,100.0,98.0,9.8,9.8,0.7300000000000001,0.0,0
+P3 round-start selection,steady,120,3,,90.0,80.0,8.0,8.1,1.0,0.0,0
+X1 evaluated controller,steady,120,3,,100.0,81.0,8.1,8.1,1.0,0.0,0
+P7 JCDO-class compression,steady,120,3,0.2,90.0,98.0,9.8,9.9,0.6100000000000001,0.0,0
+X1C controller + compression,steady,120,3,,100.0,99.0,9.9,9.9,0.74,0.0,0
+P3 round-start selection,steady,120,4,,90.0,74.0,7.4,7.9,1.0,0.0,0
+X1 evaluated controller,steady,120,4,,100.0,82.0,8.2,8.2,1.0,0.0,0
+P7 JCDO-class compression,steady,120,4,0.2,90.0,92.0,9.2,9.7,0.59,0.0,0
+X1C controller + compression,steady,120,4,,100.0,99.0,9.9,9.9,0.7,0.0,0
+P3 round-start selection,steady,120,5,,90.0,65.0,6.5,7.4,1.0,0.0,0
+X1 evaluated controller,steady,120,5,,100.0,72.0,7.2,7.2,1.0,0.0,0
+P7 JCDO-class compression,steady,120,5,0.2,90.0,86.0,8.6,9.5,0.5800000000000001,0.0,0
+X1C controller + compression,steady,120,5,,100.0,96.0,9.6,9.6,0.6499999999999999,0.0,0
+P3 round-start selection,steady,120,6,,90.0,77.0,7.7,8.0,1.0,0.0,0
+X1 evaluated controller,steady,120,6,,100.0,80.0,8.0,8.0,1.0,0.0,0
+P7 JCDO-class compression,steady,120,6,0.2,90.0,97.0,9.7,10.0,0.6,0.0,0
+X1C controller + compression,steady,120,6,,100.0,98.0,9.8,9.8,0.7199999999999999,0.0,0
+P3 round-start selection,steady,120,7,,90.0,79.0,7.9,8.2,1.0,0.0,0
+X1 evaluated controller,steady,120,7,,100.0,81.0,8.1,8.1,1.0,0.0,0
+P7 JCDO-class compression,steady,120,7,0.2,90.0,95.0,9.5,9.8,0.61,0.0,0
+X1C controller + compression,steady,120,7,,100.0,98.0,9.8,9.8,0.72,0.0,0
+P3 round-start selection,steady,120,8,,90.0,75.0,7.5,8.2,1.0,0.0,0
+X1 evaluated controller,steady,120,8,,100.0,82.0,8.2,8.1,1.0,0.0,0
+P7 JCDO-class compression,steady,120,8,0.2,90.0,93.0,9.3,10.0,0.61,0.0,0
+X1C controller + compression,steady,120,8,,100.0,98.0,9.8,9.7,0.73,0.0,0
+P3 round-start selection,steady,120,9,,90.0,71.0,7.1,7.8,1.0,0.0,0
+X1 evaluated controller,steady,120,9,,100.0,80.0,8.0,8.0,1.0,0.0,0
+P7 JCDO-class compression,steady,120,9,0.2,90.0,91.0,9.1,9.8,0.5799999999999998,0.0,0
+X1C controller + compression,steady,120,9,,100.0,98.0,9.8,9.8,0.71,0.0,0
+P3 round-start selection,steady,120,10,,90.0,74.0,7.4,7.6,1.0,0.0,0
+X1 evaluated controller,steady,120,10,,100.0,77.0,7.7,7.7,1.0,0.0,0
+P7 JCDO-class compression,steady,120,10,0.2,90.0,93.0,9.3,9.5,0.58,0.0,0
+X1C controller + compression,steady,120,10,,90.0,98.0,9.8,9.9,0.6599999999999999,0.0,0
+P3 round-start selection,steady,120,11,,90.0,79.0,7.9,8.0,1.0,0.0,0
+X1 evaluated controller,steady,120,11,,100.0,79.0,7.9,7.9,1.0,0.0,0
+P7 JCDO-class compression,steady,120,11,0.2,90.0,95.0,9.5,9.6,0.5800000000000001,0.0,0
+X1C controller + compression,steady,120,11,,100.0,99.0,9.9,9.9,0.6799999999999999,0.0,0
+P3 round-start selection,steady,120,12,,90.0,72.0,7.2,8.1,1.0,0.0,0
+X1 evaluated controller,steady,120,12,,100.0,79.0,7.9,7.9,1.0,0.0,0
+P7 JCDO-class compression,steady,120,12,0.2,90.0,91.0,9.1,10.0,0.6,0.0,0
+X1C controller + compression,steady,120,12,,100.0,97.0,9.7,9.7,0.72,0.0,0
+P3 round-start selection,steady,120,13,,90.0,75.0,7.5,8.0,1.0,0.0,0
+X1 evaluated controller,steady,120,13,,100.0,81.0,8.1,8.1,1.0,0.0,0
+P7 JCDO-class compression,steady,120,13,0.2,90.0,94.0,9.4,9.9,0.6,0.0,0
+X1C controller + compression,steady,120,13,,100.0,98.0,9.8,9.8,0.71,0.0,0
+P3 round-start selection,steady,120,14,,90.0,77.0,7.7,8.3,1.0,0.0,0
+X1 evaluated controller,steady,120,14,,100.0,83.0,8.3,8.3,1.0,0.0,0
+P7 JCDO-class compression,steady,120,14,0.2,90.0,94.0,9.4,10.0,0.65,0.0,0
+X1C controller + compression,steady,120,14,,100.0,98.0,9.8,9.8,0.78,0.0,0
+P3 round-start selection,steady,120,15,,90.0,71.0,7.1,7.8,1.0,0.0,0
+X1 evaluated controller,steady,120,15,,100.0,79.0,7.9,7.9,1.0,0.0,0
+P7 JCDO-class compression,steady,120,15,0.2,90.0,92.0,9.2,9.9,0.58,0.0,0
+X1C controller + compression,steady,120,15,,100.0,98.0,9.8,9.8,0.69,0.0,0
+P3 round-start selection,steady,120,16,,90.0,76.0,7.6,8.2,1.0,0.0,0
+X1 evaluated controller,steady,120,16,,100.0,80.0,8.0,8.0,1.0,0.0,0
+P7 JCDO-class compression,steady,120,16,0.2,90.0,93.0,9.3,9.9,0.63,0.0,0
+X1C controller + compression,steady,120,16,,100.0,98.0,9.8,9.8,0.75,0.0,0
+P3 round-start selection,steady,120,17,,90.0,83.0,8.3,8.6,1.0,0.0,0
+X1 evaluated controller,steady,120,17,,100.0,85.0,8.5,8.5,1.0,0.0,0
+P7 JCDO-class compression,steady,120,17,0.2,90.0,97.0,9.7,10.0,0.65,0.0,0
+X1C controller + compression,steady,120,17,,100.0,98.0,9.8,9.8,0.8200000000000001,0.0,0
+P3 round-start selection,steady,120,18,,90.0,73.0,7.3,7.6,1.0,0.0,0
+X1 evaluated controller,steady,120,18,,100.0,79.0,7.9,7.9,1.0,0.0,0
+P7 JCDO-class compression,steady,120,18,0.2,90.0,93.0,9.3,9.6,0.59,0.0,0
+X1C controller + compression,steady,120,18,,100.0,99.0,9.9,9.9,0.6900000000000001,0.0,0
+P3 round-start selection,steady,120,19,,90.0,77.0,7.7,8.0,1.0,0.0,0
+X1 evaluated controller,steady,120,19,,100.0,80.0,8.0,8.0,1.0,0.0,0
+P7 JCDO-class compression,steady,120,19,0.2,90.0,96.0,9.6,9.9,0.58,0.0,0
+X1C controller + compression,steady,120,19,,100.0,99.0,9.9,9.9,0.7,0.0,0
+P3 round-start selection,steady,120,20,,90.0,75.0,7.5,8.3,1.0,0.0,0
+X1 evaluated controller,steady,120,20,,100.0,81.0,8.1,8.1,1.0,0.0,0
+P7 JCDO-class compression,steady,120,20,0.2,90.0,90.0,9.0,9.8,0.62,0.0,0
+X1C controller + compression,steady,120,20,,100.0,97.0,9.7,9.7,0.74,0.0,0
+P3 round-start selection,steady,120,21,,90.0,78.0,7.8,8.2,1.0,0.0,0
+X1 evaluated controller,steady,120,21,,100.0,81.0,8.1,8.1,1.0,0.0,0
+P7 JCDO-class compression,steady,120,21,0.2,90.0,95.0,9.5,9.9,0.58,0.0,0
+X1C controller + compression,steady,120,21,,100.0,98.0,9.8,9.8,0.7,0.0,0
+P3 round-start selection,steady,120,22,,90.0,75.0,7.5,8.1,1.0,0.0,0
+X1 evaluated controller,steady,120,22,,100.0,80.0,8.0,8.0,1.0,0.0,0
+P7 JCDO-class compression,steady,120,22,0.2,90.0,93.0,9.3,9.9,0.6199999999999999,0.0,0
+X1C controller + compression,steady,120,22,,100.0,99.0,9.9,9.9,0.7099999999999999,0.0,0
+P3 round-start selection,steady,120,23,,90.0,81.0,8.1,8.7,1.0,0.0,0
+X1 evaluated controller,steady,120,23,,100.0,85.0,8.5,8.5,1.0,0.0,0
+P7 JCDO-class compression,steady,120,23,0.2,90.0,93.0,9.3,9.9,0.6599999999999999,0.0,0
+X1C controller + compression,steady,120,23,,100.0,98.0,9.8,9.8,0.7900000000000001,0.0,0
+P3 round-start selection,steady,120,24,,100.0,84.0,8.4,8.4,1.0,0.0,0
+X1 evaluated controller,steady,120,24,,100.0,86.0,8.6,8.6,1.0,0.0,0
+P7 JCDO-class compression,steady,120,24,0.2,100.0,100.0,10.0,10.0,0.65,0.0,0
+X1C controller + compression,steady,120,24,,100.0,100.0,10.0,10.0,0.7699999999999999,0.0,0
+P3 round-start selection,steady,120,25,,90.0,66.0,6.6,7.5,1.0,0.0,0
+X1 evaluated controller,steady,120,25,,100.0,75.0,7.5,7.5,1.0,0.0,0
+P7 JCDO-class compression,steady,120,25,0.2,90.0,89.0,8.9,9.8,0.5599999999999999,0.0,0
+X1C controller + compression,steady,120,25,,100.0,97.0,9.7,9.7,0.67,0.0,0
+P3 round-start selection,steady,120,26,,90.0,69.0,6.9,7.6,1.0,0.0,0
+X1 evaluated controller,steady,120,26,,100.0,79.0,7.9,7.9,1.0,0.0,0
+P7 JCDO-class compression,steady,120,26,0.2,90.0,91.0,9.1,9.8,0.61,0.0,0
+X1C controller + compression,steady,120,26,,100.0,98.0,9.8,9.8,0.7,0.0,0
+P3 round-start selection,steady,120,27,,90.0,72.0,7.2,7.9,1.0,0.0,0
+X1 evaluated controller,steady,120,27,,100.0,79.0,7.9,7.9,1.0,0.0,0
+P7 JCDO-class compression,steady,120,27,0.2,90.0,90.0,9.0,9.7,0.57,0.0,0
+X1C controller + compression,steady,120,27,,100.0,98.0,9.8,9.8,0.6700000000000002,0.0,0
+P3 round-start selection,steady,120,28,,90.0,76.0,7.6,8.1,1.0,0.0,0
+X1 evaluated controller,steady,120,28,,100.0,84.0,8.4,8.3,1.0,0.0,0
+P7 JCDO-class compression,steady,120,28,0.2,90.0,94.0,9.4,9.9,0.63,0.0,0
+X1C controller + compression,steady,120,28,,100.0,99.0,9.9,9.8,0.7699999999999999,0.0,0
+P3 round-start selection,steady,120,29,,90.0,74.0,7.4,8.0,1.0,0.0,0
+X1 evaluated controller,steady,120,29,,100.0,79.0,7.9,7.8,1.0,0.0,0
+P7 JCDO-class compression,steady,120,29,0.2,90.0,90.0,9.0,9.6,0.6000000000000001,0.0,0
+X1C controller + compression,steady,120,29,,90.0,98.0,9.8,9.8,0.69,0.0,0
+P3 round-start selection,steady,130,0,,90.0,72.0,7.2,7.8,1.0,0.0,0
+X1 evaluated controller,steady,130,0,,100.0,80.0,8.0,8.0,1.0,0.0,0
+P7 JCDO-class compression,steady,130,0,0.2,90.0,91.0,9.1,9.7,0.62,0.0,0
+X1C controller + compression,steady,130,0,,100.0,97.0,9.7,9.7,0.74,0.0,0
+P3 round-start selection,steady,130,1,,90.0,70.0,7.0,7.8,1.0,0.0,0
+X1 evaluated controller,steady,130,1,,100.0,78.0,7.8,7.8,1.0,0.0,0
+P7 JCDO-class compression,steady,130,1,0.2,90.0,90.0,9.0,9.8,0.5899999999999999,0.0,0
+X1C controller + compression,steady,130,1,,100.0,97.0,9.7,9.7,0.7,0.0,0
+P3 round-start selection,steady,130,2,,90.0,72.0,7.2,7.8,1.0,0.0,0
+X1 evaluated controller,steady,130,2,,100.0,77.0,7.7,7.7,1.0,0.0,0
+P7 JCDO-class compression,steady,130,2,0.2,90.0,92.0,9.2,9.8,0.5800000000000001,0.0,0
+X1C controller + compression,steady,130,2,,100.0,98.0,9.8,9.8,0.6799999999999999,0.0,0
+P3 round-start selection,steady,130,3,,90.0,64.0,6.4,7.2,1.0,0.0,0
+X1 evaluated controller,steady,130,3,,100.0,75.0,7.5,7.5,1.0,0.0,0
+P7 JCDO-class compression,steady,130,3,0.2,90.0,88.0,8.8,9.6,0.58,0.0,0
+X1C controller + compression,steady,130,3,,100.0,97.0,9.7,9.7,0.64,0.0,0
+P3 round-start selection,steady,130,4,,90.0,67.0,6.7,7.5,1.0,0.0,0
+X1 evaluated controller,steady,130,4,,90.0,76.0,7.6,7.7,1.0,0.0,0
+P7 JCDO-class compression,steady,130,4,0.2,90.0,89.0,8.9,9.7,0.58,0.0,0
+X1C controller + compression,steady,130,4,,90.0,96.0,9.6,9.7,0.6599999999999999,0.0,0
+P3 round-start selection,steady,130,5,,90.0,70.0,7.0,7.8,1.0,0.0,0
+X1 evaluated controller,steady,130,5,,90.0,78.0,7.8,7.9,1.0,0.0,0
+P7 JCDO-class compression,steady,130,5,0.2,90.0,90.0,9.0,9.8,0.5599999999999999,0.0,0
+X1C controller + compression,steady,130,5,,100.0,97.0,9.7,9.7,0.6699999999999999,0.0,0
+P3 round-start selection,steady,130,6,,90.0,65.0,6.5,7.1,1.0,0.0,0
+X1 evaluated controller,steady,130,6,,100.0,72.0,7.2,7.2,1.0,0.0,0
+P7 JCDO-class compression,steady,130,6,0.2,90.0,90.0,9.0,9.6,0.5599999999999999,0.0,0
+X1C controller + compression,steady,130,6,,90.0,96.0,9.6,9.7,0.6299999999999999,0.0,0
+P3 round-start selection,steady,130,7,,90.0,69.0,6.9,7.6,1.0,0.0,0
+X1 evaluated controller,steady,130,7,,90.0,75.0,7.5,7.6,1.0,0.0,0
+P7 JCDO-class compression,steady,130,7,0.2,90.0,92.0,9.2,9.9,0.55,0.0,0
+X1C controller + compression,steady,130,7,,90.0,98.0,9.8,9.9,0.65,0.0,0
+P3 round-start selection,steady,130,8,,90.0,64.0,6.4,7.3,1.0,0.0,0
+X1 evaluated controller,steady,130,8,,100.0,71.0,7.1,7.1,1.0,0.0,0
+P7 JCDO-class compression,steady,130,8,0.2,90.0,84.0,8.4,9.3,0.5599999999999999,0.0,0
+X1C controller + compression,steady,130,8,,100.0,97.0,9.7,9.7,0.6100000000000001,0.0,0
+P3 round-start selection,steady,130,9,,90.0,66.0,6.6,7.4,1.0,0.0,0
+X1 evaluated controller,steady,130,9,,100.0,75.0,7.5,7.5,1.0,0.0,0
+P7 JCDO-class compression,steady,130,9,0.2,90.0,88.0,8.8,9.6,0.5599999999999999,0.0,0
+X1C controller + compression,steady,130,9,,100.0,96.0,9.6,9.6,0.64,0.0,0
+P3 round-start selection,steady,130,10,,90.0,70.0,7.0,7.5,1.0,0.0,0
+X1 evaluated controller,steady,130,10,,100.0,76.0,7.6,7.5,1.0,0.0,0
+P7 JCDO-class compression,steady,130,10,0.2,90.0,92.0,9.2,9.7,0.5700000000000001,0.0,0
+X1C controller + compression,steady,130,10,,100.0,97.0,9.7,9.6,0.6599999999999999,0.0,0
+P3 round-start selection,steady,130,11,,90.0,66.0,6.6,7.5,1.0,0.0,0
+X1 evaluated controller,steady,130,11,,100.0,75.0,7.5,7.5,1.0,0.0,0
+P7 JCDO-class compression,steady,130,11,0.2,90.0,87.0,8.7,9.6,0.59,0.0,0
+X1C controller + compression,steady,130,11,,100.0,96.0,9.6,9.6,0.67,0.0,0
+P3 round-start selection,steady,130,12,,90.0,70.0,7.0,7.5,1.0,0.0,0
+X1 evaluated controller,steady,130,12,,100.0,76.0,7.6,7.5,1.0,0.0,0
+P7 JCDO-class compression,steady,130,12,0.2,90.0,91.0,9.1,9.6,0.5599999999999999,0.0,0
+X1C controller + compression,steady,130,12,,100.0,98.0,9.8,9.7,0.6499999999999999,0.0,0
+P3 round-start selection,steady,130,13,,90.0,65.0,6.5,7.2,1.0,0.0,0
+X1 evaluated controller,steady,130,13,,100.0,72.0,7.2,7.2,1.0,0.0,0
+P7 JCDO-class compression,steady,130,13,0.2,90.0,86.0,8.6,9.3,0.55,0.0,0
+X1C controller + compression,steady,130,13,,100.0,95.0,9.5,9.5,0.61,0.0,0
+P3 round-start selection,steady,130,14,,90.0,67.0,6.7,7.5,1.0,0.0,0
+X1 evaluated controller,steady,130,14,,90.0,77.0,7.7,7.8,1.0,0.0,0
+P7 JCDO-class compression,steady,130,14,0.2,90.0,91.0,9.1,9.9,0.5700000000000001,0.0,0
+X1C controller + compression,steady,130,14,,90.0,97.0,9.7,9.8,0.6699999999999999,0.0,0
+P3 round-start selection,steady,130,15,,90.0,65.0,6.5,7.1,1.0,0.0,0
+X1 evaluated controller,steady,130,15,,100.0,70.0,7.0,7.0,1.0,0.0,0
+P7 JCDO-class compression,steady,130,15,0.2,90.0,87.0,8.7,9.3,0.5599999999999999,0.0,0
+X1C controller + compression,steady,130,15,,100.0,97.0,9.7,9.7,0.61,0.0,0
+P3 round-start selection,steady,130,16,,90.0,69.0,6.9,7.8,1.0,0.0,0
+X1 evaluated controller,steady,130,16,,100.0,76.0,7.6,7.5,1.0,0.0,0
+P7 JCDO-class compression,steady,130,16,0.2,90.0,88.0,8.8,9.7,0.58,0.0,0
+X1C controller + compression,steady,130,16,,100.0,96.0,9.6,9.6,0.6699999999999999,0.0,0
+P3 round-start selection,steady,130,17,,90.0,65.0,6.5,7.3,1.0,0.0,0
+X1 evaluated controller,steady,130,17,,90.0,72.0,7.2,7.2,1.0,0.0,0
+P7 JCDO-class compression,steady,130,17,0.2,90.0,88.0,8.8,9.6,0.55,0.0,0
+X1C controller + compression,steady,130,17,,100.0,98.0,9.8,9.7,0.63,0.0,0
+P3 round-start selection,steady,130,18,,90.0,66.0,6.6,7.4,1.0,0.0,0
+X1 evaluated controller,steady,130,18,,90.0,75.0,7.5,7.6,1.0,0.0,0
+P7 JCDO-class compression,steady,130,18,0.2,90.0,87.0,8.7,9.5,0.55,0.0,0
+X1C controller + compression,steady,130,18,,90.0,96.0,9.6,9.7,0.6399999999999999,0.0,0
+P3 round-start selection,steady,130,19,,90.0,65.0,6.5,7.4,1.0,0.0,0
+X1 evaluated controller,steady,130,19,,100.0,75.0,7.5,7.5,1.0,0.0,0
+P7 JCDO-class compression,steady,130,19,0.2,90.0,88.0,8.8,9.7,0.5599999999999999,0.0,0
+X1C controller + compression,steady,130,19,,100.0,96.0,9.6,9.6,0.6499999999999999,0.0,0
+P3 round-start selection,steady,130,20,,90.0,62.0,6.2,6.9,1.0,0.0,0
+X1 evaluated controller,steady,130,20,,100.0,71.0,7.1,7.0,1.0,0.0,0
+P7 JCDO-class compression,steady,130,20,0.2,90.0,86.0,8.6,9.3,0.55,0.0,0
+X1C controller + compression,steady,130,20,,100.0,98.0,9.8,9.7,0.58,0.0,0
+P3 round-start selection,steady,130,21,,90.0,69.0,6.9,7.6,1.0,0.0,0
+X1 evaluated controller,steady,130,21,,90.0,76.0,7.6,7.7,1.0,0.0,0
+P7 JCDO-class compression,steady,130,21,0.2,90.0,90.0,9.0,9.7,0.58,0.0,0
+X1C controller + compression,steady,130,21,,90.0,96.0,9.6,9.7,0.6799999999999999,0.0,0
+P3 round-start selection,steady,130,22,,90.0,66.0,6.6,7.4,1.0,0.0,0
+X1 evaluated controller,steady,130,22,,100.0,77.0,7.7,7.7,1.0,0.0,0
+P7 JCDO-class compression,steady,130,22,0.2,90.0,90.0,9.0,9.8,0.58,0.0,0
+X1C controller + compression,steady,130,22,,90.0,96.0,9.6,9.7,0.7,0.0,0
+P3 round-start selection,steady,130,23,,90.0,65.0,6.5,7.1,1.0,0.0,0
+X1 evaluated controller,steady,130,23,,100.0,72.0,7.2,7.2,1.0,0.0,0
+P7 JCDO-class compression,steady,130,23,0.2,90.0,86.0,8.6,9.2,0.5700000000000001,0.0,0
+X1C controller + compression,steady,130,23,,100.0,96.0,9.6,9.5,0.6199999999999999,0.0,0
+P3 round-start selection,steady,130,24,,90.0,64.0,6.4,7.3,1.0,0.0,0
+X1 evaluated controller,steady,130,24,,90.0,71.0,7.1,7.2,1.0,0.0,0
+P7 JCDO-class compression,steady,130,24,0.2,90.0,86.0,8.6,9.5,0.5700000000000001,0.0,0
+X1C controller + compression,steady,130,24,,90.0,95.0,9.5,9.6,0.63,0.0,0
+P3 round-start selection,steady,130,25,,90.0,64.0,6.4,7.1,1.0,0.0,0
+X1 evaluated controller,steady,130,25,,100.0,73.0,7.3,7.2,1.0,0.0,0
+P7 JCDO-class compression,steady,130,25,0.2,90.0,86.0,8.6,9.3,0.5599999999999999,0.0,0
+X1C controller + compression,steady,130,25,,100.0,97.0,9.7,9.6,0.61,0.0,0
+P3 round-start selection,steady,130,26,,90.0,66.0,6.6,7.5,1.0,0.0,0
+X1 evaluated controller,steady,130,26,,90.0,76.0,7.6,7.8,1.0,0.0,0
+P7 JCDO-class compression,steady,130,26,0.2,90.0,87.0,8.7,9.6,0.57,0.0,0
+X1C controller + compression,steady,130,26,,90.0,96.0,9.6,9.8,0.68,0.0,0
+P3 round-start selection,steady,130,27,,90.0,69.0,6.9,7.3,1.0,0.0,0
+X1 evaluated controller,steady,130,27,,100.0,74.0,7.4,7.4,1.0,0.0,0
+P7 JCDO-class compression,steady,130,27,0.2,90.0,92.0,9.2,9.6,0.5599999999999999,0.0,0
+X1C controller + compression,steady,130,27,,100.0,97.0,9.7,9.7,0.6399999999999999,0.0,0
+P3 round-start selection,steady,130,28,,90.0,70.0,7.0,7.4,1.0,0.0,0
+X1 evaluated controller,steady,130,28,,100.0,75.0,7.5,7.5,1.0,0.0,0
+P7 JCDO-class compression,steady,130,28,0.2,90.0,93.0,9.3,9.7,0.5700000000000001,0.0,0
+X1C controller + compression,steady,130,28,,90.0,97.0,9.7,9.8,0.65,0.0,0
+P3 round-start selection,steady,130,29,,90.0,67.0,6.7,7.0,1.0,0.0,0
+X1 evaluated controller,steady,130,29,,100.0,74.0,7.4,7.4,1.0,0.0,0
+P7 JCDO-class compression,steady,130,29,0.2,90.0,91.0,9.1,9.4,0.57,0.0,0
+X1C controller + compression,steady,130,29,,100.0,99.0,9.9,9.9,0.6100000000000001,0.0,0
+P3 round-start selection,bursty,20,0,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,0,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,0,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,0,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,1,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,1,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,1,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,1,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,2,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,3,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,4,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,4,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,4,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,4,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,5,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,5,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,5,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,5,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,6,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,6,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,6,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,6,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,7,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,8,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,9,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,9,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,9,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,9,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,10,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,10,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,10,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,10,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,11,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,12,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,13,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,13,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,13,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,13,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,14,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,14,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,14,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,14,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,15,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,15,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,15,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,15,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,16,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,16,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,16,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,16,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,17,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,17,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,17,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,17,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,18,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,19,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,19,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,19,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,19,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,20,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,21,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,21,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,21,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,21,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,22,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,22,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,22,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,22,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,23,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,24,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,24,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,24,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,24,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,25,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,25,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,25,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,25,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,26,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,27,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,27,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,27,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,27,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,28,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,28,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,28,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,28,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,20,29,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,20,29,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,20,29,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,20,29,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,0,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,40,0,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,0,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,0,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,1,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,1,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,1,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,1,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,2,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,3,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,4,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,4,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,4,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,4,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,5,,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,5,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,5,0.0,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,5,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,6,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,6,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,6,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,6,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,7,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,8,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,9,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,9,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,9,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,9,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,10,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,10,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,10,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,10,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,11,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,12,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,13,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,bursty,40,13,,90.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,13,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,40,13,,90.0,99.0,9.9,10.0,0.99,0.0,0
+P3 round-start selection,bursty,40,14,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,14,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,14,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,14,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,15,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,bursty,40,15,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,15,0.0,90.0,99.0,9.9,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,bursty,40,15,,90.0,99.0,9.9,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,bursty,40,16,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,40,16,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,16,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,16,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,17,,100.0,97.0,9.7,9.7,1.0,0.0,0
+X1 evaluated controller,bursty,40,17,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,17,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,40,17,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,40,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,18,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,19,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,19,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,19,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,19,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,20,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,21,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,21,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,21,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,21,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,22,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,22,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,22,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,22,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,23,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,40,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,23,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,23,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,24,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,40,24,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,24,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,24,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,25,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,25,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,25,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,25,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,26,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,40,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,26,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,26,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,27,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,27,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,27,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,27,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,40,28,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,40,28,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,28,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,40,28,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,40,29,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,40,29,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,40,29,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,40,29,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,0,,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,60,0,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,0,0.0,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1C controller + compression,bursty,60,0,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,1,,90.0,97.0,9.7,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,60,1,,90.0,98.0,9.8,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,1,0.0,90.0,98.0,9.8,10.0,0.99,0.0,0
+X1C controller + compression,bursty,60,1,,90.0,99.0,9.9,10.0,0.99,0.0,0
+P3 round-start selection,bursty,60,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,60,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,2,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,60,2,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,60,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,3,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,60,3,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,4,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,60,4,,100.0,100.0,10.0,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,4,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,60,4,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,60,5,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,60,5,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,5,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,60,5,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,6,,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,60,6,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,6,0.0,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1C controller + compression,bursty,60,6,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,60,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,7,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,60,7,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,60,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,8,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,60,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,9,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,60,9,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,9,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,60,9,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,10,,90.0,98.0,9.8,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,60,10,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,10,0.0,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1C controller + compression,bursty,60,10,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,60,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,11,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,60,11,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,12,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,60,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,12,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,60,12,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,13,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,60,13,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,13,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,60,13,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,14,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,bursty,60,14,,100.0,99.0,9.9,9.8,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,14,0.0,100.0,100.0,10.0,10.0,0.9700000000000001,0.0,0
+X1C controller + compression,bursty,60,14,,100.0,100.0,10.0,10.0,0.9700000000000001,0.0,0
+P3 round-start selection,bursty,60,15,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,bursty,60,15,,100.0,100.0,10.0,9.8,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,15,0.0,100.0,100.0,10.0,10.0,0.96,0.0,0
+X1C controller + compression,bursty,60,15,,100.0,100.0,10.0,10.0,0.96,0.0,0
+P3 round-start selection,bursty,60,16,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,60,16,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,16,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,60,16,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,60,17,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,60,17,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,17,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,60,17,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,60,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,18,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,60,18,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,19,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,bursty,60,19,,100.0,99.0,9.9,9.8,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,19,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,bursty,60,19,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,bursty,60,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,60,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,20,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,60,20,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,60,21,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,60,21,,100.0,100.0,10.0,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,21,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,60,21,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,60,22,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,60,22,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,22,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,60,22,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,60,23,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,bursty,60,23,,90.0,98.0,9.8,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,23,0.0,90.0,98.0,9.8,10.0,0.99,0.0,0
+X1C controller + compression,bursty,60,23,,90.0,99.0,9.9,10.0,0.99,0.0,0
+P3 round-start selection,bursty,60,24,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,60,24,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,24,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,60,24,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,60,25,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,60,25,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,25,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,60,25,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,60,26,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,60,26,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,26,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,60,26,,90.0,99.0,9.9,10.0,0.99,0.0,0
+P3 round-start selection,bursty,60,27,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,60,27,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,27,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,60,27,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,60,28,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,60,28,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,28,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,60,28,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,60,29,,100.0,97.0,9.7,9.7,1.0,0.0,0
+X1 evaluated controller,bursty,60,29,,100.0,99.0,9.9,9.7,1.0,0.0,0
+P7 JCDO-class compression,bursty,60,29,0.0,100.0,100.0,10.0,10.0,0.97,0.0,0
+X1C controller + compression,bursty,60,29,,100.0,100.0,10.0,10.0,0.97,0.0,0
+P3 round-start selection,bursty,70,0,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,70,0,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,0,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,70,0,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,70,1,,80.0,96.0,9.6,9.8,1.0,0.0,0
+X1 evaluated controller,bursty,70,1,,80.0,96.0,9.6,9.8,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,1,0.0,90.0,99.0,9.9,10.0,0.95,0.0,0
+X1C controller + compression,bursty,70,1,,90.0,99.0,9.9,10.0,0.95,0.0,0
+P3 round-start selection,bursty,70,2,,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,70,2,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,2,0.0,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1C controller + compression,bursty,70,2,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P3 round-start selection,bursty,70,3,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,70,3,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,3,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,70,3,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,70,4,,90.0,96.0,9.6,9.8,1.0,0.0,0
+X1 evaluated controller,bursty,70,4,,90.0,97.0,9.7,9.8,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,4,0.0,90.0,98.0,9.8,10.0,0.9700000000000001,0.0,0
+X1C controller + compression,bursty,70,4,,90.0,99.0,9.9,10.0,0.9700000000000001,0.0,0
+P3 round-start selection,bursty,70,5,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,bursty,70,5,,100.0,100.0,10.0,9.8,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,5,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,bursty,70,5,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,bursty,70,6,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,70,6,,100.0,100.0,10.0,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,6,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,70,6,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,70,7,,100.0,97.0,9.7,9.7,1.0,0.0,0
+X1 evaluated controller,bursty,70,7,,100.0,100.0,10.0,9.7,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,7,0.0,100.0,100.0,10.0,10.0,0.96,0.0,0
+X1C controller + compression,bursty,70,7,,100.0,100.0,10.0,10.0,0.96,0.0,0
+P3 round-start selection,bursty,70,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,70,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,8,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,70,8,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,70,9,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,bursty,70,9,,100.0,99.0,9.9,9.8,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,9,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,bursty,70,9,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,bursty,70,10,,90.0,96.0,9.6,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,70,10,,90.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,10,0.0,90.0,97.0,9.7,10.0,0.99,0.0,0
+X1C controller + compression,bursty,70,10,,90.0,99.0,9.9,10.0,0.99,0.0,0
+P3 round-start selection,bursty,70,11,,80.0,96.0,9.6,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,70,11,,80.0,98.0,9.8,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,11,0.0,80.0,96.0,9.6,10.0,1.0,0.0,0
+X1C controller + compression,bursty,70,11,,80.0,98.0,9.8,10.0,1.0,0.0,0
+P3 round-start selection,bursty,70,12,,90.0,97.0,9.7,9.8,1.0,0.0,0
+X1 evaluated controller,bursty,70,12,,90.0,97.0,9.7,9.8,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,12,0.0,90.0,99.0,9.9,10.0,0.96,0.0,0
+X1C controller + compression,bursty,70,12,,90.0,99.0,9.9,10.0,0.96,0.0,0
+P3 round-start selection,bursty,70,13,,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,70,13,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,13,0.0,90.0,99.0,9.9,10.0,1.0,0.0,0
+X1C controller + compression,bursty,70,13,,90.0,99.0,9.9,10.0,1.0,0.0,0
+P3 round-start selection,bursty,70,14,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,bursty,70,14,,100.0,98.0,9.8,9.8,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,14,0.0,100.0,100.0,10.0,10.0,0.97,0.0,0
+X1C controller + compression,bursty,70,14,,100.0,100.0,10.0,10.0,0.97,0.0,0
+P3 round-start selection,bursty,70,15,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,bursty,70,15,,100.0,99.0,9.9,9.8,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,15,0.0,100.0,100.0,10.0,10.0,0.97,0.0,0
+X1C controller + compression,bursty,70,15,,100.0,100.0,10.0,10.0,0.97,0.0,0
+P3 round-start selection,bursty,70,16,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,70,16,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,16,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,70,16,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,70,17,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,70,17,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,17,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,70,17,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,70,18,,90.0,96.0,9.6,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,70,18,,90.0,98.0,9.8,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,18,0.0,90.0,97.0,9.7,10.0,0.99,0.0,0
+X1C controller + compression,bursty,70,18,,90.0,99.0,9.9,10.0,0.99,0.0,0
+P3 round-start selection,bursty,70,19,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,70,19,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,19,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,70,19,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,70,20,,90.0,96.0,9.6,9.8,1.0,0.0,0
+X1 evaluated controller,bursty,70,20,,90.0,97.0,9.7,9.8,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,20,0.0,90.0,98.0,9.8,10.0,0.97,0.0,0
+X1C controller + compression,bursty,70,20,,90.0,99.0,9.9,10.0,0.97,0.0,0
+P3 round-start selection,bursty,70,21,,100.0,98.0,9.8,9.8,1.0,0.0,0
+X1 evaluated controller,bursty,70,21,,100.0,99.0,9.9,9.8,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,21,0.0,100.0,100.0,10.0,10.0,0.97,0.0,0
+X1C controller + compression,bursty,70,21,,100.0,100.0,10.0,10.0,0.97,0.0,0
+P3 round-start selection,bursty,70,22,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,70,22,,100.0,100.0,10.0,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,22,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,70,22,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,70,23,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,70,23,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,23,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+X1C controller + compression,bursty,70,23,,100.0,100.0,10.0,10.0,0.9800000000000001,0.0,0
+P3 round-start selection,bursty,70,24,,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1 evaluated controller,bursty,70,24,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,24,0.0,100.0,100.0,10.0,10.0,1.0,0.0,0
+X1C controller + compression,bursty,70,24,,100.0,100.0,10.0,10.0,1.0,0.0,0
+P3 round-start selection,bursty,70,25,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,70,25,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,25,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,70,25,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,70,26,,70.0,91.0,9.1,9.7,1.0,0.0,0
+X1 evaluated controller,bursty,70,26,,70.0,95.0,9.5,9.7,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,26,0.0,70.0,94.0,9.4,10.0,0.96,0.0,0
+X1C controller + compression,bursty,70,26,,70.0,97.0,9.7,10.0,0.96,0.0,0
+P3 round-start selection,bursty,70,27,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,70,27,,100.0,99.0,9.9,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,27,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,70,27,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,70,28,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,70,28,,100.0,100.0,10.0,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,28,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,70,28,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,70,29,,100.0,99.0,9.9,9.9,1.0,0.0,0
+X1 evaluated controller,bursty,70,29,,100.0,100.0,10.0,9.9,1.0,0.0,0
+P7 JCDO-class compression,bursty,70,29,0.0,100.0,100.0,10.0,10.0,0.99,0.0,0
+X1C controller + compression,bursty,70,29,,100.0,100.0,10.0,10.0,0.99,0.0,0
+P3 round-start selection,bursty,80,0,,80.0,95.0,9.5,9.7,1.0,0.23355772943881953,0
+X1 evaluated controller,bursty,80,0,,80.0,96.0,9.6,9.6,1.0,0.23355772943881953,0
+P7 JCDO-class compression,bursty,80,0,0.0,80.0,98.0,9.8,10.0,0.95,0.23355772943881953,0
+X1C controller + compression,bursty,80,0,,70.0,97.0,9.7,9.9,0.95,0.23355772943881953,0
+P3 round-start selection,bursty,80,1,,100.0,97.0,9.7,9.7,1.0,0.16445231380170697,0
+X1 evaluated controller,bursty,80,1,,100.0,98.0,9.8,9.7,1.0,0.16445231380170697,0
+P7 JCDO-class compression,bursty,80,1,0.0,100.0,100.0,10.0,10.0,0.95,0.16445231380170697,0
+X1C controller + compression,bursty,80,1,,100.0,100.0,10.0,10.0,0.95,0.16445231380170697,0
+P3 round-start selection,bursty,80,2,,80.0,93.0,9.3,9.7,1.0,0.13892684446188935,0
+X1 evaluated controller,bursty,80,2,,80.0,96.0,9.6,9.7,1.0,0.13892684446188935,0
+P7 JCDO-class compression,bursty,80,2,0.0,80.0,96.0,9.6,10.0,0.97,0.13892684446188935,0
+X1C controller + compression,bursty,80,2,,80.0,98.0,9.8,10.0,0.97,0.13892684446188935,0
+P3 round-start selection,bursty,80,3,,90.0,95.0,9.5,9.6,1.0,0.14972914312638452,0
+X1 evaluated controller,bursty,80,3,,80.0,95.0,9.5,9.6,1.0,0.14972914312638452,0
+P7 JCDO-class compression,bursty,80,3,0.0,90.0,99.0,9.9,10.0,0.95,0.14972914312638452,0
+X1C controller + compression,bursty,80,3,,80.0,98.0,9.8,10.0,0.95,0.14972914312638452,0
+P3 round-start selection,bursty,80,4,,100.0,95.0,9.5,9.5,1.0,0.26077049848816436,0
+X1 evaluated controller,bursty,80,4,,100.0,97.0,9.7,9.5,1.0,0.26077049848816436,0
+P7 JCDO-class compression,bursty,80,4,0.0,100.0,100.0,10.0,10.0,0.9400000000000002,0.26077049848816436,0
+X1C controller + compression,bursty,80,4,,100.0,100.0,10.0,10.0,0.9400000000000002,0.26077049848816436,0
+P3 round-start selection,bursty,80,5,,100.0,98.0,9.8,9.8,1.0,0.09016220310665331,0
+X1 evaluated controller,bursty,80,5,,100.0,98.0,9.8,9.8,1.0,0.09016220310665331,0
+P7 JCDO-class compression,bursty,80,5,0.0,100.0,100.0,10.0,10.0,0.97,0.09016220310665331,0
+X1C controller + compression,bursty,80,5,,100.0,100.0,10.0,10.0,0.97,0.09016220310665331,0
+P3 round-start selection,bursty,80,6,,90.0,95.0,9.5,9.6,1.0,0.17007957816648886,0
+X1 evaluated controller,bursty,80,6,,90.0,96.0,9.6,9.6,1.0,0.17007957816648886,0
+P7 JCDO-class compression,bursty,80,6,0.0,90.0,99.0,9.9,10.0,0.95,0.17007957816648886,0
+X1C controller + compression,bursty,80,6,,90.0,99.0,9.9,10.0,0.95,0.17007957816648886,0
+P3 round-start selection,bursty,80,7,,90.0,92.0,9.2,9.5,1.0,0.13895525853286486,0
+X1 evaluated controller,bursty,80,7,,90.0,95.0,9.5,9.5,1.0,0.13895525853286486,0
+P7 JCDO-class compression,bursty,80,7,0.0,90.0,97.0,9.7,10.0,0.9200000000000002,0.13895525853286486,0
+X1C controller + compression,bursty,80,7,,90.0,99.0,9.9,10.0,0.9200000000000002,0.13895525853286486,0
+P3 round-start selection,bursty,80,8,,100.0,97.0,9.7,9.7,1.0,0.19488740857203318,0
+X1 evaluated controller,bursty,80,8,,100.0,98.0,9.8,9.7,1.0,0.19488740857203318,0
+P7 JCDO-class compression,bursty,80,8,0.0,100.0,100.0,10.0,10.0,0.95,0.19488740857203318,0
+X1C controller + compression,bursty,80,8,,100.0,100.0,10.0,10.0,0.95,0.19488740857203318,0
+P3 round-start selection,bursty,80,9,,100.0,99.0,9.9,9.9,1.0,0.18165678814189656,0
+X1 evaluated controller,bursty,80,9,,100.0,99.0,9.9,9.9,1.0,0.18165678814189656,0
+P7 JCDO-class compression,bursty,80,9,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.18165678814189656,0
+X1C controller + compression,bursty,80,9,,100.0,100.0,10.0,10.0,0.9800000000000001,0.18165678814189656,0
+P3 round-start selection,bursty,80,10,,90.0,97.0,9.7,9.9,1.0,0.11905428525066154,0
+X1 evaluated controller,bursty,80,10,,90.0,98.0,9.8,9.9,1.0,0.11905428525066154,0
+P7 JCDO-class compression,bursty,80,10,0.0,90.0,98.0,9.8,10.0,0.99,0.11905428525066154,0
+X1C controller + compression,bursty,80,10,,80.0,98.0,9.8,10.0,0.99,0.11905428525066154,0
+P3 round-start selection,bursty,80,11,,100.0,96.0,9.6,9.6,1.0,0.20843301256737481,0
+X1 evaluated controller,bursty,80,11,,100.0,98.0,9.8,9.6,1.0,0.20843301256737481,0
+P7 JCDO-class compression,bursty,80,11,0.0,100.0,100.0,10.0,10.0,0.95,0.20843301256737481,0
+X1C controller + compression,bursty,80,11,,100.0,100.0,10.0,10.0,0.95,0.20843301256737481,0
+P3 round-start selection,bursty,80,12,,90.0,97.0,9.7,9.9,1.0,0.20745565933162652,0
+X1 evaluated controller,bursty,80,12,,80.0,97.0,9.7,9.9,1.0,0.20745565933162652,0
+P7 JCDO-class compression,bursty,80,12,0.0,90.0,98.0,9.8,10.0,0.9800000000000001,0.20745565933162652,0
+X1C controller + compression,bursty,80,12,,80.0,98.0,9.8,10.0,0.9800000000000001,0.20745565933162652,0
+P3 round-start selection,bursty,80,13,,80.0,88.0,8.8,9.3,1.0,0.1496800112154403,0
+X1 evaluated controller,bursty,80,13,,80.0,95.0,9.5,9.4,1.0,0.1496800112154403,0
+P7 JCDO-class compression,bursty,80,13,0.0,80.0,95.0,9.5,10.0,0.9,0.1496800112154403,0
+X1C controller + compression,bursty,80,13,,80.0,98.0,9.8,10.0,0.9,0.1496800112154403,0
+P3 round-start selection,bursty,80,14,,100.0,98.0,9.8,9.8,1.0,0.15381554319752785,0
+X1 evaluated controller,bursty,80,14,,100.0,99.0,9.9,9.8,1.0,0.15381554319752785,0
+P7 JCDO-class compression,bursty,80,14,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.15381554319752785,0
+X1C controller + compression,bursty,80,14,,100.0,100.0,10.0,10.0,0.9800000000000001,0.15381554319752785,0
+P3 round-start selection,bursty,80,15,,90.0,99.0,9.9,10.0,1.0,0.10299473632527624,0
+X1 evaluated controller,bursty,80,15,,90.0,99.0,9.9,10.0,1.0,0.10299473632527624,0
+P7 JCDO-class compression,bursty,80,15,0.0,90.0,99.0,9.9,10.0,1.0,0.10299473632527624,0
+X1C controller + compression,bursty,80,15,,90.0,99.0,9.9,10.0,1.0,0.10299473632527624,0
+P3 round-start selection,bursty,80,16,,90.0,98.0,9.8,9.9,1.0,0.23063252481896712,0
+X1 evaluated controller,bursty,80,16,,90.0,98.0,9.8,9.9,1.0,0.23063252481896712,0
+P7 JCDO-class compression,bursty,80,16,0.0,90.0,99.0,9.9,10.0,0.9800000000000001,0.23063252481896712,0
+X1C controller + compression,bursty,80,16,,90.0,99.0,9.9,10.0,0.9800000000000001,0.23063252481896712,0
+P3 round-start selection,bursty,80,17,,90.0,96.0,9.6,9.7,1.0,0.19092545944395517,0
+X1 evaluated controller,bursty,80,17,,90.0,97.0,9.7,9.7,1.0,0.19092545944395517,0
+P7 JCDO-class compression,bursty,80,17,0.0,90.0,97.0,9.7,10.0,0.9700000000000001,0.19092545944395517,0
+X1C controller + compression,bursty,80,17,,90.0,99.0,9.9,10.0,0.9700000000000001,0.19092545944395517,0
+P3 round-start selection,bursty,80,18,,100.0,99.0,9.9,9.9,1.0,0.18859109977667401,0
+X1 evaluated controller,bursty,80,18,,100.0,99.0,9.9,9.9,1.0,0.18859109977667401,0
+P7 JCDO-class compression,bursty,80,18,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.18859109977667401,0
+X1C controller + compression,bursty,80,18,,100.0,100.0,10.0,10.0,0.9800000000000001,0.18859109977667401,0
+P3 round-start selection,bursty,80,19,,90.0,95.0,9.5,9.8,1.0,0.1361721640241757,0
+X1 evaluated controller,bursty,80,19,,80.0,97.0,9.7,9.8,1.0,0.1361721640241757,0
+P7 JCDO-class compression,bursty,80,19,0.0,80.0,96.0,9.6,10.0,0.97,0.1361721640241757,0
+X1C controller + compression,bursty,80,19,,70.0,97.0,9.7,10.0,0.97,0.1361721640241757,0
+P3 round-start selection,bursty,80,20,,90.0,96.0,9.6,9.7,1.0,0.24968055035398856,0
+X1 evaluated controller,bursty,80,20,,90.0,97.0,9.7,9.7,1.0,0.24968055035398856,0
+P7 JCDO-class compression,bursty,80,20,0.0,90.0,99.0,9.9,10.0,0.95,0.24968055035398856,0
+X1C controller + compression,bursty,80,20,,90.0,99.0,9.9,10.0,0.95,0.24968055035398856,0
+P3 round-start selection,bursty,80,21,,100.0,96.0,9.6,9.6,1.0,0.19644703686847356,0
+X1 evaluated controller,bursty,80,21,,100.0,98.0,9.8,9.6,1.0,0.19644703686847356,0
+P7 JCDO-class compression,bursty,80,21,0.0,100.0,100.0,10.0,10.0,0.9500000000000002,0.19644703686847356,0
+X1C controller + compression,bursty,80,21,,100.0,100.0,10.0,10.0,0.9500000000000002,0.19644703686847356,0
+P3 round-start selection,bursty,80,22,,90.0,94.0,9.4,9.6,1.0,0.23532107874428956,0
+X1 evaluated controller,bursty,80,22,,90.0,96.0,9.6,9.6,1.0,0.23532107874428956,0
+P7 JCDO-class compression,bursty,80,22,0.0,90.0,98.0,9.8,10.0,0.9400000000000001,0.23532107874428956,0
+X1C controller + compression,bursty,80,22,,80.0,98.0,9.8,10.0,0.9400000000000001,0.23532107874428956,0
+P3 round-start selection,bursty,80,23,,100.0,96.0,9.6,9.6,1.0,0.1265696529182918,0
+X1 evaluated controller,bursty,80,23,,100.0,98.0,9.8,9.6,1.0,0.1265696529182918,0
+P7 JCDO-class compression,bursty,80,23,0.0,100.0,100.0,10.0,10.0,0.9400000000000001,0.1265696529182918,0
+X1C controller + compression,bursty,80,23,,100.0,100.0,10.0,10.0,0.9400000000000001,0.1265696529182918,0
+P3 round-start selection,bursty,80,24,,90.0,93.0,9.3,9.4,1.0,0.2106740955694706,0
+X1 evaluated controller,bursty,80,24,,90.0,93.0,9.3,9.4,1.0,0.2106740955694706,0
+P7 JCDO-class compression,bursty,80,24,0.0,90.0,97.0,9.7,10.0,0.89,0.2106740955694706,0
+X1C controller + compression,bursty,80,24,,80.0,98.0,9.8,10.0,0.89,0.2106740955694706,0
+P3 round-start selection,bursty,80,25,,90.0,94.0,9.4,9.6,1.0,0.12071564993640357,0
+X1 evaluated controller,bursty,80,25,,80.0,96.0,9.6,9.6,1.0,0.12071564993640357,0
+P7 JCDO-class compression,bursty,80,25,0.0,90.0,98.0,9.8,10.0,0.9400000000000001,0.12071564993640357,0
+X1C controller + compression,bursty,80,25,,80.0,98.0,9.8,10.0,0.9400000000000001,0.12071564993640357,0
+P3 round-start selection,bursty,80,26,,100.0,95.0,9.5,9.5,1.0,0.20361155512961546,0
+X1 evaluated controller,bursty,80,26,,100.0,98.0,9.8,9.5,1.0,0.20361155512961546,0
+P7 JCDO-class compression,bursty,80,26,0.0,100.0,100.0,10.0,10.0,0.9199999999999999,0.20361155512961546,0
+X1C controller + compression,bursty,80,26,,100.0,100.0,10.0,10.0,0.9199999999999999,0.20361155512961546,0
+P3 round-start selection,bursty,80,27,,100.0,99.0,9.9,9.9,1.0,0.24557199768017854,0
+X1 evaluated controller,bursty,80,27,,100.0,99.0,9.9,9.9,1.0,0.24557199768017854,0
+P7 JCDO-class compression,bursty,80,27,0.0,100.0,100.0,10.0,10.0,0.9800000000000001,0.24557199768017854,0
+X1C controller + compression,bursty,80,27,,100.0,100.0,10.0,10.0,0.9800000000000001,0.24557199768017854,0
+P3 round-start selection,bursty,80,28,,90.0,95.0,9.5,9.9,1.0,0.1732579836972506,0
+X1 evaluated controller,bursty,80,28,,90.0,99.0,9.9,9.9,1.0,0.1732579836972506,0
+P7 JCDO-class compression,bursty,80,28,0.0,90.0,96.0,9.6,10.0,0.99,0.1732579836972506,0
+X1C controller + compression,bursty,80,28,,90.0,99.0,9.9,10.0,0.99,0.1732579836972506,0
+P3 round-start selection,bursty,80,29,,90.0,95.0,9.5,9.6,1.0,0.25939895950245173,0
+X1 evaluated controller,bursty,80,29,,90.0,97.0,9.7,9.6,1.0,0.25939895950245173,0
+P7 JCDO-class compression,bursty,80,29,0.0,90.0,99.0,9.9,10.0,0.95,0.25939895950245173,0
+X1C controller + compression,bursty,80,29,,90.0,99.0,9.9,10.0,0.95,0.25939895950245173,0
+P3 round-start selection,bursty,90,0,,100.0,94.0,9.4,9.4,1.0,1.4217030878539976,0
+X1 evaluated controller,bursty,90,0,,100.0,94.0,9.4,9.4,1.0,1.4217030878539976,0
+P7 JCDO-class compression,bursty,90,0,0.025,90.0,99.0,9.9,10.0,0.8899999999999999,1.4217030878539976,0
+X1C controller + compression,bursty,90,0,,90.0,99.0,9.9,10.0,0.9,1.4217030878539976,0
+P3 round-start selection,bursty,90,1,,50.0,84.0,8.4,9.6,1.0,1.7855652147902263,0
+X1 evaluated controller,bursty,90,1,,50.0,91.0,9.1,9.6,1.0,1.7855652147902263,0
+P7 JCDO-class compression,bursty,90,1,0.025,80.0,94.0,9.4,10.0,0.9000000000000001,1.7855652147902263,0
+X1C controller + compression,bursty,90,1,,50.0,94.0,9.4,10.0,0.9500000000000002,1.7855652147902263,0
+P3 round-start selection,bursty,90,2,,80.0,89.0,8.9,9.2,1.0,1.9327950705608794,0
+X1 evaluated controller,bursty,90,2,,70.0,91.0,9.1,9.2,1.0,1.9327950705608794,0
+P7 JCDO-class compression,bursty,90,2,0.025,80.0,97.0,9.7,10.0,0.86,1.9327950705608794,0
+X1C controller + compression,bursty,90,2,,70.0,97.0,9.7,10.0,0.89,1.9327950705608794,0
+P3 round-start selection,bursty,90,3,,80.0,92.0,9.2,9.5,1.0,1.3784869499022723,0
+X1 evaluated controller,bursty,90,3,,80.0,96.0,9.6,9.5,1.0,1.3784869499022723,0
+P7 JCDO-class compression,bursty,90,3,0.025,80.0,97.0,9.7,10.0,0.9400000000000001,1.3784869499022723,0
+X1C controller + compression,bursty,90,3,,80.0,98.0,9.8,10.0,0.9400000000000001,1.3784869499022723,0
+P3 round-start selection,bursty,90,4,,90.0,94.0,9.4,9.6,1.0,1.7140236440360672,0
+X1 evaluated controller,bursty,90,4,,90.0,96.0,9.6,9.6,1.0,1.7140236440360672,0
+P7 JCDO-class compression,bursty,90,4,0.025,90.0,98.0,9.8,10.0,0.93,1.7140236440360672,0
+X1C controller + compression,bursty,90,4,,90.0,99.0,9.9,10.0,0.9400000000000001,1.7140236440360672,0
+P3 round-start selection,bursty,90,5,,80.0,91.0,9.1,9.3,1.0,1.4315248869563946,0
+X1 evaluated controller,bursty,90,5,,80.0,92.0,9.2,9.3,1.0,1.4315248869563946,0
+P7 JCDO-class compression,bursty,90,5,0.025,80.0,98.0,9.8,10.0,0.8899999999999999,1.4315248869563946,0
+X1C controller + compression,bursty,90,5,,80.0,98.0,9.8,10.0,0.9100000000000001,1.4315248869563946,0
+P3 round-start selection,bursty,90,6,,80.0,87.0,8.7,9.6,1.0,1.5672355498724113,0
+X1 evaluated controller,bursty,90,6,,80.0,96.0,9.6,9.6,1.0,1.5672355498724113,0
+P7 JCDO-class compression,bursty,90,6,0.025,90.0,94.0,9.4,10.0,0.93,1.5672355498724113,0
+X1C controller + compression,bursty,90,6,,80.0,98.0,9.8,10.0,0.95,1.5672355498724113,0
+P3 round-start selection,bursty,90,7,,100.0,95.0,9.5,9.5,1.0,1.2776380861013958,0
+X1 evaluated controller,bursty,90,7,,100.0,98.0,9.8,9.5,1.0,1.2776380861013958,0
+P7 JCDO-class compression,bursty,90,7,0.025,100.0,100.0,10.0,10.0,0.9199999999999999,1.2776380861013958,0
+X1C controller + compression,bursty,90,7,,100.0,100.0,10.0,10.0,0.9299999999999999,1.2776380861013958,0
+P3 round-start selection,bursty,90,8,,100.0,89.0,8.9,8.9,1.0,1.674309458199118,0
+X1 evaluated controller,bursty,90,8,,100.0,92.0,9.2,8.9,1.0,1.674309458199118,0
+P7 JCDO-class compression,bursty,90,8,0.025,90.0,99.0,9.9,10.0,0.8300000000000001,1.674309458199118,0
+X1C controller + compression,bursty,90,8,,90.0,99.0,9.9,9.9,0.8400000000000002,1.674309458199118,0
+P3 round-start selection,bursty,90,9,,80.0,92.0,9.2,9.8,1.0,1.46200624350927,0
+X1 evaluated controller,bursty,90,9,,70.0,95.0,9.5,9.8,1.0,1.46200624350927,0
+P7 JCDO-class compression,bursty,90,9,0.025,90.0,98.0,9.8,10.0,0.93,1.46200624350927,0
+X1C controller + compression,bursty,90,9,,80.0,97.0,9.7,10.0,0.96,1.46200624350927,0
+P3 round-start selection,bursty,90,10,,90.0,93.0,9.3,9.7,1.0,1.859470227541604,0
+X1 evaluated controller,bursty,90,10,,90.0,98.0,9.8,9.7,1.0,1.859470227541604,0
+P7 JCDO-class compression,bursty,90,10,0.025,90.0,96.0,9.6,10.0,0.96,1.859470227541604,0
+X1C controller + compression,bursty,90,10,,90.0,98.0,9.8,10.0,0.9700000000000001,1.859470227541604,0
+P3 round-start selection,bursty,90,11,,60.0,90.0,9.0,9.6,1.0,1.60676487892979,0
+X1 evaluated controller,bursty,90,11,,50.0,91.0,9.1,9.6,1.0,1.60676487892979,0
+P7 JCDO-class compression,bursty,90,11,0.025,80.0,98.0,9.8,10.0,0.9099999999999999,1.60676487892979,0
+X1C controller + compression,bursty,90,11,,50.0,95.0,9.5,10.0,0.93,1.60676487892979,0
+P3 round-start selection,bursty,90,12,,90.0,94.0,9.4,9.7,1.0,1.8325780219732373,0
+X1 evaluated controller,bursty,90,12,,90.0,96.0,9.6,9.7,1.0,1.8325780219732373,0
+P7 JCDO-class compression,bursty,90,12,0.025,80.0,97.0,9.7,10.0,0.9400000000000001,1.8325780219732373,0
+X1C controller + compression,bursty,90,12,,80.0,98.0,9.8,10.0,0.95,1.8325780219732373,0
+P3 round-start selection,bursty,90,13,,80.0,91.0,9.1,9.7,1.0,1.6242860254130094,0
+X1 evaluated controller,bursty,90,13,,70.0,94.0,9.4,9.7,1.0,1.6242860254130094,0
+P7 JCDO-class compression,bursty,90,13,0.025,80.0,95.0,9.5,10.0,0.9500000000000002,1.6242860254130094,0
+X1C controller + compression,bursty,90,13,,60.0,96.0,9.6,10.0,0.96,1.6242860254130094,0
+P3 round-start selection,bursty,90,14,,100.0,98.0,9.8,9.8,1.0,1.4827006776486145,0
+X1 evaluated controller,bursty,90,14,,90.0,98.0,9.8,9.8,1.0,1.4827006776486145,0
+P7 JCDO-class compression,bursty,90,14,0.025,100.0,100.0,10.0,10.0,0.9700000000000001,1.4827006776486145,0
+X1C controller + compression,bursty,90,14,,90.0,99.0,9.9,10.0,0.9700000000000001,1.4827006776486145,0
+P3 round-start selection,bursty,90,15,,90.0,93.0,9.3,9.5,1.0,1.8560612796656304,0
+X1 evaluated controller,bursty,90,15,,70.0,92.0,9.2,9.5,1.0,1.8560612796656304,0
+P7 JCDO-class compression,bursty,90,15,0.025,90.0,98.0,9.8,10.0,0.9,1.8560612796656304,0
+X1C controller + compression,bursty,90,15,,70.0,97.0,9.7,10.0,0.9099999999999999,1.8560612796656304,0
+P3 round-start selection,bursty,90,16,,70.0,90.0,9.0,9.8,1.0,1.4983502602173149,0
+X1 evaluated controller,bursty,90,16,,70.0,97.0,9.7,9.8,1.0,1.4983502602173149,0
+P7 JCDO-class compression,bursty,90,16,0.025,80.0,96.0,9.6,10.0,0.9600000000000002,1.4983502602173149,0
+X1C controller + compression,bursty,90,16,,70.0,97.0,9.7,10.0,0.9800000000000001,1.4983502602173149,0
+P3 round-start selection,bursty,90,17,,70.0,89.0,8.9,9.6,1.0,1.6860412693570719,0
+X1 evaluated controller,bursty,90,17,,70.0,93.0,9.3,9.6,1.0,1.6860412693570719,0
+P7 JCDO-class compression,bursty,90,17,0.025,90.0,97.0,9.7,10.0,0.8899999999999999,1.6860412693570719,0
+X1C controller + compression,bursty,90,17,,80.0,98.0,9.8,10.0,0.9099999999999999,1.6860412693570719,0
+P3 round-start selection,bursty,90,18,,90.0,93.0,9.3,9.6,1.0,1.8213749615142454,0
+X1 evaluated controller,bursty,90,18,,90.0,96.0,9.6,9.6,1.0,1.8213749615142454,0
+P7 JCDO-class compression,bursty,90,18,0.025,80.0,96.0,9.6,10.0,0.9400000000000001,1.8213749615142454,0
+X1C controller + compression,bursty,90,18,,80.0,98.0,9.8,10.0,0.9400000000000001,1.8213749615142454,0
+P3 round-start selection,bursty,90,19,,70.0,86.0,8.6,9.4,1.0,1.6792057622299421,0
+X1 evaluated controller,bursty,90,19,,70.0,93.0,9.3,9.4,1.0,1.6792057622299421,0
+P7 JCDO-class compression,bursty,90,19,0.025,70.0,92.0,9.2,10.0,0.8699999999999999,1.6792057622299421,0
+X1C controller + compression,bursty,90,19,,70.0,97.0,9.7,10.0,0.8799999999999999,1.6792057622299421,0
+P3 round-start selection,bursty,90,20,,100.0,93.0,9.3,9.3,1.0,1.7657252862547381,0
+X1 evaluated controller,bursty,90,20,,100.0,95.0,9.5,9.3,1.0,1.7657252862547381,0
+P7 JCDO-class compression,bursty,90,20,0.025,100.0,100.0,10.0,10.0,0.8800000000000001,1.7657252862547381,0
+X1C controller + compression,bursty,90,20,,100.0,100.0,10.0,10.0,0.8899999999999999,1.7657252862547381,0
+P3 round-start selection,bursty,90,21,,90.0,95.0,9.5,9.6,1.0,1.48408912014876,0
+X1 evaluated controller,bursty,90,21,,90.0,97.0,9.7,9.6,1.0,1.48408912014876,0
+P7 JCDO-class compression,bursty,90,21,0.025,90.0,99.0,9.9,10.0,0.9199999999999999,1.48408912014876,0
+X1C controller + compression,bursty,90,21,,90.0,99.0,9.9,10.0,0.93,1.48408912014876,0
+P3 round-start selection,bursty,90,22,,100.0,97.0,9.7,9.7,1.0,1.5412512424071616,0
+X1 evaluated controller,bursty,90,22,,100.0,97.0,9.7,9.6,1.0,1.5412512424071616,0
+P7 JCDO-class compression,bursty,90,22,0.025,90.0,98.0,9.8,10.0,0.9400000000000001,1.5412512424071616,0
+X1C controller + compression,bursty,90,22,,90.0,99.0,9.9,9.9,0.95,1.5412512424071616,0
+P3 round-start selection,bursty,90,23,,70.0,93.0,9.3,9.8,1.0,1.8524973779863319,0
+X1 evaluated controller,bursty,90,23,,70.0,95.0,9.5,9.8,1.0,1.8524973779863319,0
+P7 JCDO-class compression,bursty,90,23,0.025,70.0,95.0,9.5,10.0,0.9600000000000002,1.8524973779863319,0
+X1C controller + compression,bursty,90,23,,60.0,96.0,9.6,10.0,0.9800000000000001,1.8524973779863319,0
+P3 round-start selection,bursty,90,24,,80.0,94.0,9.4,9.6,1.0,1.3753017322161558,0
+X1 evaluated controller,bursty,90,24,,80.0,95.0,9.5,9.6,1.0,1.3753017322161558,0
+P7 JCDO-class compression,bursty,90,24,0.025,80.0,98.0,9.8,10.0,0.9099999999999999,1.3753017322161558,0
+X1C controller + compression,bursty,90,24,,80.0,98.0,9.8,10.0,0.9400000000000001,1.3753017322161558,0
+P3 round-start selection,bursty,90,25,,90.0,87.0,8.7,9.1,1.0,1.7452986797023955,0
+X1 evaluated controller,bursty,90,25,,90.0,93.0,9.3,9.1,1.0,1.7452986797023955,0
+P7 JCDO-class compression,bursty,90,25,0.025,90.0,96.0,9.6,10.0,0.8399999999999999,1.7452986797023955,0
+X1C controller + compression,bursty,90,25,,90.0,99.0,9.9,10.0,0.86,1.7452986797023955,0
+P3 round-start selection,bursty,90,26,,100.0,98.0,9.8,9.8,1.0,1.721983985876867,0
+X1 evaluated controller,bursty,90,26,,100.0,99.0,9.9,9.8,1.0,1.721983985876867,0
+P7 JCDO-class compression,bursty,90,26,0.025,100.0,100.0,10.0,10.0,0.9800000000000001,1.721983985876867,0
+X1C controller + compression,bursty,90,26,,100.0,100.0,10.0,10.0,0.9800000000000001,1.721983985876867,0
+P3 round-start selection,bursty,90,27,,80.0,87.0,8.7,9.5,1.0,1.5582704766341762,0
+X1 evaluated controller,bursty,90,27,,80.0,94.0,9.4,9.5,1.0,1.5582704766341762,0
+P7 JCDO-class compression,bursty,90,27,0.025,80.0,92.0,9.2,10.0,0.9199999999999999,1.5582704766341762,0
+X1C controller + compression,bursty,90,27,,80.0,97.0,9.7,10.0,0.95,1.5582704766341762,0
+P3 round-start selection,bursty,90,28,,70.0,88.0,8.8,9.3,1.0,1.8998882865575775,0
+X1 evaluated controller,bursty,90,28,,70.0,94.0,9.4,9.3,1.0,1.8998882865575775,0
+P7 JCDO-class compression,bursty,90,28,0.025,70.0,96.0,9.6,10.0,0.8700000000000001,1.8998882865575775,0
+X1C controller + compression,bursty,90,28,,70.0,97.0,9.7,10.0,0.8900000000000002,1.8998882865575775,0
+P3 round-start selection,bursty,90,29,,80.0,90.0,9.0,9.5,1.0,1.6296762756491725,0
+X1 evaluated controller,bursty,90,29,,80.0,93.0,9.3,9.5,1.0,1.6296762756491725,0
+P7 JCDO-class compression,bursty,90,29,0.025,80.0,95.0,9.5,10.0,0.9,1.6296762756491725,0
+X1C controller + compression,bursty,90,29,,70.0,97.0,9.7,10.0,0.9099999999999999,1.6296762756491725,0
+P3 round-start selection,bursty,100,0,,100.0,97.0,9.7,9.7,1.0,4.417654139872899,0
+X1 evaluated controller,bursty,100,0,,100.0,97.0,9.7,9.7,1.0,4.417654139872899,0
+P7 JCDO-class compression,bursty,100,0,0.025,90.0,99.0,9.9,10.0,0.93,4.417654139872899,0
+X1C controller + compression,bursty,100,0,,90.0,99.0,9.9,10.0,0.95,4.417654139872899,0
+P3 round-start selection,bursty,100,1,,90.0,92.0,9.2,9.3,1.0,4.443230336157422,0
+X1 evaluated controller,bursty,100,1,,90.0,94.0,9.4,9.3,1.0,4.443230336157422,0
+P7 JCDO-class compression,bursty,100,1,0.025,80.0,98.0,9.8,10.0,0.8799999999999999,4.443230336157422,0
+X1C controller + compression,bursty,100,1,,80.0,98.0,9.8,10.0,0.89,4.443230336157422,0
+P3 round-start selection,bursty,100,2,,100.0,94.0,9.4,9.4,1.0,4.207938975417687,0
+X1 evaluated controller,bursty,100,2,,100.0,94.0,9.4,9.4,1.0,4.207938975417687,0
+P7 JCDO-class compression,bursty,100,2,0.025,80.0,98.0,9.8,10.0,0.89,4.207938975417687,0
+X1C controller + compression,bursty,100,2,,80.0,98.0,9.8,10.0,0.9,4.207938975417687,0
+P3 round-start selection,bursty,100,3,,90.0,94.0,9.4,9.6,1.0,4.00241757842296,0
+X1 evaluated controller,bursty,100,3,,90.0,96.0,9.6,9.6,1.0,4.00241757842296,0
+P7 JCDO-class compression,bursty,100,3,0.025,80.0,96.0,9.6,10.0,0.9299999999999999,4.00241757842296,0
+X1C controller + compression,bursty,100,3,,80.0,98.0,9.8,10.0,0.9399999999999998,4.00241757842296,0
+P3 round-start selection,bursty,100,4,,70.0,87.0,8.7,9.6,1.0,3.9584875391206804,0
+X1 evaluated controller,bursty,100,4,,70.0,93.0,9.3,9.6,1.0,3.9584875391206804,0
+P7 JCDO-class compression,bursty,100,4,0.025,60.0,88.0,8.8,10.0,0.9400000000000001,3.9584875391206804,0
+X1C controller + compression,bursty,100,4,,60.0,96.0,9.6,10.0,0.95,3.9584875391206804,0
+P3 round-start selection,bursty,100,5,,100.0,90.0,9.0,9.0,1.0,4.8470067905932614,0
+X1 evaluated controller,bursty,100,5,,100.0,93.0,9.3,9.0,1.0,4.8470067905932614,0
+P7 JCDO-class compression,bursty,100,5,0.025,90.0,99.0,9.9,10.0,0.8299999999999998,4.8470067905932614,0
+X1C controller + compression,bursty,100,5,,90.0,98.0,9.8,9.9,0.85,4.8470067905932614,0
+P3 round-start selection,bursty,100,6,,90.0,88.0,8.8,9.1,1.0,3.783067925145666,0
+X1 evaluated controller,bursty,100,6,,90.0,93.0,9.3,9.1,1.0,3.783067925145666,0
+P7 JCDO-class compression,bursty,100,6,0.025,90.0,96.0,9.6,10.0,0.86,3.783067925145666,0
+X1C controller + compression,bursty,100,6,,90.0,99.0,9.9,10.0,0.86,3.783067925145666,0
+P3 round-start selection,bursty,100,7,,90.0,91.0,9.1,9.4,1.0,4.274210342913174,0
+X1 evaluated controller,bursty,100,7,,90.0,94.0,9.4,9.4,1.0,4.274210342913174,0
+P7 JCDO-class compression,bursty,100,7,0.025,80.0,96.0,9.6,10.0,0.9099999999999999,4.274210342913174,0
+X1C controller + compression,bursty,100,7,,70.0,97.0,9.7,10.0,0.93,4.274210342913174,0
+P3 round-start selection,bursty,100,8,,50.0,83.0,8.3,9.3,1.0,4.29834878171308,0
+X1 evaluated controller,bursty,100,8,,50.0,90.0,9.0,9.3,1.0,4.29834878171308,0
+P7 JCDO-class compression,bursty,100,8,0.025,50.0,90.0,9.0,10.0,0.8800000000000001,4.29834878171308,0
+X1C controller + compression,bursty,100,8,,50.0,95.0,9.5,10.0,0.8800000000000001,4.29834878171308,0
+P3 round-start selection,bursty,100,9,,80.0,92.0,9.2,9.5,1.0,4.885163151920808,0
+X1 evaluated controller,bursty,100,9,,70.0,92.0,9.2,9.5,1.0,4.885163151920808,0
+P7 JCDO-class compression,bursty,100,9,0.025,70.0,96.0,9.6,10.0,0.9100000000000001,4.885163151920808,0
+X1C controller + compression,bursty,100,9,,50.0,95.0,9.5,10.0,0.9199999999999999,4.885163151920808,0
+P3 round-start selection,bursty,100,10,,70.0,87.0,8.7,9.4,1.0,4.128084757177913,0
+X1 evaluated controller,bursty,100,10,,70.0,92.0,9.2,9.4,1.0,4.128084757177913,0
+P7 JCDO-class compression,bursty,100,10,0.025,80.0,95.0,9.5,10.0,0.8999999999999998,4.128084757177913,0
+X1C controller + compression,bursty,100,10,,60.0,96.0,9.6,10.0,0.9099999999999998,4.128084757177913,0
+P3 round-start selection,bursty,100,11,,100.0,92.0,9.2,9.2,1.0,4.308351036829296,0
+X1 evaluated controller,bursty,100,11,,90.0,93.0,9.3,9.2,1.0,4.308351036829296,0
+P7 JCDO-class compression,bursty,100,11,0.025,90.0,96.0,9.6,10.0,0.8699999999999999,4.308351036829296,0
+X1C controller + compression,bursty,100,11,,80.0,98.0,9.8,10.0,0.8800000000000001,4.308351036829296,0
+P3 round-start selection,bursty,100,12,,80.0,84.0,8.4,9.2,1.0,4.6955486520037635,0
+X1 evaluated controller,bursty,100,12,,80.0,83.0,8.3,9.1,1.0,4.6955486520037635,0
+P7 JCDO-class compression,bursty,100,12,0.025,80.0,91.0,9.1,10.0,0.8800000000000001,4.6955486520037635,0
+X1C controller + compression,bursty,100,12,,80.0,89.0,8.9,9.9,0.8800000000000001,4.6955486520037635,0
+P3 round-start selection,bursty,100,13,,90.0,91.0,9.1,9.2,1.0,4.464317728504636,0
+X1 evaluated controller,bursty,100,13,,90.0,93.0,9.3,9.2,1.0,4.464317728504636,0
+P7 JCDO-class compression,bursty,100,13,0.025,90.0,98.0,9.8,10.0,0.8399999999999999,4.464317728504636,0
+X1C controller + compression,bursty,100,13,,90.0,99.0,9.9,10.0,0.86,4.464317728504636,0
+P3 round-start selection,bursty,100,14,,80.0,89.0,8.9,9.4,1.0,4.183419367382234,0
+X1 evaluated controller,bursty,100,14,,80.0,92.0,9.2,9.4,1.0,4.183419367382234,0
+P7 JCDO-class compression,bursty,100,14,0.025,70.0,96.0,9.6,10.0,0.8800000000000001,4.183419367382234,0
+X1C controller + compression,bursty,100,14,,70.0,97.0,9.7,10.0,0.9,4.183419367382234,0
+P3 round-start selection,bursty,100,15,,80.0,93.0,9.3,9.6,1.0,4.061460265389369,0
+X1 evaluated controller,bursty,100,15,,80.0,96.0,9.6,9.6,1.0,4.061460265389369,0
+P7 JCDO-class compression,bursty,100,15,0.025,80.0,97.0,9.7,10.0,0.9,4.061460265389369,0
+X1C controller + compression,bursty,100,15,,60.0,96.0,9.6,10.0,0.9400000000000001,4.061460265389369,0
+P3 round-start selection,bursty,100,16,,70.0,82.0,8.2,9.2,1.0,4.2087031560745904,0
+X1 evaluated controller,bursty,100,16,,70.0,89.0,8.9,9.2,1.0,4.2087031560745904,0
+P7 JCDO-class compression,bursty,100,16,0.025,70.0,91.0,9.1,10.0,0.86,4.2087031560745904,0
+X1C controller + compression,bursty,100,16,,70.0,95.0,9.5,9.9,0.8799999999999999,4.2087031560745904,0
+P3 round-start selection,bursty,100,17,,100.0,95.0,9.5,9.5,1.0,3.762364075538406,0
+X1 evaluated controller,bursty,100,17,,100.0,96.0,9.6,9.5,1.0,3.762364075538406,0
+P7 JCDO-class compression,bursty,100,17,0.025,100.0,100.0,10.0,10.0,0.9099999999999999,3.762364075538406,0
+X1C controller + compression,bursty,100,17,,90.0,99.0,9.9,10.0,0.93,3.762364075538406,0
+P3 round-start selection,bursty,100,18,,90.0,90.0,9.0,9.4,1.0,4.497064421958426,0
+X1 evaluated controller,bursty,100,18,,90.0,92.0,9.2,9.4,1.0,4.497064421958426,0
+P7 JCDO-class compression,bursty,100,18,0.025,80.0,95.0,9.5,10.0,0.9099999999999999,4.497064421958426,0
+X1C controller + compression,bursty,100,18,,70.0,96.0,9.6,10.0,0.9099999999999999,4.497064421958426,0
+P3 round-start selection,bursty,100,19,,90.0,87.0,8.7,9.1,1.0,4.107745756926,0
+X1 evaluated controller,bursty,100,19,,90.0,93.0,9.3,9.1,1.0,4.107745756926,0
+P7 JCDO-class compression,bursty,100,19,0.025,90.0,96.0,9.6,10.0,0.85,4.107745756926,0
+X1C controller + compression,bursty,100,19,,90.0,99.0,9.9,10.0,0.85,4.107745756926,0
+P3 round-start selection,bursty,100,20,,70.0,93.0,9.3,9.8,1.0,4.24140333615646,0
+X1 evaluated controller,bursty,100,20,,60.0,95.0,9.5,9.8,1.0,4.24140333615646,0
+P7 JCDO-class compression,bursty,100,20,0.025,70.0,95.0,9.5,10.0,0.9600000000000002,4.24140333615646,0
+X1C controller + compression,bursty,100,20,,60.0,96.0,9.6,10.0,0.9700000000000001,4.24140333615646,0
+P3 round-start selection,bursty,100,21,,80.0,89.0,8.9,9.2,1.0,4.444212140958362,0
+X1 evaluated controller,bursty,100,21,,80.0,93.0,9.3,9.2,1.0,4.444212140958362,0
+P7 JCDO-class compression,bursty,100,21,0.025,90.0,99.0,9.9,10.0,0.85,4.444212140958362,0
+X1C controller + compression,bursty,100,21,,80.0,98.0,9.8,10.0,0.8700000000000001,4.444212140958362,0
+P3 round-start selection,bursty,100,22,,70.0,88.0,8.8,9.6,1.0,4.576338109519263,0
+X1 evaluated controller,bursty,100,22,,50.0,93.0,9.3,9.6,1.0,4.576338109519263,0
+P7 JCDO-class compression,bursty,100,22,0.025,80.0,94.0,9.4,10.0,0.93,4.576338109519263,0
+X1C controller + compression,bursty,100,22,,50.0,95.0,9.5,10.0,0.9399999999999998,4.576338109519263,0
+P3 round-start selection,bursty,100,23,,60.0,81.0,8.1,9.2,1.0,3.981283245917338,0
+X1 evaluated controller,bursty,100,23,,60.0,90.0,9.0,9.2,1.0,3.981283245917338,0
+P7 JCDO-class compression,bursty,100,23,0.025,80.0,93.0,9.3,10.0,0.86,3.981283245917338,0
+X1C controller + compression,bursty,100,23,,70.0,97.0,9.7,10.0,0.8800000000000001,3.981283245917338,0
+P3 round-start selection,bursty,100,24,,90.0,92.0,9.2,9.5,1.0,4.433909479392856,0
+X1 evaluated controller,bursty,100,24,,90.0,96.0,9.6,9.5,1.0,4.433909479392856,0
+P7 JCDO-class compression,bursty,100,24,0.025,80.0,96.0,9.6,10.0,0.9100000000000001,4.433909479392856,0
+X1C controller + compression,bursty,100,24,,80.0,98.0,9.8,10.0,0.93,4.433909479392856,0
+P3 round-start selection,bursty,100,25,,80.0,88.0,8.8,9.1,1.0,4.1723287155718145,0
+X1 evaluated controller,bursty,100,25,,90.0,94.0,9.4,9.0,1.0,4.1723287155718145,0
+P7 JCDO-class compression,bursty,100,25,0.025,90.0,98.0,9.8,10.0,0.86,4.1723287155718145,0
+X1C controller + compression,bursty,100,25,,90.0,98.0,9.8,9.9,0.8800000000000001,4.1723287155718145,0
+P3 round-start selection,bursty,100,26,,80.0,89.0,8.9,9.3,1.0,4.338654435885381,0
+X1 evaluated controller,bursty,100,26,,70.0,91.0,9.1,9.3,1.0,4.338654435885381,0
+P7 JCDO-class compression,bursty,100,26,0.025,70.0,94.0,9.4,10.0,0.8799999999999999,4.338654435885381,0
+X1C controller + compression,bursty,100,26,,60.0,96.0,9.6,10.0,0.8799999999999999,4.338654435885381,0
+P3 round-start selection,bursty,100,27,,100.0,88.0,8.8,8.8,1.0,4.220032532790934,0
+X1 evaluated controller,bursty,100,27,,100.0,89.0,8.9,8.8,1.0,4.220032532790934,0
+P7 JCDO-class compression,bursty,100,27,0.025,100.0,100.0,10.0,10.0,0.8099999999999999,4.220032532790934,0
+X1C controller + compression,bursty,100,27,,100.0,100.0,10.0,10.0,0.8099999999999999,4.220032532790934,0
+P3 round-start selection,bursty,100,28,,80.0,88.0,8.8,9.2,1.0,3.723386088702792,0
+X1 evaluated controller,bursty,100,28,,80.0,91.0,9.1,8.3,1.0,3.723386088702792,0
+P7 JCDO-class compression,bursty,100,28,0.025,80.0,97.0,9.7,10.0,0.85,3.723386088702792,0
+X1C controller + compression,bursty,100,28,,80.0,98.0,9.8,9.1,0.8699999999999999,3.723386088702792,0
+P3 round-start selection,bursty,100,29,,70.0,87.0,8.7,9.5,1.0,4.482596311601862,0
+X1 evaluated controller,bursty,100,29,,70.0,95.0,9.5,9.5,1.0,4.482596311601862,0
+P7 JCDO-class compression,bursty,100,29,0.025,70.0,93.0,9.3,10.0,0.9100000000000001,4.482596311601862,0
+X1C controller + compression,bursty,100,29,,70.0,97.0,9.7,10.0,0.93,4.482596311601862,0
+P3 round-start selection,bursty,110,0,,80.0,84.0,8.4,9.2,1.0,7.789835436077061,0
+X1 evaluated controller,bursty,110,0,,70.0,81.0,8.1,9.3,1.0,7.789835436077061,0
+P7 JCDO-class compression,bursty,110,0,0.2,90.0,94.0,9.4,10.0,0.74,7.789835436077061,0
+X1C controller + compression,bursty,110,0,,80.0,97.0,9.7,10.0,0.8900000000000002,7.789835436077061,0
+P3 round-start selection,bursty,110,1,,80.0,81.0,8.1,9.1,1.0,7.129289854013884,0
+X1 evaluated controller,bursty,110,1,,70.0,89.0,8.9,9.3,1.0,7.129289854013884,0
+P7 JCDO-class compression,bursty,110,1,0.2,90.0,93.0,9.3,9.9,0.76,7.129289854013884,0
+X1C controller + compression,bursty,110,1,,60.0,95.0,9.5,10.0,0.8800000000000001,7.129289854013884,0
+P3 round-start selection,bursty,110,2,,70.0,77.0,7.7,8.7,1.0,7.8914003397316685,0
+X1 evaluated controller,bursty,110,2,,70.0,85.0,8.5,8.6,1.0,7.8914003397316685,0
+P7 JCDO-class compression,bursty,110,2,0.2,90.0,91.0,9.1,9.8,0.67,7.8914003397316685,0
+X1C controller + compression,bursty,110,2,,70.0,96.0,9.6,9.9,0.8099999999999999,7.8914003397316685,0
+P3 round-start selection,bursty,110,3,,90.0,86.0,8.6,8.9,1.0,7.466978569240293,0
+X1 evaluated controller,bursty,110,3,,90.0,89.0,8.9,8.9,1.0,7.466978569240293,0
+P7 JCDO-class compression,bursty,110,3,0.2,80.0,95.0,9.5,10.0,0.73,7.466978569240293,0
+X1C controller + compression,bursty,110,3,,60.0,96.0,9.6,10.0,0.8400000000000001,7.466978569240293,0
+P3 round-start selection,bursty,110,4,,80.0,88.0,8.8,9.1,1.0,7.500512788347897,0
+X1 evaluated controller,bursty,110,4,,60.0,90.0,9.0,9.3,1.0,7.500512788347897,0
+P7 JCDO-class compression,bursty,110,4,0.2,100.0,99.0,9.9,9.9,0.73,7.500512788347897,0
+X1C controller + compression,bursty,110,4,,60.0,96.0,9.6,10.0,0.8800000000000001,7.500512788347897,0
+P3 round-start selection,bursty,110,5,,90.0,86.0,8.6,8.9,1.0,7.069088191624861,0
+X1 evaluated controller,bursty,110,5,,90.0,90.0,9.0,8.9,1.0,7.069088191624861,0
+P7 JCDO-class compression,bursty,110,5,0.2,90.0,96.0,9.6,9.9,0.7,7.069088191624861,0
+X1C controller + compression,bursty,110,5,,70.0,97.0,9.7,10.0,0.8600000000000001,7.069088191624861,0
+P3 round-start selection,bursty,110,6,,90.0,86.0,8.6,8.8,1.0,7.392506991113737,0
+X1 evaluated controller,bursty,110,6,,80.0,91.0,9.1,8.9,1.0,7.392506991113737,0
+P7 JCDO-class compression,bursty,110,6,0.2,90.0,98.0,9.8,10.0,0.6699999999999999,7.392506991113737,0
+X1C controller + compression,bursty,110,6,,90.0,99.0,9.9,10.0,0.82,7.392506991113737,0
+P3 round-start selection,bursty,110,7,,90.0,82.0,8.2,8.6,1.0,7.938110682486909,0
+X1 evaluated controller,bursty,110,7,,80.0,89.0,8.9,8.6,1.0,7.938110682486909,0
+P7 JCDO-class compression,bursty,110,7,0.2,90.0,93.0,9.3,9.7,0.72,7.938110682486909,0
+X1C controller + compression,bursty,110,7,,70.0,96.0,9.6,10.0,0.8099999999999999,7.938110682486909,0
+P3 round-start selection,bursty,110,8,,90.0,88.0,8.8,9.1,1.0,7.666238349156804,0
+X1 evaluated controller,bursty,110,8,,90.0,91.0,9.1,9.2,1.0,7.666238349156804,0
+P7 JCDO-class compression,bursty,110,8,0.2,90.0,97.0,9.7,10.0,0.73,7.666238349156804,0
+X1C controller + compression,bursty,110,8,,80.0,98.0,9.8,10.0,0.8699999999999999,7.666238349156804,0
+P3 round-start selection,bursty,110,9,,80.0,86.0,8.6,9.2,1.0,7.31972154662586,0
+X1 evaluated controller,bursty,110,9,,80.0,92.0,9.2,9.4,1.0,7.31972154662586,0
+P7 JCDO-class compression,bursty,110,9,0.2,90.0,97.0,9.7,10.0,0.74,7.31972154662586,0
+X1C controller + compression,bursty,110,9,,80.0,98.0,9.8,10.0,0.89,7.31972154662586,0
+P3 round-start selection,bursty,110,10,,90.0,81.0,8.1,8.7,1.0,7.16599631482157,0
+X1 evaluated controller,bursty,110,10,,90.0,88.0,8.8,8.8,1.0,7.16599631482157,0
+P7 JCDO-class compression,bursty,110,10,0.2,90.0,94.0,9.4,10.0,0.6599999999999999,7.16599631482157,0
+X1C controller + compression,bursty,110,10,,70.0,96.0,9.6,10.0,0.8100000000000002,7.16599631482157,0
+P3 round-start selection,bursty,110,11,,80.0,82.0,8.2,9.0,1.0,7.300768387001908,0
+X1 evaluated controller,bursty,110,11,,70.0,87.0,8.7,9.0,1.0,7.300768387001908,0
+P7 JCDO-class compression,bursty,110,11,0.2,90.0,94.0,9.4,10.0,0.7,7.300768387001908,0
+X1C controller + compression,bursty,110,11,,70.0,97.0,9.7,10.0,0.86,7.300768387001908,0
+P3 round-start selection,bursty,110,12,,100.0,91.0,9.1,9.1,1.0,7.409497735514111,0
+X1 evaluated controller,bursty,110,12,,90.0,95.0,9.5,9.2,1.0,7.409497735514111,0
+P7 JCDO-class compression,bursty,110,12,0.2,100.0,100.0,10.0,10.0,0.7299999999999999,7.409497735514111,0
+X1C controller + compression,bursty,110,12,,80.0,98.0,9.8,10.0,0.86,7.409497735514111,0
+P3 round-start selection,bursty,110,13,,90.0,85.0,8.5,8.9,1.0,7.805401246563172,0
+X1 evaluated controller,bursty,110,13,,80.0,89.0,8.9,9.0,1.0,7.805401246563172,0
+P7 JCDO-class compression,bursty,110,13,0.2,90.0,96.0,9.6,10.0,0.69,7.805401246563172,0
+X1C controller + compression,bursty,110,13,,50.0,95.0,9.5,10.0,0.85,7.805401246563172,0
+P3 round-start selection,bursty,110,14,,80.0,79.0,7.9,8.9,1.0,7.698825901921091,0
+X1 evaluated controller,bursty,110,14,,70.0,89.0,8.9,9.1,1.0,7.698825901921091,0
+P7 JCDO-class compression,bursty,110,14,0.2,90.0,95.0,9.5,10.0,0.74,7.698825901921091,0
+X1C controller + compression,bursty,110,14,,70.0,96.0,9.6,10.0,0.8399999999999999,7.698825901921091,0
+P3 round-start selection,bursty,110,15,,70.0,80.0,8.0,9.0,1.0,7.457929824379369,0
+X1 evaluated controller,bursty,110,15,,70.0,87.0,8.7,9.0,1.0,7.457929824379369,0
+P7 JCDO-class compression,bursty,110,15,0.2,90.0,94.0,9.4,10.0,0.7100000000000001,7.457929824379369,0
+X1C controller + compression,bursty,110,15,,60.0,95.0,9.5,10.0,0.85,7.457929824379369,0
+P3 round-start selection,bursty,110,16,,80.0,85.0,8.5,9.0,1.0,7.28747340376538,0
+X1 evaluated controller,bursty,110,16,,80.0,90.0,9.0,9.0,1.0,7.28747340376538,0
+P7 JCDO-class compression,bursty,110,16,0.2,100.0,100.0,10.0,10.0,0.69,7.28747340376538,0
+X1C controller + compression,bursty,110,16,,70.0,97.0,9.7,10.0,0.8400000000000001,7.28747340376538,0
+P3 round-start selection,bursty,110,17,,80.0,84.0,8.4,9.1,1.0,7.829100807645387,0
+X1 evaluated controller,bursty,110,17,,80.0,91.0,9.1,9.2,1.0,7.829100807645387,0
+P7 JCDO-class compression,bursty,110,17,0.2,90.0,94.0,9.4,10.0,0.7300000000000001,7.829100807645387,0
+X1C controller + compression,bursty,110,17,,70.0,96.0,9.6,10.0,0.8800000000000001,7.829100807645387,0
+P3 round-start selection,bursty,110,18,,80.0,78.0,7.8,8.8,1.0,6.792718393847285,0
+X1 evaluated controller,bursty,110,18,,70.0,86.0,8.6,8.8,1.0,6.792718393847285,0
+P7 JCDO-class compression,bursty,110,18,0.2,90.0,94.0,9.4,10.0,0.6799999999999999,6.792718393847285,0
+X1C controller + compression,bursty,110,18,,60.0,94.0,9.4,10.0,0.8099999999999999,6.792718393847285,0
+P3 round-start selection,bursty,110,19,,70.0,81.0,8.1,8.6,1.0,7.385543554467939,0
+X1 evaluated controller,bursty,110,19,,70.0,88.0,8.8,8.7,1.0,7.385543554467939,0
+P7 JCDO-class compression,bursty,110,19,0.2,90.0,97.0,9.7,9.9,0.65,7.385543554467939,0
+X1C controller + compression,bursty,110,19,,50.0,95.0,9.5,10.0,0.7899999999999999,7.385543554467939,0
+P3 round-start selection,bursty,110,20,,90.0,91.0,9.1,9.2,1.0,7.561605648412403,0
+X1 evaluated controller,bursty,110,20,,90.0,93.0,9.3,9.2,1.0,7.561605648412403,0
+P7 JCDO-class compression,bursty,110,20,0.2,90.0,99.0,9.9,10.0,0.78,7.561605648412403,0
+X1C controller + compression,bursty,110,20,,80.0,98.0,9.8,10.0,0.9,7.561605648412403,0
+P3 round-start selection,bursty,110,21,,70.0,87.0,8.7,9.3,1.0,7.546779284411584,0
+X1 evaluated controller,bursty,110,21,,70.0,92.0,9.2,9.3,1.0,7.546779284411584,0
+P7 JCDO-class compression,bursty,110,21,0.2,100.0,100.0,10.0,10.0,0.73,7.546779284411584,0
+X1C controller + compression,bursty,110,21,,60.0,96.0,9.6,10.0,0.8800000000000001,7.546779284411584,0
+P3 round-start selection,bursty,110,22,,100.0,90.0,9.0,9.0,1.0,7.001978870909377,0
+X1 evaluated controller,bursty,110,22,,90.0,90.0,9.0,9.1,1.0,7.001978870909377,0
+P7 JCDO-class compression,bursty,110,22,0.2,100.0,100.0,10.0,10.0,0.6900000000000001,7.001978870909377,0
+X1C controller + compression,bursty,110,22,,70.0,97.0,9.7,10.0,0.85,7.001978870909377,0
+P3 round-start selection,bursty,110,23,,90.0,90.0,9.0,9.4,1.0,6.7060718022218095,0
+X1 evaluated controller,bursty,110,23,,90.0,94.0,9.4,9.5,1.0,6.7060718022218095,0
+P7 JCDO-class compression,bursty,110,23,0.2,90.0,95.0,9.5,9.9,0.8100000000000002,6.7060718022218095,0
+X1C controller + compression,bursty,110,23,,90.0,99.0,9.9,10.0,0.9099999999999999,6.7060718022218095,0
+P3 round-start selection,bursty,110,24,,100.0,93.0,9.3,9.3,1.0,6.919920832367721,0
+X1 evaluated controller,bursty,110,24,,90.0,94.0,9.4,9.3,1.0,6.919920832367721,0
+P7 JCDO-class compression,bursty,110,24,0.2,100.0,100.0,10.0,10.0,0.76,6.919920832367721,0
+X1C controller + compression,bursty,110,24,,100.0,100.0,10.0,10.0,0.89,6.919920832367721,0
+P3 round-start selection,bursty,110,25,,90.0,92.0,9.2,9.4,1.0,7.412998297157246,0
+X1 evaluated controller,bursty,110,25,,90.0,95.0,9.5,9.4,1.0,7.412998297157246,0
+P7 JCDO-class compression,bursty,110,25,0.2,90.0,98.0,9.8,10.0,0.76,7.412998297157246,0
+X1C controller + compression,bursty,110,25,,70.0,96.0,9.6,9.9,0.9100000000000001,7.412998297157246,0
+P3 round-start selection,bursty,110,26,,70.0,79.0,7.9,8.8,1.0,6.849867312550019,0
+X1 evaluated controller,bursty,110,26,,50.0,86.0,8.6,8.9,1.0,6.849867312550019,0
+P7 JCDO-class compression,bursty,110,26,0.2,90.0,96.0,9.6,10.0,0.6599999999999999,6.849867312550019,0
+X1C controller + compression,bursty,110,26,,50.0,95.0,9.5,10.0,0.82,6.849867312550019,0
+P3 round-start selection,bursty,110,27,,80.0,87.0,8.7,9.1,1.0,7.727491276504543,0
+X1 evaluated controller,bursty,110,27,,80.0,91.0,9.1,9.2,1.0,7.727491276504543,0
+P7 JCDO-class compression,bursty,110,27,0.2,90.0,98.0,9.8,10.0,0.7400000000000001,7.727491276504543,0
+X1C controller + compression,bursty,110,27,,50.0,95.0,9.5,10.0,0.8800000000000001,7.727491276504543,0
+P3 round-start selection,bursty,110,28,,80.0,84.0,8.4,9.1,1.0,7.435956670945712,0
+X1 evaluated controller,bursty,110,28,,70.0,94.0,9.4,9.2,1.0,7.435956670945712,0
+P7 JCDO-class compression,bursty,110,28,0.2,90.0,95.0,9.5,9.9,0.76,7.435956670945712,0
+X1C controller + compression,bursty,110,28,,70.0,97.0,9.7,10.0,0.89,7.435956670945712,0
+P3 round-start selection,bursty,110,29,,80.0,82.0,8.2,9.0,1.0,7.721510546422434,0
+X1 evaluated controller,bursty,110,29,,80.0,90.0,9.0,9.0,1.0,7.721510546422434,0
+P7 JCDO-class compression,bursty,110,29,0.2,90.0,96.0,9.6,10.0,0.71,7.721510546422434,0
+X1C controller + compression,bursty,110,29,,80.0,98.0,9.8,10.0,0.8400000000000001,7.721510546422434,0
+P3 round-start selection,bursty,120,0,,80.0,88.0,8.8,9.1,1.0,10.55718077322591,0
+X1 evaluated controller,bursty,120,0,,80.0,90.0,9.0,9.1,1.0,10.55718077322591,0
+P7 JCDO-class compression,bursty,120,0,0.05,80.0,97.0,9.7,10.0,0.8300000000000001,10.55718077322591,0
+X1C controller + compression,bursty,120,0,,80.0,98.0,9.8,10.0,0.86,10.55718077322591,0
+P3 round-start selection,bursty,120,1,,70.0,78.0,7.8,8.8,1.0,9.749386888047889,0
+X1 evaluated controller,bursty,120,1,,60.0,85.0,8.5,8.8,1.0,9.749386888047889,0
+P7 JCDO-class compression,bursty,120,1,0.05,70.0,91.0,9.1,10.0,0.7700000000000001,9.749386888047889,0
+X1C controller + compression,bursty,120,1,,60.0,95.0,9.5,10.0,0.8,9.749386888047889,0
+P3 round-start selection,bursty,120,2,,70.0,78.0,7.8,9.0,1.0,10.137914436295008,0
+X1 evaluated controller,bursty,120,2,,70.0,89.0,8.9,9.0,1.0,10.137914436295008,0
+P7 JCDO-class compression,bursty,120,2,0.05,80.0,90.0,9.0,10.0,0.8,10.137914436295008,0
+X1C controller + compression,bursty,120,2,,60.0,95.0,9.5,10.0,0.8399999999999999,10.137914436295008,0
+P3 round-start selection,bursty,120,3,,80.0,85.0,8.5,9.1,1.0,10.417228743486277,0
+X1 evaluated controller,bursty,120,3,,70.0,90.0,9.0,9.1,1.0,10.417228743486277,0
+P7 JCDO-class compression,bursty,120,3,0.05,70.0,94.0,9.4,10.0,0.8400000000000001,10.417228743486277,0
+X1C controller + compression,bursty,120,3,,50.0,86.0,8.6,10.0,0.8700000000000001,10.417228743486277,0
+P3 round-start selection,bursty,120,4,,90.0,89.0,8.9,9.1,1.0,9.718228372886028,0
+X1 evaluated controller,bursty,120,4,,90.0,91.0,9.1,9.1,1.0,9.718228372886028,0
+P7 JCDO-class compression,bursty,120,4,0.05,90.0,98.0,9.8,10.0,0.85,9.718228372886028,0
+X1C controller + compression,bursty,120,4,,70.0,97.0,9.7,10.0,0.89,9.718228372886028,0
+P3 round-start selection,bursty,120,5,,70.0,75.0,7.5,8.4,1.0,11.12349661261592,0
+X1 evaluated controller,bursty,120,5,,70.0,81.0,8.1,8.4,1.0,11.12349661261592,0
+P7 JCDO-class compression,bursty,120,5,0.05,90.0,93.0,9.3,10.0,0.6899999999999998,11.12349661261592,0
+X1C controller + compression,bursty,120,5,,80.0,97.0,9.7,10.0,0.6999999999999998,11.12349661261592,0
+P3 round-start selection,bursty,120,6,,90.0,83.0,8.3,8.8,1.0,10.671917386899596,0
+X1 evaluated controller,bursty,120,6,,90.0,87.0,8.7,8.8,1.0,10.671917386899596,0
+P7 JCDO-class compression,bursty,120,6,0.05,90.0,95.0,9.5,10.0,0.74,10.671917386899596,0
+X1C controller + compression,bursty,120,6,,70.0,96.0,9.6,10.0,0.79,10.671917386899596,0
+P3 round-start selection,bursty,120,7,,60.0,83.0,8.3,9.3,1.0,9.943292609209196,0
+X1 evaluated controller,bursty,120,7,,60.0,91.0,9.1,9.3,1.0,9.943292609209196,0
+P7 JCDO-class compression,bursty,120,7,0.05,60.0,93.0,9.3,10.0,0.8400000000000001,9.943292609209196,0
+X1C controller + compression,bursty,120,7,,60.0,96.0,9.6,10.0,0.8799999999999999,9.943292609209196,0
+P3 round-start selection,bursty,120,8,,80.0,84.0,8.4,9.0,1.0,10.723285520621742,0
+X1 evaluated controller,bursty,120,8,,80.0,90.0,9.0,9.0,1.0,10.723285520621742,0
+P7 JCDO-class compression,bursty,120,8,0.05,90.0,95.0,9.5,10.0,0.82,10.723285520621742,0
+X1C controller + compression,bursty,120,8,,60.0,95.0,9.5,10.0,0.86,10.723285520621742,0
+P3 round-start selection,bursty,120,9,,40.0,80.0,8.0,9.1,1.0,10.438180913833222,0
+X1 evaluated controller,bursty,120,9,,30.0,85.0,8.5,9.1,1.0,10.438180913833222,0
+P7 JCDO-class compression,bursty,120,9,0.05,70.0,89.0,8.9,10.0,0.8,10.438180913833222,0
+X1C controller + compression,bursty,120,9,,50.0,95.0,9.5,10.0,0.8300000000000001,10.438180913833222,0
+P3 round-start selection,bursty,120,10,,70.0,82.0,8.2,9.0,1.0,10.124955958970029,0
+X1 evaluated controller,bursty,120,10,,70.0,88.0,8.8,9.0,1.0,10.124955958970029,0
+P7 JCDO-class compression,bursty,120,10,0.05,60.0,93.0,9.3,10.0,0.82,10.124955958970029,0
+X1C controller + compression,bursty,120,10,,50.0,95.0,9.5,10.0,0.8299999999999998,10.124955958970029,0
+P3 round-start selection,bursty,120,11,,60.0,83.0,8.3,8.9,1.0,10.890638004462932,0
+X1 evaluated controller,bursty,120,11,,60.0,86.0,8.6,8.9,1.0,10.890638004462932,0
+P7 JCDO-class compression,bursty,120,11,0.05,70.0,97.0,9.7,10.0,0.8300000000000001,10.890638004462932,0
+X1C controller + compression,bursty,120,11,,50.0,94.0,9.4,10.0,0.85,10.890638004462932,0
+P3 round-start selection,bursty,120,12,,70.0,79.0,7.9,9.2,1.0,10.48752740484788,0
+X1 evaluated controller,bursty,120,12,,70.0,89.0,8.9,9.2,1.0,10.48752740484788,0
+P7 JCDO-class compression,bursty,120,12,0.05,80.0,88.0,8.8,10.0,0.8299999999999998,10.48752740484788,0
+X1C controller + compression,bursty,120,12,,70.0,96.0,9.6,10.0,0.86,10.48752740484788,0
+P3 round-start selection,bursty,120,13,,80.0,83.0,8.3,8.6,1.0,10.130123532102244,0
+X1 evaluated controller,bursty,120,13,,80.0,86.0,8.6,8.6,1.0,10.130123532102244,0
+P7 JCDO-class compression,bursty,120,13,0.05,80.0,98.0,9.8,10.0,0.74,10.130123532102244,0
+X1C controller + compression,bursty,120,13,,70.0,97.0,9.7,10.0,0.7799999999999999,10.130123532102244,0
+P3 round-start selection,bursty,120,14,,80.0,88.0,8.8,9.0,1.0,9.359805886177776,0
+X1 evaluated controller,bursty,120,14,,60.0,88.0,8.8,9.0,1.0,9.359805886177776,0
+P7 JCDO-class compression,bursty,120,14,0.05,90.0,99.0,9.9,10.0,0.7999999999999999,9.359805886177776,0
+X1C controller + compression,bursty,120,14,,70.0,97.0,9.7,10.0,0.8300000000000001,9.359805886177776,0
+P3 round-start selection,bursty,120,15,,80.0,86.0,8.6,9.1,1.0,10.262105173114348,0
+X1 evaluated controller,bursty,120,15,,70.0,90.0,9.0,9.1,1.0,10.262105173114348,0
+P7 JCDO-class compression,bursty,120,15,0.05,80.0,96.0,9.6,10.0,0.8099999999999999,10.262105173114348,0
+X1C controller + compression,bursty,120,15,,60.0,96.0,9.6,10.0,0.86,10.262105173114348,0
+P3 round-start selection,bursty,120,16,,80.0,80.0,8.0,8.6,1.0,10.589578923742309,0
+X1 evaluated controller,bursty,120,16,,80.0,86.0,8.6,8.5,1.0,10.589578923742309,0
+P7 JCDO-class compression,bursty,120,16,0.05,80.0,92.0,9.2,10.0,0.7300000000000001,10.589578923742309,0
+X1C controller + compression,bursty,120,16,,70.0,87.0,8.7,10.0,0.77,10.589578923742309,0
+P3 round-start selection,bursty,120,17,,70.0,80.0,8.0,8.8,1.0,10.4476772493291,0
+X1 evaluated controller,bursty,120,17,,70.0,87.0,8.7,8.8,1.0,10.4476772493291,0
+P7 JCDO-class compression,bursty,120,17,0.05,70.0,90.0,9.0,10.0,0.82,10.4476772493291,0
+X1C controller + compression,bursty,120,17,,70.0,97.0,9.7,10.0,0.8299999999999998,10.4476772493291,0
+P3 round-start selection,bursty,120,18,,80.0,84.0,8.4,9.1,1.0,10.338487668006422,0
+X1 evaluated controller,bursty,120,18,,80.0,89.0,8.9,9.1,1.0,10.338487668006422,0
+P7 JCDO-class compression,bursty,120,18,0.05,80.0,96.0,9.6,10.0,0.8300000000000001,10.338487668006422,0
+X1C controller + compression,bursty,120,18,,50.0,95.0,9.5,10.0,0.86,10.338487668006422,0
+P3 round-start selection,bursty,120,19,,80.0,87.0,8.7,9.1,1.0,9.974090566015278,0
+X1 evaluated controller,bursty,120,19,,70.0,89.0,8.9,9.1,1.0,9.974090566015278,0
+P7 JCDO-class compression,bursty,120,19,0.05,80.0,95.0,9.5,10.0,0.8300000000000001,9.974090566015278,0
+X1C controller + compression,bursty,120,19,,70.0,97.0,9.7,10.0,0.8699999999999999,9.974090566015278,0
+P3 round-start selection,bursty,120,20,,70.0,77.0,7.7,8.4,1.0,9.74270585920955,0
+X1 evaluated controller,bursty,120,20,,70.0,83.0,8.3,8.4,1.0,9.74270585920955,0
+P7 JCDO-class compression,bursty,120,20,0.05,80.0,96.0,9.6,10.0,0.72,9.74270585920955,0
+X1C controller + compression,bursty,120,20,,70.0,97.0,9.7,10.0,0.75,9.74270585920955,0
+P3 round-start selection,bursty,120,21,,80.0,86.0,8.6,9.1,1.0,10.046257570820563,0
+X1 evaluated controller,bursty,120,21,,60.0,80.0,8.0,9.1,1.0,10.046257570820563,0
+P7 JCDO-class compression,bursty,120,21,0.05,70.0,91.0,9.1,10.0,0.8600000000000001,10.046257570820563,0
+X1C controller + compression,bursty,120,21,,50.0,95.0,9.5,10.0,0.89,10.046257570820563,0
+P3 round-start selection,bursty,120,22,,70.0,75.0,7.5,8.7,1.0,10.555456548420993,0
+X1 evaluated controller,bursty,120,22,,60.0,84.0,8.4,8.7,1.0,10.555456548420993,0
+P7 JCDO-class compression,bursty,120,22,0.05,70.0,87.0,8.7,10.0,0.76,10.555456548420993,0
+X1C controller + compression,bursty,120,22,,40.0,94.0,9.4,10.0,0.8099999999999999,10.555456548420993,0
+P3 round-start selection,bursty,120,23,,70.0,85.0,8.5,9.4,1.0,10.377449841361871,0
+X1 evaluated controller,bursty,120,23,,70.0,90.0,9.0,9.4,1.0,10.377449841361871,0
+P7 JCDO-class compression,bursty,120,23,0.05,70.0,91.0,9.1,10.0,0.8700000000000001,10.377449841361871,0
+X1C controller + compression,bursty,120,23,,70.0,95.0,9.5,10.0,0.8800000000000001,10.377449841361871,0
+P3 round-start selection,bursty,120,24,,50.0,76.0,7.6,9.1,1.0,10.443183875218262,0
+X1 evaluated controller,bursty,120,24,,50.0,85.0,8.5,9.1,1.0,10.443183875218262,0
+P7 JCDO-class compression,bursty,120,24,0.05,70.0,93.0,9.3,10.0,0.78,10.443183875218262,0
+X1C controller + compression,bursty,120,24,,50.0,93.0,9.3,10.0,0.8299999999999998,10.443183875218262,0
+P3 round-start selection,bursty,120,25,,80.0,84.0,8.4,8.6,1.0,9.969573430228932,0
+X1 evaluated controller,bursty,120,25,,80.0,85.0,8.5,8.6,1.0,9.969573430228932,0
+P7 JCDO-class compression,bursty,120,25,0.05,90.0,96.0,9.6,10.0,0.7500000000000001,9.969573430228932,0
+X1C controller + compression,bursty,120,25,,80.0,98.0,9.8,10.0,0.78,9.969573430228932,0
+P3 round-start selection,bursty,120,26,,80.0,82.0,8.2,8.9,1.0,9.947630655354072,0
+X1 evaluated controller,bursty,120,26,,80.0,88.0,8.8,8.8,1.0,9.947630655354072,0
+P7 JCDO-class compression,bursty,120,26,0.05,90.0,94.0,9.4,10.0,0.8,9.947630655354072,0
+X1C controller + compression,bursty,120,26,,60.0,95.0,9.5,9.9,0.8400000000000001,9.947630655354072,0
+P3 round-start selection,bursty,120,27,,80.0,91.0,9.1,9.3,1.0,9.932724502424,0
+X1 evaluated controller,bursty,120,27,,80.0,92.0,9.2,9.3,1.0,9.932724502424,0
+P7 JCDO-class compression,bursty,120,27,0.05,80.0,98.0,9.8,10.0,0.8799999999999999,9.932724502424,0
+X1C controller + compression,bursty,120,27,,70.0,97.0,9.7,10.0,0.8899999999999999,9.932724502424,0
+P3 round-start selection,bursty,120,28,,70.0,84.0,8.4,8.8,1.0,9.838616806859685,0
+X1 evaluated controller,bursty,120,28,,70.0,88.0,8.8,8.9,1.0,9.838616806859685,0
+P7 JCDO-class compression,bursty,120,28,0.05,70.0,96.0,9.6,10.0,0.77,9.838616806859685,0
+X1C controller + compression,bursty,120,28,,70.0,97.0,9.7,10.0,0.8,9.838616806859685,0
+P3 round-start selection,bursty,120,29,,80.0,87.0,8.7,8.9,1.0,10.356112059826815,0
+X1 evaluated controller,bursty,120,29,,80.0,89.0,8.9,8.9,1.0,10.356112059826815,0
+P7 JCDO-class compression,bursty,120,29,0.05,90.0,99.0,9.9,10.0,0.79,10.356112059826815,0
+X1C controller + compression,bursty,120,29,,80.0,98.0,9.8,10.0,0.8200000000000001,10.356112059826815,0
+P3 round-start selection,bursty,130,0,,80.0,81.0,8.1,9.0,1.0,13.085714666373876,0
+X1 evaluated controller,bursty,130,0,,80.0,87.0,8.7,8.9,1.0,13.085714666373876,0
+P7 JCDO-class compression,bursty,130,0,0.05,80.0,90.0,9.0,10.0,0.82,13.085714666373876,0
+X1C controller + compression,bursty,130,0,,70.0,95.0,9.5,9.9,0.8399999999999999,13.085714666373876,0
+P3 round-start selection,bursty,130,1,,60.0,80.0,8.0,9.1,1.0,13.188886254759439,0
+X1 evaluated controller,bursty,130,1,,60.0,89.0,8.9,9.1,1.0,13.188886254759439,0
+P7 JCDO-class compression,bursty,130,1,0.05,70.0,92.0,9.2,10.0,0.8100000000000002,13.188886254759439,0
+X1C controller + compression,bursty,130,1,,50.0,95.0,9.5,10.0,0.85,13.188886254759439,0
+P3 round-start selection,bursty,130,2,,70.0,74.0,7.4,8.6,1.0,12.310633236110053,0
+X1 evaluated controller,bursty,130,2,,60.0,83.0,8.3,8.5,1.0,12.310633236110053,0
+P7 JCDO-class compression,bursty,130,2,0.05,70.0,88.0,8.8,10.0,0.7499999999999999,12.310633236110053,0
+X1C controller + compression,bursty,130,2,,60.0,95.0,9.5,9.9,0.7999999999999999,12.310633236110053,0
+P3 round-start selection,bursty,130,3,,90.0,87.0,8.7,8.8,1.0,12.724867407103961,0
+X1 evaluated controller,bursty,130,3,,80.0,85.0,8.5,8.8,1.0,12.724867407103961,0
+P7 JCDO-class compression,bursty,130,3,0.05,100.0,100.0,10.0,10.0,0.8100000000000002,12.724867407103961,0
+X1C controller + compression,bursty,130,3,,90.0,99.0,9.9,10.0,0.85,12.724867407103961,0
+P3 round-start selection,bursty,130,4,,70.0,80.0,8.0,8.4,1.0,13.383289799127834,0
+X1 evaluated controller,bursty,130,4,,60.0,80.0,8.0,8.4,1.0,13.383289799127834,0
+P7 JCDO-class compression,bursty,130,4,0.05,70.0,96.0,9.6,10.0,0.71,13.383289799127834,0
+X1C controller + compression,bursty,130,4,,60.0,96.0,9.6,10.0,0.7300000000000001,13.383289799127834,0
+P3 round-start selection,bursty,130,5,,60.0,74.0,7.4,8.6,1.0,13.375718896217586,0
+X1 evaluated controller,bursty,130,5,,60.0,84.0,8.4,8.6,1.0,13.375718896217586,0
+P7 JCDO-class compression,bursty,130,5,0.05,70.0,93.0,9.3,10.0,0.74,13.375718896217586,0
+X1C controller + compression,bursty,130,5,,60.0,96.0,9.6,10.0,0.77,13.375718896217586,0
+P3 round-start selection,bursty,130,6,,60.0,82.0,8.2,8.9,1.0,13.36913075155413,0
+X1 evaluated controller,bursty,130,6,,60.0,87.0,8.7,8.9,1.0,13.36913075155413,0
+P7 JCDO-class compression,bursty,130,6,0.05,60.0,92.0,9.2,10.0,0.8200000000000001,13.36913075155413,0
+X1C controller + compression,bursty,130,6,,60.0,96.0,9.6,10.0,0.8400000000000001,13.36913075155413,0
+P3 round-start selection,bursty,130,7,,60.0,70.0,7.0,8.3,1.0,13.363296697997939,0
+X1 evaluated controller,bursty,130,7,,60.0,80.0,8.0,8.2,1.0,13.363296697997939,0
+P7 JCDO-class compression,bursty,130,7,0.05,60.0,86.0,8.6,9.8,0.73,13.363296697997939,0
+X1C controller + compression,bursty,130,7,,60.0,86.0,8.6,9.8,0.74,13.363296697997939,0
+P3 round-start selection,bursty,130,8,,80.0,79.0,7.9,8.5,1.0,13.403859470357382,0
+X1 evaluated controller,bursty,130,8,,80.0,84.0,8.4,8.5,1.0,13.403859470357382,0
+P7 JCDO-class compression,bursty,130,8,0.05,80.0,94.0,9.4,10.0,0.74,13.403859470357382,0
+X1C controller + compression,bursty,130,8,,50.0,94.0,9.4,10.0,0.79,13.403859470357382,0
+P3 round-start selection,bursty,130,9,,60.0,78.0,7.8,8.6,1.0,11.820581751525973,0
+X1 evaluated controller,bursty,130,9,,70.0,85.0,8.5,7.7,1.0,11.820581751525973,0
+P7 JCDO-class compression,bursty,130,9,0.05,60.0,93.0,9.3,9.9,0.75,11.820581751525973,0
+X1C controller + compression,bursty,130,9,,60.0,95.0,9.5,8.9,0.79,11.820581751525973,0
+P3 round-start selection,bursty,130,10,,70.0,77.0,7.7,8.7,1.0,14.048541892748224,0
+X1 evaluated controller,bursty,130,10,,70.0,87.0,8.7,8.7,1.0,14.048541892748224,0
+P7 JCDO-class compression,bursty,130,10,0.05,70.0,92.0,9.2,10.0,0.8099999999999999,14.048541892748224,0
+X1C controller + compression,bursty,130,10,,60.0,96.0,9.6,10.0,0.82,14.048541892748224,0
+P3 round-start selection,bursty,130,11,,70.0,74.0,7.4,8.4,1.0,13.503378670432094,0
+X1 evaluated controller,bursty,130,11,,70.0,84.0,8.4,8.4,1.0,13.503378670432094,0
+P7 JCDO-class compression,bursty,130,11,0.05,70.0,87.0,8.7,9.9,0.74,13.503378670432094,0
+X1C controller + compression,bursty,130,11,,60.0,94.0,9.4,10.0,0.76,13.503378670432094,0
+P3 round-start selection,bursty,130,12,,70.0,77.0,7.7,8.8,1.0,13.568821148558325,0
+X1 evaluated controller,bursty,130,12,,70.0,85.0,8.5,8.8,1.0,13.568821148558325,0
+P7 JCDO-class compression,bursty,130,12,0.05,70.0,92.0,9.2,10.0,0.75,13.568821148558325,0
+X1C controller + compression,bursty,130,12,,70.0,96.0,9.6,10.0,0.77,13.568821148558325,0
+P3 round-start selection,bursty,130,13,,60.0,75.0,7.5,8.5,1.0,12.339529676298271,0
+X1 evaluated controller,bursty,130,13,,60.0,83.0,8.3,8.5,1.0,12.339529676298271,0
+P7 JCDO-class compression,bursty,130,13,0.05,50.0,88.0,8.8,9.9,0.74,12.339529676298271,0
+X1C controller + compression,bursty,130,13,,40.0,93.0,9.3,9.9,0.77,12.339529676298271,0
+P3 round-start selection,bursty,130,14,,70.0,74.0,7.4,8.5,1.0,13.065858270952338,0
+X1 evaluated controller,bursty,130,14,,70.0,83.0,8.3,8.5,1.0,13.065858270952338,0
+P7 JCDO-class compression,bursty,130,14,0.05,70.0,93.0,9.3,10.0,0.72,13.065858270952338,0
+X1C controller + compression,bursty,130,14,,70.0,95.0,9.5,10.0,0.74,13.065858270952338,0
+P3 round-start selection,bursty,130,15,,90.0,78.0,7.8,7.9,1.0,13.577306112437814,0
+X1 evaluated controller,bursty,130,15,,90.0,82.0,8.2,7.9,1.0,13.577306112437814,0
+P7 JCDO-class compression,bursty,130,15,0.05,80.0,95.0,9.5,9.9,0.6499999999999999,13.577306112437814,0
+X1C controller + compression,bursty,130,15,,50.0,94.0,9.4,9.9,0.71,13.577306112437814,0
+P3 round-start selection,bursty,130,16,,60.0,77.0,7.7,8.7,1.0,12.986422974346015,0
+X1 evaluated controller,bursty,130,16,,60.0,81.0,8.1,8.6,1.0,12.986422974346015,0
+P7 JCDO-class compression,bursty,130,16,0.05,70.0,91.0,9.1,10.0,0.7299999999999999,12.986422974346015,0
+X1C controller + compression,bursty,130,16,,50.0,92.0,9.2,9.9,0.77,12.986422974346015,0
+P3 round-start selection,bursty,130,17,,70.0,75.0,7.5,8.7,1.0,12.948649273282676,0
+X1 evaluated controller,bursty,130,17,,60.0,84.0,8.4,8.7,1.0,12.948649273282676,0
+P7 JCDO-class compression,bursty,130,17,0.05,70.0,90.0,9.0,10.0,0.77,12.948649273282676,0
+X1C controller + compression,bursty,130,17,,60.0,94.0,9.4,10.0,0.8,12.948649273282676,0
+P3 round-start selection,bursty,130,18,,70.0,79.0,7.9,9.0,1.0,14.070235153765275,0
+X1 evaluated controller,bursty,130,18,,70.0,86.0,8.6,9.0,1.0,14.070235153765275,0
+P7 JCDO-class compression,bursty,130,18,0.05,80.0,92.0,9.2,10.0,0.79,14.070235153765275,0
+X1C controller + compression,bursty,130,18,,70.0,96.0,9.6,10.0,0.8399999999999999,14.070235153765275,0
+P3 round-start selection,bursty,130,19,,60.0,74.0,7.4,8.4,1.0,13.614077736943313,0
+X1 evaluated controller,bursty,130,19,,60.0,82.0,8.2,8.4,1.0,13.614077736943313,0
+P7 JCDO-class compression,bursty,130,19,0.05,90.0,93.0,9.3,9.8,0.7,13.614077736943313,0
+X1C controller + compression,bursty,130,19,,50.0,95.0,9.5,9.9,0.74,13.614077736943313,0
+P3 round-start selection,bursty,130,20,,60.0,82.0,8.2,8.9,1.0,13.20421034237399,0
+X1 evaluated controller,bursty,130,20,,50.0,85.0,8.5,8.9,1.0,13.20421034237399,0
+P7 JCDO-class compression,bursty,130,20,0.05,80.0,96.0,9.6,10.0,0.7700000000000001,13.20421034237399,0
+X1C controller + compression,bursty,130,20,,50.0,95.0,9.5,10.0,0.8,13.20421034237399,0
+P3 round-start selection,bursty,130,21,,70.0,72.0,7.2,8.4,1.0,13.295397065618742,0
+X1 evaluated controller,bursty,130,21,,70.0,81.0,8.1,8.2,1.0,13.295397065618742,0
+P7 JCDO-class compression,bursty,130,21,0.05,80.0,90.0,9.0,10.0,0.72,13.295397065618742,0
+X1C controller + compression,bursty,130,21,,60.0,93.0,9.3,9.8,0.75,13.295397065618742,0
+P3 round-start selection,bursty,130,22,,50.0,73.0,7.3,8.7,1.0,12.515158199426489,0
+X1 evaluated controller,bursty,130,22,,50.0,81.0,8.1,8.7,1.0,12.515158199426489,0
+P7 JCDO-class compression,bursty,130,22,0.05,60.0,86.0,8.6,10.0,0.7499999999999999,12.515158199426489,0
+X1C controller + compression,bursty,130,22,,40.0,93.0,9.3,10.0,0.7900000000000001,12.515158199426489,0
+P3 round-start selection,bursty,130,23,,70.0,81.0,8.1,8.9,1.0,12.888504370603059,0
+X1 evaluated controller,bursty,130,23,,70.0,90.0,9.0,8.9,1.0,12.888504370603059,0
+P7 JCDO-class compression,bursty,130,23,0.05,70.0,95.0,9.5,9.9,0.8099999999999999,12.888504370603059,0
+X1C controller + compression,bursty,130,23,,60.0,87.0,8.7,9.9,0.8300000000000001,12.888504370603059,0
+P3 round-start selection,bursty,130,24,,70.0,69.0,6.9,8.2,1.0,13.821909619643701,0
+X1 evaluated controller,bursty,130,24,,70.0,82.0,8.2,8.2,1.0,13.821909619643701,0
+P7 JCDO-class compression,bursty,130,24,0.05,80.0,89.0,8.9,9.8,0.71,13.821909619643701,0
+X1C controller + compression,bursty,130,24,,80.0,95.0,9.5,9.9,0.72,13.821909619643701,0
+P3 round-start selection,bursty,130,25,,60.0,71.0,7.1,8.7,1.0,13.929623405224321,0
+X1 evaluated controller,bursty,130,25,,60.0,82.0,8.2,8.7,1.0,13.929623405224321,0
+P7 JCDO-class compression,bursty,130,25,0.05,70.0,88.0,8.8,10.0,0.75,13.929623405224321,0
+X1C controller + compression,bursty,130,25,,40.0,93.0,9.3,10.0,0.8,13.929623405224321,0
+P3 round-start selection,bursty,130,26,,60.0,78.0,7.8,8.8,1.0,13.316690971760329,0
+X1 evaluated controller,bursty,130,26,,50.0,85.0,8.5,8.8,1.0,13.316690971760329,0
+P7 JCDO-class compression,bursty,130,26,0.05,60.0,87.0,8.7,10.0,0.78,13.316690971760329,0
+X1C controller + compression,bursty,130,26,,60.0,96.0,9.6,10.0,0.78,13.316690971760329,0
+P3 round-start selection,bursty,130,27,,60.0,79.0,7.9,9.0,1.0,13.66933273116069,0
+X1 evaluated controller,bursty,130,27,,70.0,85.0,8.5,8.9,1.0,13.66933273116069,0
+P7 JCDO-class compression,bursty,130,27,0.05,70.0,91.0,9.1,10.0,0.8,13.66933273116069,0
+X1C controller + compression,bursty,130,27,,50.0,94.0,9.4,10.0,0.8400000000000001,13.66933273116069,0
+P3 round-start selection,bursty,130,28,,90.0,79.0,7.9,8.3,1.0,13.689196497645863,0
+X1 evaluated controller,bursty,130,28,,90.0,87.0,8.7,8.3,1.0,13.689196497645863,0
+P7 JCDO-class compression,bursty,130,28,0.05,80.0,95.0,9.5,10.0,0.7100000000000001,13.689196497645863,0
+X1C controller + compression,bursty,130,28,,70.0,97.0,9.7,10.0,0.75,13.689196497645863,0
+P3 round-start selection,bursty,130,29,,70.0,77.0,7.7,8.9,1.0,13.04340805207618,0
+X1 evaluated controller,bursty,130,29,,70.0,90.0,9.0,8.9,1.0,13.04340805207618,0
+P7 JCDO-class compression,bursty,130,29,0.05,70.0,88.0,8.8,10.0,0.8200000000000001,13.04340805207618,0
+X1C controller + compression,bursty,130,29,,60.0,96.0,9.6,10.0,0.8500000000000002,13.04340805207618,0

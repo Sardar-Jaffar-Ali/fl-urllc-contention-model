@@ -1,145 +1,165 @@
-# FL–URLLC Resource-Contention Model
+# The Unpriced Cost of Collaborative Intelligence in 5G-Advanced
 
-This repository contains the simulation code and results for the FL–URLLC coexistence case study (Section IV) of the article *"The Unpriced Cost of Collaborative Intelligence in 5G-Advanced: A 3GPP Release 18 and 19 Perspective."*
+Simulation code, raw results and figure scripts for the manuscript
+**"The Unpriced Cost of Collaborative Intelligence in 5G-Advanced: A 3GPP Release 18
+and 19 Perspective"** (IEEE Communications Standards Magazine, COMSTD-26-00366).
 
-The model compares two static scheduling policies for a cell shared by:
-- latency-critical URLLC traffic, and
-- a periodic federated learning (FL) training round with a completion deadline.
+Every number reported in the paper is reproducible from this repository. The table
+in [Claim-to-file map](#claim-to-file-map) gives the file and column behind each one.
 
-It reproduces Figs. 3 and 4 of the article.
+---
 
-> **Important:** This is an **abstract discrete-time resource-contention model**. It is **not** a 3GPP-compliant or system-level 5G simulator. Its resource units are not calibrated to real radio resources, and FL is modeled as one aggregate job rather than a cohort of individual UEs. The results show the URLLC–FL trade-off under the stated assumptions. They do not predict performance in a deployed 5G network.
+## What is simulated
 
-## Repository contents
+An abstract discrete-time resource-contention model of one 5G-Advanced cell in which
+URLLC traffic and a synchronous federated-learning (FL) training round compete for
+uplink capacity.
+
+* 1 ms slots, 200 kbit per slot (a 200 Mbit/s cell uplink).
+* URLLC packets carry 32 bytes, are served ahead of training traffic, and are dropped
+  if still queued 10 ms after arrival (consistent with the delay budgets of 5QIs 82
+  and 83). Arrivals are Poisson (stationary) or a two-state MMPP (bursty).
+* Ten FL UEs, each uploading a 10.61 MByte compressed update (84.88 Mbit), for
+  848.8 Mbit per round. Round period and deadline are both 10 s.
+* Per-UE spectral efficiency is lognormal, `g = exp(sigma*Z - sigma^2/2)` with
+  `sigma = 0.5`, clipped to `[0.15, 3.0]` and redrawn each round. This is a
+  **mean-one** normalisation, so `E[1/g] = exp(sigma^2) = 1.284` and the
+  channel-adjusted demand is `848.8 x 1.284 = 1090` Mbit-equivalent, or 54.5% of the
+  2000 Mbit the cell carries over a 10 s round.
+* A round succeeds only if **every UE admitted at the round-start decision** finishes
+  by the deadline. Shedding an admitted participant is not success.
+
+**This is not a system-level 5G simulator.** There is no HARQ, no retransmission, no
+inter-cell interference, no link adaptation; it is single-cell, omits PC5, serves
+URLLC by strict priority rather than implementing the ARP procedure, and trains no
+model. Participation is a proxy for contribution, not for accuracy.
+
+## The six schemes
+
+| Scheme | Admission | Within-round revision | Allocation rule | Compression |
+|---|---|---|---|---|
+| P3  | once at round start | no  | no  | no |
+| P6  | every 250 ms vs a configured rate target | yes | no | no |
+| P5  | every 250 ms vs remaining work / remaining time | yes | no | no |
+| X1  | round start, then every 250 ms | yes, shed + re-admit | equalises projected completion | no |
+| P7  | once at round start | no | no | one payload scale per round |
+| X1C | round start, then every 250 ms | yes, shed + re-admit | equalises projected completion | one payload scale per round |
+
+All six share one predictor over a 1000 ms window and serve URLLC first.
+
+## The matching protocol
+
+A scheme that revises its cohort can only be compared fairly against one that does not
+if both commit to the same number of UEs. So:
+
+1. The baseline's admission margin is swept on **calibration seeds 100–129**.
+2. The margin that best matches the comparison scheme's committed cohort is **frozen**.
+3. Both are then evaluated on **held-out seeds 0–29**.
+
+Ties are broken toward the neutral margin 0.0. Without that tie-break an earlier run
+froze P7 at the grid edge (−0.20) and produced a strawman; the tie-break is in
+`src/comp_split.py`.
+
+Residual committed-cohort differences after matching: **at most 0.0767 UEs**
+(X1 vs P3) and **0.093 UEs** (X1C vs P7).
+
+## Layout
+
+```
+src/        simulator and experiment drivers
+results/    raw and summarised CSV output
+figures/    the four figures in the paper, plus the TikZ source for Fig. 2
+tools/      word-count and LaTeX lint helpers used while preparing the manuscript
+```
+
+### `src/`
 
 | File | Purpose |
 |---|---|
-| `simulate.py` | Runs the simulation and writes the results CSV files |
-| `plot_figures.py` | Plots Figs. 3 and 4 from the summary CSV |
-| `results/raw_results.csv` | Precomputed results, one row per run (1,560 runs) |
-| `results/summary_with_95CI.csv` | Mean, standard deviation and 95% confidence interval across seeds |
-| `figures/` | Figs. 3 and 4 as PNG and PDF |
-| `requirements.txt` | Python dependencies |
+| `core.c` | the simulator: slot loop, URLLC queue, FL cohort, admission and allocation policies |
+| `run.py` | ctypes bindings, scheme definitions, multiprocessing driver |
+| `audit_split.py` | main six-scheme evaluation with calibrate/freeze/held-out split |
+| `shock_split.py` | deterministic one-second burst experiment |
+| `comp_split.py` | compression-aware experiment (P7, X1C) with its own matching |
+| `sens_split.py` | sensitivity sweep over deadline, cohort size, channel spread |
+| `plot_v5.py` | Fig. 3 and Fig. 4 |
 
-## Quick start
-
-Requires Python 3.9 or later.
-
-```bash
-pip install -r requirements.txt
-python simulate.py        # about 1-2 minutes; writes results/
-python plot_figures.py    # writes figures/
-```
-
-For a quick check with fewer seeds:
+### Building and running
 
 ```bash
-python simulate.py --seeds 3 --outdir results_quick
+cd src
+gcc -O3 -march=native -shared -fPIC -o libcore.so core.c -lm
+python3 audit_split.py        # main evaluation
+python3 shock_split.py        # sudden-burst experiment
+python3 comp_split.py         # compression experiment
+python3 sens_split.py         # sensitivity sweep
+python3 plot_v5.py            # Fig. 3 and Fig. 4
+
+# Fig. 2 (the signalling diagram) is drawn in TikZ, not Python:
+cd ../figures && pdflatex Fig_signalling.tex
 ```
 
-The repository already includes the full results, so `plot_figures.py` works without running the simulation first.
+Requires a C compiler, Python 3.10+, numpy, pandas and matplotlib. Seeding is via
+CRC32 of the run parameters, so results are deterministic and independent of process
+count.
 
-## Model
+Total: 9,600 runs for the compression experiment, 26,880 for the sensitivity sweep,
+1,200 for the unconditional-metric check. Zero invariant violations in all of them.
 
-### Time and capacity
-- Time advances in **1-ms slots**.
-- Each slot has a capacity of **100 resource units**.
+## Claim-to-file map
 
-### URLLC traffic
-- Each URLLC packet needs **1 resource unit** and waits in a single first-in, first-out queue.
-- A packet still queued **10 ms** after arrival is dropped. This matches the 10 ms packet delay budget of 5QIs 82 and 83 (Discrete Automation) in 3GPP TS 23.501, Table 5.7.4-1.
-- **Deadline-violation rate** = dropped packets / arrived packets × 100.
-- **Steady traffic:** Poisson arrivals with mean equal to the offered load.
-- **Bursty traffic:** a two-state Markov-modulated Poisson process.
-  - Per-slot switching probability: 0.02 (low → high) and 0.08 (high → low).
-  - Arrival rate: 0.5 × load in the low state and 3 × load in the high state.
-  - The high state is occupied 20% of the time on average, so the long-run mean equals the offered load.
-- **Offered loads:** 20, 40, 60, 70, 75, 80, 85, 90, 95, 100, 105, 110 and 120 packets/ms.
-
-### FL traffic
-- Each FL round is one **aggregate job of 2,000 resource units**, which is 2 units per slot on average over the round.
-- A round is released every **1,000 ms**, starting at t = 100 ms, so each run has **10 rounds**.
-- Each round has a **1,000-ms completion deadline**. A round not finished by its deadline is counted as **missed**.
-- Because the release period equals the deadline, at most one round is active at a time.
-
-### Scheduling policies
-
-| Policy | URLLC | FL |
+| Paper claim | Value | Source |
 |---|---|---|
-| **Strict priority** | Served first, up to the full 100 units | Uses only capacity left over **after the URLLC queue is fully served**; gets nothing in a slot where URLLC packets remain queued |
-| **Fixed FL reservation** | Capped at 80 units per slot | Always receives 20 units per slot. Unused capacity in either share is **not** reassigned |
+| Stationary gain at 80 Mbit/s | +2.67 ± 1.61 pts | `results/audit_split_matched.csv`, `start_set_complete_pct` |
+| Stationary gain at 120 Mbit/s | +9.33 ± 0.91 pts | same |
+| MMPP bursty change, overall | −1.70 ± 0.51 pts | same, mean over bursty rows |
+| Sudden-burst change, overall | −7.98 ± 1.12 pts | `results/shock_split_matched.csv` |
+| Frozen margin differs from same-seed choice | 8 of 20 cells | `results/audit_split_matched.csv`, `margin changed` |
+| Residual committed-cohort difference, X1 vs P3 | ≤ 0.0767 UEs | same, `X1 admit@start` − `P3 admit@start` |
+| Residual committed-cohort difference, X1C vs P7 | ≤ 0.093 UEs | `results/comp_split_matched.csv`, `match_err` |
+| Allocation rule contribution (P5 vs X1) | 3.87 ± 0.76 stationary, 5.10 ± 0.84 bursty | `results/audit_split_eval_raw.csv` |
+| Re-admission contribution | 20.40 ± 2.12 bursty, 0.13 ± 0.13 stationary | same |
+| Unconditional round success | +1.47 ± 0.46 stationary, +4.03 ± 0.88 bursty | `results/full_cohort_eval.csv` |
+| Participation, X1 → X1C at 120 Mbit/s steady | 80.4% → 98.1% | `results/comp_eval_summary.csv`, `part` |
+| X1C bursty original-cohort loss | up to 8.67 ± 4.07 pts | `results/comp_split_diffs.csv` |
+| P7 over X1C at bursty 110 Mbit/s | 22.0 ± 4.4 pts | same, `X1C - P7` rows |
+| Mean payload scale X1C selects | 0.883 / 0.719 / 0.649 at 100/120/130 | `results/comp_eval_summary.csv`, `comp` |
+| Deadline 20 s: effect disappears | +0.33 ± 0.46 pts, n.s. | `results/sens_split_summary.csv` |
+| Deadline 5 s | +4.21 ± 0.33 stationary, −7.17 ± 1.10 bursty | same |
+| URLLC paired difference | exactly 0.000000 everywhere | all `*_matched.csv`, `urllc_violation_pct` |
 
-### Order of events in each slot
-1. Drop URLLC packets that have waited 10 ms.
-2. Mark the active FL round as missed if its deadline has passed.
-3. Release a new FL round if one is due.
-4. Add new URLLC arrivals to the queue.
-5. Serve URLLC within its budget.
-6. Serve the active FL round within its budget.
-7. Record the FL round as completed if its work is done.
+## Statistics
 
-### Experiment settings
-- Each run lasts **10,000 ms** of arrivals plus a **1,010-ms drain period** with no new arrivals.
-- Each combination of traffic type, load and policy is run with **30 random seeds** (seeds 0–29).
-- In total: 2 traffic types × 13 loads × 30 seeds × 2 policies = **1,560 runs**.
-- 95% confidence intervals are computed as mean ± 1.96 × standard deviation / √30.
-- For a given seed and traffic type, both policies see **identical URLLC arrivals**, so they are compared on the same traffic.
+Differences are **paired per seed** between a scheme and its matched baseline on the
+same seed, then averaged. Reported intervals are 95% confidence intervals computed as
+`1.96 * sd / sqrt(n)` over n = 30 held-out seeds. A difference is called significant
+only where the interval excludes zero.
 
-## Key results
+URLLC is served by strict priority in every scheme, so the URLLC violation rate is
+identical across all six by construction. The paired difference being zero is a
+property of the model, **not** evidence that the policies protect URLLC, and it is not
+the same as a zero absolute violation rate.
 
-These values come from `results/summary_with_95CI.csv` and match the article.
+## Scope and honest limits
 
-| Traffic | Load (packets/ms) | Policy | URLLC violations (%) | FL rounds completed (of 10) |
-|---|---|---|---|---|
-| Steady | 95 | Strict priority | 0.00 | 10.0 |
-| Steady | 95 | Fixed FL reservation | 15.72 | 10.0 |
-| Steady | 100 | Strict priority | 0.03 | 1.0 |
-| Steady | 100 | Fixed FL reservation | 19.93 | 10.0 |
-| Bursty | 120 | Strict priority | 34.16 | 10.0 |
-| Bursty | 120 | Fixed FL reservation | 39.96 | 10.0 |
-
-How to read these results:
-- **Fixed reservation** caps URLLC at 80 units, so violations approach (λ − 80)/λ once the load λ exceeds 80, even though FL needs only about 2 units per slot.
-- **Strict priority** protects URLLC, but FL rounds fail once steady URLLC load approaches capacity (100 packets/ms and above).
-- **Under bursty traffic**, low-load periods leave spare capacity for FL even under strict priority, while high-load periods exceed capacity under either policy.
-- **Neither static policy protects both traffic types.**
-
-## Output columns
-
-`raw_results.csv`:
-
-| Column | Meaning |
-|---|---|
-| `traffic`, `load_packets_per_ms`, `seed`, `policy` | Run identifiers |
-| `urllc_arrived`, `urllc_delivered`, `urllc_expired` | URLLC packet counts |
-| `urllc_deadline_violation_pct` | Dropped / arrived × 100 |
-| `fl_rounds_released`, `fl_rounds_completed`, `fl_rounds_missed` | FL round counts (completed + missed = released) |
-| `fl_mean_completion_ms` | Mean completion time of completed rounds (empty if none) |
-
-`summary_with_95CI.csv` gives, for each metric, `_mean`, `_std`, `_ci95_low` and `_ci95_high` across seeds.
-
-## Changing the model
-
-All parameters are constants at the top of `simulate.py` (capacity, deadlines, FL work, reservation share, MMPP settings, loads). Edit them and rerun. If you set `FL_PERIOD_MS` shorter than `FL_DEADLINE_MS`, rounds can overlap, and the code will need a rule for handling a new round while another is still active.
-
-## Author
-
-**Sardar Jaffar Ali**
-School of Computer Science, Kyungpook National University, Daegu, South Korea
+* The signalling path in Fig. 2 is **not** simulated. The evaluation abstracts the
+  per-UE progress feedback as instantaneous and exact; it does not implement NWDAF
+  analytics, PCF–SMF–AMF–N2 signalling delay, or report granularity. The 250 ms
+  control interval is therefore an optimistic lower bound.
+* BSAC-CoEx is included as a **mechanism-level reference, not an experimental
+  baseline**. It is not reproduced here, because its learned policy optimises a
+  URLLC-degradation / FL-participation trade-off that this model removes by serving
+  URLLC first. No performance comparison against it is claimed.
+* The 10 s round deadline sits where the round is neither trivially feasible nor
+  infeasible. Outside that range the effect is small, so the reported gains should be
+  read as specific to deadlines of this order.
+* Results are from an abstract contention model under one configuration and workload.
+  They do not establish a universal failure condition.
 
 ## Citation
 
-If you use this code, please cite the article:
-
-```bibtex
-@misc{ali2026unpriced,
-  title  = {The Unpriced Cost of Collaborative Intelligence in 5G-Advanced: A 3GPP Release 18 and 19 Perspective},
-  author = {Ali, Sardar Jaffar and Ali, Sardar Kazim and Raza, Syed Muhammad and Kim, Jeonggeun and Tak, Byungchul},
-  year   = {2026},
-  note   = {Manuscript under review}
-}
 ```
-
-## License
-
-Copyright (c) 2026 Sardar Jaffar Ali. Released under the MIT License. See `LICENSE`.
+S. J. Ali et al., "The Unpriced Cost of Collaborative Intelligence in 5G-Advanced:
+A 3GPP Release 18 and 19 Perspective," IEEE Communications Standards Magazine,
+under review (COMSTD-26-00366).
+```

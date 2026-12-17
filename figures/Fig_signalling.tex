@@ -1,0 +1,146 @@
+% Message sequence chart for the FL-cohort signalling path.
+%
+% Colour discipline (deliberately conservative):
+%   black = interface, service operation AND parameters standardized today
+%   red   = proposed addition
+% Red is used ONLY where something genuinely new is introduced or acted on:
+%   (1) the shared round-completion deadline enters the request
+%   (4) cohort-level admission state is decided
+%   (7) that deadline becomes visible to the radio scheduler
+%   (9) per-UE round progress is returned within the round
+%   (10) shed and re-admitted UEs are reported back
+% Pure relay hops (2, 3, 5, 6) and existing reporting (8) stay black: the
+% list of UEs, FL member grouping (TS 23.482 8.17.2) and aggregated QoS for
+% a group (TS 22.261) already exist, so colouring them red would re-state
+% the claim retracted under Reviewer 2, Comment 2.
+%
+% Compile: pdflatex fig_signalling.tex
+\documentclass[border=3pt]{standalone}
+\usepackage{times}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+
+\definecolor{propred}{RGB}{200,30,30}
+
+\begin{document}
+\begin{tikzpicture}[
+  font=\scriptsize,
+  ent/.style={draw,rounded corners=2pt,inner sep=3pt,minimum height=5.2mm,
+              fill=white,font=\scriptsize\bfseries},
+  life/.style={densely dashed,gray!70},
+  msg/.style={-{Latex[length=4pt,width=3.5pt]},thick},
+  phase/.style={draw,inner sep=0pt},
+  ptab/.style={draw,fill=white,inner sep=2.5pt,font=\scriptsize\bfseries,
+               anchor=north west},
+  stepn/.style={circle,draw,line width=0.45pt,fill=white,
+                inner sep=0.9pt,minimum size=3.6mm,font=\scriptsize,
+                anchor=center},
+  note/.style={font=\scriptsize\itshape,text=black!55}
+]
+
+% ---------- lifelines ----------
+\def\AF{0}  \def\NEF{2.95} \def\PCF{6.1} \def\SMF{9.25}
+\def\AMF{11.7} \def\RAN{14.3} \def\NWD{17.1}
+
+\foreach \x/\n in {\AF/AF, \NEF/NEF, \PCF/PCF, \SMF/SMF,
+                   \AMF/AMF, \RAN/NG-RAN, \NWD/NWDAF}
+  \node[ent] (\n) at (\x,0) {\n};
+
+\def\ybot{-15.3}
+\foreach \x in {\AF,\NEF,\PCF,\SMF,\AMF,\RAN,\NWD}
+  \draw[life] (\x,-0.35) -- (\x,\ybot);
+
+% ---------- message macro ----------
+% #1 from x  #2 to x  #3 y  #4 step no.  #5 standardized  #6 proposed (may be empty)
+% The step circle sits just outside the source lifeline, on the arrow's own
+% row, so each number travels with its step instead of sitting in a gutter.
+\newcommand{\mesg}[6]{%
+  \draw[msg] (#1,#3) -- (#2,#3);
+  \node[above,inner sep=1.5pt,align=center] at ($(#1,#3)!0.5!(#2,#3)$) {#5};
+  \node[below,inner sep=1.5pt,align=center,text=propred] at ($(#1,#3)!0.5!(#2,#3)$) {#6};
+  \node[stepn] at ($(#1,#3)!-0.34cm!(#2,#3)$) {#4};
+}
+
+% ================= Phase 1: cohort request =================
+\mesg{\AF}{\PCF}{-1.95}{1}
+  {N5, \texttt{Npcf\_PolicyAuthorization\_Create} (trusted AF)\\[-1pt]
+   {\itshape AF policy authorization; QoS for a list of UEs}}
+  {\itshape + one shared round-completion deadline for that list}
+
+\mesg{\AF}{\NEF}{-3.25}{2}
+  {N33, \texttt{Nnef\_AFsessionWithQoS\_Create}\\[-1pt]
+   {\itshape exposure of the same request}}
+  {}
+
+\mesg{\NEF}{\PCF}{-4.35}{3}
+  {N30, \texttt{Npcf\_PolicyAuthorization\_Create}\\[-1pt]
+   {\itshape NEF acts on the AF's behalf}}
+  {}
+
+\node[note,align=center] at (\RAN,-3.8)
+  {steps 2--3 replace step 1\\when the AF is untrusted};
+
+% ================= Phase 2: admission and policy =================
+\draw[msg] (\PCF,-6.0) -- ++(1.05,0) -- ++(0,-0.5) -- ++(-1.05,0);
+\node[stepn] at (\PCF-0.34,-6.0) {4};
+\node[anchor=west,align=left,inner sep=2pt] at (\PCF+1.15,-6.0)
+  {PCF internal: {\itshape derivation of PCC rules; per-UE admission}};
+\node[anchor=west,align=left,inner sep=2pt,text=propred] at (\PCF+1.15,-6.52)
+  {\itshape + cohort-level admission state: approve, delay, or reduce the round payload};
+
+\mesg{\PCF}{\SMF}{-7.55}{5}
+  {N7, \texttt{Npcf\_SMPolicyControl}\\[-1pt]
+   {\itshape session-management policy;}\\[-1pt]
+   {\itshape cohort parameters relayed unchanged}}
+  {}
+
+% ================= Phase 3: delivery to the scheduler =================
+\mesg{\SMF}{\AMF}{-9.45}{6}
+  {N11\\[-1pt]{\itshape N2 SM information;}\\[-1pt]{\itshape relayed unchanged}}
+  {}
+
+\mesg{\AMF}{\RAN}{-10.5}{7}
+  {N2\\[-1pt]{\itshape per-flow QoS profile, ARP}}
+  {\itshape + shared deadline exposed\\[-1pt]to the scheduler}
+
+\node[note] at (\PCF-0.6,-11.0)
+  {no direct SMF--NG-RAN interface: cohort parameters traverse the AMF};
+
+% ================= Phase 4: within-round feedback =================
+\mesg{\RAN}{\NWD}{-12.5}{8}
+  {NG-RAN load reports}{}
+
+\mesg{\NWD}{\PCF}{-13.5}{9}
+  {NWDAF analytics: {\itshape end-to-end data volume transfer time}}
+  {\itshape + per-UE round progress returned for within-round re-evaluation}
+
+\mesg{\PCF}{\AF}{-14.75}{10}
+  {N5 \texttt{Npcf\_PolicyAuthorization\_Notify}, or\\[-1pt]
+   N33 \texttt{Nnef\_EventExposure\_Notify}\\[-1pt]
+   {\itshape event notification to the AF}}
+  {\itshape + shed and re-admitted UEs reported to the AF}
+
+% ---------- phase frames ----------
+\begin{scope}[on background layer]
+  \foreach \ya/\yb in {-0.85/-5.0, -5.3/-8.1, -8.4/-11.45, -11.75/-15.25}
+    \draw[phase,black!55] (\AF-1.6,\ya) rectangle (\NWD+1.35,\yb);
+\end{scope}
+\node[ptab] at (\AF-1.6,-0.85) {Cohort request};
+\node[ptab] at (\AF-1.6,-5.3) {Cohort admission and policy};
+\node[ptab] at (\AF-1.6,-8.4) {Delivery to the radio scheduler};
+\node[ptab] at (\AF-1.6,-11.75) {Within-round feedback};
+
+% ---------- legend ----------
+\node[anchor=north west,font=\scriptsize,align=left,text width=19.9cm]
+  at (\AF-1.6,-15.6)
+  {\textbf{Legend:}\quad
+   \textbf{Black}: specified in the Release 18 and 19 procedures reviewed in Section III.\quad
+   {\color{propred}\textbf{Red}}: {\color{propred}proposed addition, beyond those procedures.}\\[1pt]
+   \itshape The list of UEs (TS 23.501), FL member grouping (TS 23.482, clause 8.17.2)
+   and aggregated QoS for a group of UEs (TS 22.261) are already specified.
+   What is proposed is the shared round-completion condition and the within-round
+   feedback its enforcement requires.};
+
+\end{tikzpicture}
+\end{document}

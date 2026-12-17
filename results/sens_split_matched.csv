@@ -1,0 +1,65 @@
+config,traffic,load,frozen_margin,match_err
+"baseline (N=10, sigma=0.5, 10 s)",steady,60,0.0,0.0067
+"baseline (N=10, sigma=0.5, 10 s)",steady,90,0.0,0.03
+"baseline (N=10, sigma=0.5, 10 s)",steady,110,0.05,0.02
+"baseline (N=10, sigma=0.5, 10 s)",steady,130,0.05,0.0433
+"baseline (N=10, sigma=0.5, 10 s)",bursty,60,0.05,0.01
+"baseline (N=10, sigma=0.5, 10 s)",bursty,90,0.025,0.0233
+"baseline (N=10, sigma=0.5, 10 s)",bursty,110,0.0,0.01
+"baseline (N=10, sigma=0.5, 10 s)",bursty,130,0.0,0.0033
+cohort N=5,steady,60,0.0,0.0033
+cohort N=5,steady,90,0.025,0.0
+cohort N=5,steady,110,0.05,0.0033
+cohort N=5,steady,130,0.075,0.0133
+cohort N=5,bursty,60,0.0,0.0033
+cohort N=5,bursty,90,0.0,0.0067
+cohort N=5,bursty,110,0.0,0.0033
+cohort N=5,bursty,130,0.025,0.02
+cohort N=20,steady,60,0.0,0.0033
+cohort N=20,steady,90,0.0,0.04
+cohort N=20,steady,110,0.025,0.0233
+cohort N=20,steady,130,0.05,0.0067
+cohort N=20,bursty,60,0.0,0.0033
+cohort N=20,bursty,90,0.0,0.0
+cohort N=20,bursty,110,0.0,0.0067
+cohort N=20,bursty,130,0.0,0.07
+channel sigma=0.3,steady,60,0.0,0.0
+channel sigma=0.3,steady,90,0.0,0.0
+channel sigma=0.3,steady,110,0.025,0.0667
+channel sigma=0.3,steady,130,0.025,0.0533
+channel sigma=0.3,bursty,60,0.15,0.01
+channel sigma=0.3,bursty,90,0.0,0.0
+channel sigma=0.3,bursty,110,0.025,0.0267
+channel sigma=0.3,bursty,130,0.0,0.0
+channel sigma=0.7,steady,60,0.025,0.0167
+channel sigma=0.7,steady,90,0.05,0.02
+channel sigma=0.7,steady,110,0.05,0.0233
+channel sigma=0.7,steady,130,0.1,0.0233
+channel sigma=0.7,bursty,60,0.025,0.0067
+channel sigma=0.7,bursty,90,0.025,0.02
+channel sigma=0.7,bursty,110,0.0,0.0367
+channel sigma=0.7,bursty,130,0.025,0.05
+deadline=5s (payload fixed),steady,60,0.025,0.0433
+deadline=5s (payload fixed),steady,90,0.025,0.0317
+deadline=5s (payload fixed),steady,110,0.05,0.035
+deadline=5s (payload fixed),steady,130,0.05,0.05
+deadline=5s (payload fixed),bursty,60,0.0,0.05
+deadline=5s (payload fixed),bursty,90,0.025,0.045
+deadline=5s (payload fixed),bursty,110,0.025,0.01
+deadline=5s (payload fixed),bursty,130,0.025,0.015
+deadline=7s (payload fixed),steady,60,0.025,0.0244
+deadline=7s (payload fixed),steady,90,0.025,0.0044
+deadline=7s (payload fixed),steady,110,0.05,0.0156
+deadline=7s (payload fixed),steady,130,0.05,0.0533
+deadline=7s (payload fixed),bursty,60,0.0,0.0378
+deadline=7s (payload fixed),bursty,90,0.0,0.0467
+deadline=7s (payload fixed),bursty,110,0.025,0.0356
+deadline=7s (payload fixed),bursty,130,0.025,0.0511
+deadline=20s (payload fixed),steady,60,0.0,0.0
+deadline=20s (payload fixed),steady,90,0.0,0.0
+deadline=20s (payload fixed),steady,110,0.0,0.0067
+deadline=20s (payload fixed),steady,130,0.0,0.0
+deadline=20s (payload fixed),bursty,60,0.0,0.0333
+deadline=20s (payload fixed),bursty,90,0.0,0.06
+deadline=20s (payload fixed),bursty,110,0.2,0.0267
+deadline=20s (payload fixed),bursty,130,0.0,0.0
