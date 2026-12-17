@@ -70,6 +70,7 @@ src/        simulator and experiment drivers
 results/    raw and summarised CSV output
 figures/    the four figures in the paper, plus the TikZ source for Fig. 2
 tools/      word-count and LaTeX lint helpers used while preparing the manuscript
+original_submission/  the two scripts submitted with the original version, superseded by src/
 ```
 
 ### `src/`
